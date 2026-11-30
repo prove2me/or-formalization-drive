@@ -187,7 +187,8 @@ CI reports the change against `v0`:
 
 - **pair connectivity**: the chance that two counted nodes are connected;
 - **`S_reuse`**: the share of missions that share a dependency with a mission
-  of a different work;
+  of a different work. A mission's dependencies are those of its goal and of
+  its milestones' theorems (`milestones.json`);
 - direct reuse, mission pair connectivity, components, isolated nodes, largest
   component;
 - the cost: new definition files, new theorems (and how many have no proof),

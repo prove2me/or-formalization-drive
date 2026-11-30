@@ -180,14 +180,14 @@
   },
   "missions": {
     "missions": 4288,
-    "missions_scored": 3891,
-    "works": 1906,
-    "cone_from": "goal",
+    "missions_scored": 4246,
+    "works": 1998,
+    "cone_from": "goal + milestones",
     "goal_components": 1941,
     "mission_pair_connectivity": 0.06514962020984422,
-    "direct_reuse": 0.017476227190953483,
-    "direct_reuse_cross_work": 0.006168080185042405,
-    "shared_dependency": 0.5764584939604215,
-    "S_reuse": 0.3621177075301979
+    "direct_reuse": 0.0605275553462082,
+    "direct_reuse_cross_work": 0.023787093735280262,
+    "shared_dependency": 0.6161092793217146,
+    "S_reuse": 0.3999057936881771
   }
 }

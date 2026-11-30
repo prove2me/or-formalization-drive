@@ -51,11 +51,13 @@ counted and no path runs through it. This script does NOT compile anything; a
 submission's Lean files must be verified separately before its score means
 anything.
 
-A mission's dependency cone is everything its items import, transitively.
-seeds.json only records each mission's goal, so by default the cone is the
-goal's. Pass --members FILE ({mission_id: [theorem ids]}) to use every item of
-the mission. A mission's source work is its "work" field if present, else its
-name up to the first colon without the trailing part number ("... XIII").
+A mission's dependency cone is everything its items import, transitively. Its
+items are its goal (seeds.json) and the theorems linked to its milestones
+(milestones.json): a milestone need not sit under the goal, it can be a result
+proved alongside it. Pass --goal-only to use the goal alone, or --members FILE
+({mission_id: [theorem ids]}) to use other items. A mission's source work is its
+"work" field if present, else its name up to the first colon without the
+trailing part number ("... XIII").
 """
 import argparse
 import json
@@ -340,7 +342,7 @@ class Graph:
                 ch[p].append(c)
         return ch
 
-    def missions(self, seeds, find, ch, members=None, dead=()):
+    def missions(self, seeds, find, ch, members=None, dead=(), cone_from=None):
         """Mission metrics. A mission whose goal is `dead` is not scored; nor is a dead member one of its items."""
         ms = seeds["missions"]
         live = {i: k for i, k in self.by_id.items() if k not in dead}
@@ -355,7 +357,7 @@ class Graph:
                 roots[m["id"]] = ks
         work = {m["id"]: work_of(m) for m in ms}
         out = {"missions": len(ms), "missions_scored": len(roots),
-               "works": len({work[m] for m in roots}), "cone_from": "members" if members else "goal"}
+               "works": len({work[m] for m in roots}), "cone_from": cone_from or ("members" if members else "goal")}
         if not roots:
             return out
         n = len(roots)
@@ -429,7 +431,8 @@ def cmd_stats(a):
                             "over_1000": sum(x > 1000 for x in lines)}
     seeds = load_seeds(a)
     if seeds:
-        res["missions"] = g.missions(seeds, find, ch, load_members(a))
+        members, label = load_members(a)
+        res["missions"] = g.missions(seeds, find, ch, members, cone_from=label)
     if a.json:
         print(json.dumps(res, indent=2, ensure_ascii=False))
         return
@@ -470,7 +473,19 @@ def load_seeds(a):
 
 
 def load_members(a):
-    return json.loads(Path(a.members).read_text()) if a.members else None
+    """(mission id -> theorem ids that are items of the mission besides its goal, label), or (None, "goal")."""
+    if a.goal_only:
+        return None, "goal"
+    p = Path(a.members) if a.members else Path(a.data) / "milestones.json"
+    if not p.is_file():
+        if a.members:
+            sys.exit(f"{p}: no such file")
+        return None, "goal"
+    d = json.loads(p.read_text())
+    if "missions" in d:                         # milestones.json: {mission id: [{id, title, theorem}]}
+        return {m: [r["theorem"] for r in rows if r.get("theorem")] for m, rows in d["missions"].items()}, \
+            "goal + milestones"
+    return d, "goal + members"
 
 
 def cmd_score(a):
@@ -481,7 +496,7 @@ def cmd_score(a):
     env = a.env or g.default_env
     dead = set(g.dead)
     f0, f1 = g.components(original_edges_only=True), g.components(dead=dead)
-    seeds, members = load_seeds(a), load_members(a)
+    seeds, (members, label) = load_seeds(a), load_members(a)
 
     new_nodes = [k for k, n in g.nodes.items() if not n["original"]]
     new_edges = [(p, c) for (p, c), e in g.edges.items() if not e["original"]]
@@ -526,8 +541,8 @@ def cmd_score(a):
                              "S_conn": (k0 - k1) / (k0 - 1) if k0 > 1 else 0.0,
                              "pair_gain": p1 - p0, "S_pair": (p1 - p0) / (1 - p0) if p0 < 1 else 0.0}
     if seeds:
-        res["missions"] = {"base": g.missions(seeds, f0, g.children(True), members),
-                           "submission": g.missions(seeds, f1, g.children(dead=dead), members, dead)}
+        res["missions"] = {"base": g.missions(seeds, f0, g.children(True), members, cone_from=label),
+                           "submission": g.missions(seeds, f1, g.children(dead=dead), members, dead, label)}
     if a.json:
         print(json.dumps(res, indent=2, ensure_ascii=False))
     elif a.markdown:
@@ -584,7 +599,9 @@ def markdown_report(res):
     if res["problems"]:
         out += [f"**{len(res['problems'])} problem(s). The numbers below do not count until they are fixed.**", ""]
         out += [f"- `{safe(p['where'])}`: {safe(p['what'])}" for p in res["problems"][:50]] + [""]
-    out += [f"Environment `{res['env']}`, against the base snapshot `v0`.", "",
+    m = res.get("missions")
+    cone = f" Mission cones: {m['base']['cone_from']}." if m else ""
+    out += [f"Environment `{res['env']}`, against the base snapshot `v0`.{cone}", "",
             "| | base | submission | change |", "|---|---:|---:|---:|"]
 
     def row(name, x, y, f=pct, change=None):
@@ -669,7 +686,9 @@ if __name__ == "__main__":
         p.add_argument("--data", default=str(REPO), help="the subset directory, holding envs/, MANIFEST.json "
                        "and seeds.json (default: the repository this script is in)")
         p.add_argument("--seeds", help="seeds.json (default: <data>/seeds.json)")
-        p.add_argument("--members", help="JSON {mission_id: [theorem ids]} for the real reuse metric")
+        p.add_argument("--members", help="JSON {mission_id: [theorem ids]}: a mission's items besides its goal "
+                       "(default: the milestones in <data>/milestones.json)")
+        p.add_argument("--goal-only", action="store_true", help="a mission's cone is its goal's alone")
         p.add_argument("--top", type=int, default=10)
         p.add_argument("--json", action="store_true")
         if name != "stats":

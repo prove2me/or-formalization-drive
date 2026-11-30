@@ -60,10 +60,14 @@ joining all 815 isolated nodes to each other lowers the count by 814 and moves
 $P$ from 6.87% to 6.89%, while joining the two largest components lowers the
 count by 1 and moves $P$ to 12.71%.
 
-**Benchmark 2, cross-work reuse coverage.** A mission's dependency cone $D(m)$
-is its own items plus everything they import, transitively. Its source work
-$w(m)$ is the book or paper it is a part of (missions come in series: I, II,
-III, ...).
+**Benchmark 2, cross-work reuse coverage.** A mission's items are its goal
+theorem and the theorems linked to its milestones
+([`milestones.json`](../milestones.json)). A milestone need not sit under the
+goal: it can be a result proved alongside it, and for 3,576 of the 3,891
+missions whose goal is in the snapshot at least one milestone is outside the
+goal's cone. A mission's dependency cone $D(m)$ is its items plus everything
+they import, transitively. Its source work $w(m)$ is the book or paper it is a
+part of (missions come in series: I, II, III, ...).
 
 $$R(m)=\mathbb 1\{\exists m':\ w(m')\neq w(m),\ D(m)\cap D(m')\neq\emptyset\},\qquad
 S_{\text{reuse}}=\frac{1}{|\mathcal M_0|}\sum_{m\in\mathcal M_0}R(m)$$
@@ -98,9 +102,10 @@ Formalpedia snapshot of 2026-11-10, environment `0df444a`. The full output is in
 | **Pair connectivity** | **6.87%** |
 | Weak components | 3,103 (815 isolated nodes) |
 | Largest components | 11,085 / 7,951 / 4,320 / 1,051 nodes |
-| Missions scored | 3,891 of 4,288 (goal is in the snapshot), in 1,906 works |
-| **$S_{\text{reuse}}$** | **36.21%** (57.65% if parts of the same work count) |
-| Direct reuse | 0.62% (1.75% if parts of the same work count) |
+| Missions scored | 4,246 of 4,288 (goal or a milestone is in the snapshot), in 1,998 works |
+| **$S_{\text{reuse}}$** | **39.99%** (61.61% if parts of the same work count) |
+| Direct reuse | 2.38% (6.05% if parts of the same work count) |
+| Goal only (`--goal-only`) | $S_{\text{reuse}}$ 36.21%, direct reuse 0.62%, on 3,891 missions |
 | Mission pair connectivity | 6.51% |
 
 ## Submissions
@@ -177,9 +182,11 @@ Two approaches to try first:
 
 ## Limits
 
-- `seeds.json` records only each mission's goal, so a mission's cone is its
-  goal's cone (median 4 nodes). `--members FILE` with
-  `{mission_id: [theorem ids]}` makes the cone cover every item of the mission.
+- A mission's items are its goal and its milestones' linked theorems (median
+  cone 10 nodes; the goal's alone is 4). Milestones were read from Prove2Me on
+  2026-11-25; a milestone not linked to a theorem yet adds nothing, and 53
+  missions of `seeds.json` no longer exist there. `--goal-only` scores the goal
+  alone; `--members FILE` with `{mission_id: [theorem ids]}` uses other items.
 - A mission's work is derived from its name: the text before the first colon,
   without the trailing part number. A `"work"` field on a mission in
   `seeds.json` overrides it.
