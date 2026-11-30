@@ -46,6 +46,7 @@ jobs:
             /benchmark/
             /MANIFEST.json
             /seeds.json
+            /milestones.json
             /envs/*/index-*.jsonl
             /envs/*/graph-*.jsonl
 
