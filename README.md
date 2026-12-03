@@ -8,8 +8,9 @@ The subset is self-contained: every local import resolves inside this
 repository.
 
 Taken from the Formalpedia snapshot of 2026-11-10 (generated 06:00 UTC).
-Mission membership (`seeds.json`) was read on 2026-10-26, and mission
-milestones (`milestones.json`) on 2026-11-25.
+Mission membership (`seeds.json`) was read on 2026-10-26, mission
+milestones (`milestones.json`) on 2026-11-25, and tags (`tags.json`) on
+2026-12-03.
 
 ![Dependency graph of the collection (2026-10-27 snapshot)](or_galaxy.png)
 
@@ -47,6 +48,9 @@ submission on Prove2Me, and `index-*.jsonl` records the same.
 `milestones.json` groups the milestones by mission: each milestone's id,
 title and linked theorem, in the captain's order. The benchmark uses it to give
 each mission its full set of items.
+
+`tags.json` lists each item's Prove2Me tags by item id. Tags are free-form
+labels set by contributors; the benchmark does not read them.
 
 42,406 seeds are in this snapshot. The other 2,783 (`missing_seeds.txt`) are
 not in the Formalpedia snapshot this subset was taken from. 14,516 items are included only because a seed imports them.
