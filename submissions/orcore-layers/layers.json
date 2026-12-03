@@ -1,0 +1,5580 @@
+{
+ "env": "0df444a",
+ "definitions": [
+  {
+   "name": "ORCore.IsDist",
+   "module": "Definitions.Def_ORCore_L0_IsDist",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ Prop ( ∀ x1 , 0 ≤ x2 x1 ) ∧ ∑ x1 , x2 x1 = 1",
+   "taken_from": "Definitions.Def_agt_games",
+   "local_names": [
+    "IsDist",
+    "IsProbVec",
+    "IsDistribution",
+    "IsStateDist",
+    "IsMixed"
+   ],
+   "copies": 30,
+   "files": 30,
+   "works": 60,
+   "bridged": 30,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsDist.ApproxOptRL_Shared_IsStateDist",
+     "local": "ApproxOptRL.Shared.IsStateDist",
+     "module": "Definitions.Def_ApproxOptRL_Shared_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.Aumann1987_TwoPerson_IsProbVec",
+     "local": "Aumann1987.TwoPerson.IsProbVec",
+     "module": "Definitions.Def_Aumann1987_TwoPerson_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.BellRegret_Representation_IsProbVec",
+     "local": "BellRegret.Representation.IsProbVec",
+     "module": "Definitions.Def_BellRegret_Representation_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.BlottoLP_Flow_IsMixed",
+     "local": "BlottoLP.Flow.IsMixed",
+     "module": "Definitions.Def_BlottoLP_Flow_ZeroSum"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.BoundedEntropyGames_ConvRate_IsPMF",
+     "local": "BoundedEntropyGames.ConvRate.IsPMF",
+     "module": "Definitions.Def_BoundedEntropyGames_ConvRate_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.BuckPassing_Det_IsDistribution",
+     "local": "BuckPassing.Det.IsDistribution",
+     "module": "Definitions.Def_BuckPassing_Det_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.CalibratedCE_Convergence_IsDist",
+     "local": "CalibratedCE.Convergence.IsDist",
+     "module": "Definitions.Def_CalibratedCE_Convergence_Game"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.CalibratedCE_Forecast_IsDist",
+     "local": "CalibratedCE.Forecast.IsDist",
+     "module": "Definitions.Def_CalibratedCE_Forecast_IsDist"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.CalibratedCE_Generic_IsDist",
+     "local": "CalibratedCE.Generic.IsDist",
+     "module": "Definitions.Def_CalibratedCE_Generic_Game"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.CorruptRobustRL_Supervised_IsProbVec",
+     "local": "CorruptRobustRL.Supervised.IsProbVec",
+     "module": "Definitions.Def_CorruptRobustRL_Supervised_MDP"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.EssCheck_Accuracy_IsDist",
+     "local": "EssCheck.Accuracy.IsDist",
+     "module": "Definitions.Def_EssCheck_Accuracy_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.FragLOB_Collapse_IsSimplexPoint",
+     "local": "FragLOB.Collapse.IsSimplexPoint",
+     "module": "Definitions.Def_FragLOB_Collapse_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.IncentivesInTeams_Conglomerate_IsProbWeights",
+     "local": "IncentivesInTeams.Conglomerate.IsProbWeights",
+     "module": "Definitions.Def_IncentivesInTeams_Conglomerate_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.IsingLTL_BeliefProp_IsDistribution",
+     "local": "IsingLTL.BeliefProp.IsDistribution",
+     "module": "Definitions.Def_IsingLTL_BeliefProp_TVDist"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.LeastSquaresTD_Ergodic_IsProbVec",
+     "local": "LeastSquaresTD.Ergodic.IsProbVec",
+     "module": "Definitions.Def_LeastSquaresTD_Ergodic_LSTD"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.MirrorBP_JEA_IsRate",
+     "local": "MirrorBP.JEA.IsRate",
+     "module": "Definitions.Def_MirrorBP_JEA_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.OAI_MaxCutGames_Foundations_Information_IsProbability",
+     "local": "OAI.MaxCutGames.Foundations.Information.IsProbability",
+     "module": "Definitions.Def_OAIQ087A002"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.OptimisticPSRL_Concentration_IsProbVec",
+     "local": "OptimisticPSRL.Concentration.IsProbVec",
+     "module": "Definitions.Def_OptimisticPSRL_Concentration_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.PLCMarkets_ExactCover_ADMarket_InSimplex",
+     "local": "PLCMarkets.ExactCover.ADMarket.InSimplex",
+     "module": "Definitions.Def_PLCMarkets_ExactCover_ADMarket"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.PipelineInterv_Welfare_IsDist",
+     "local": "PipelineInterv.Welfare.IsDist",
+     "module": "Definitions.Def_PipelineInterv_Welfare_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.PolicyGradTheory_ProjGA_IsDist",
+     "local": "PolicyGradTheory.ProjGA.IsDist",
+     "module": "Definitions.Def_PolicyGradTheory_ProjGA_MDP"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.PosteriorSamplingRL_Regret_IsDist",
+     "local": "PosteriorSamplingRL.Regret.IsDist",
+     "module": "Definitions.Def_PosteriorSamplingRL_Regret_MDP"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.QueueingFundamentals_Numerical_IsProbVec",
+     "local": "QueueingFundamentals.Numerical.IsProbVec",
+     "module": "Definitions.Def_QueueingFundamentals_Numerical_Uniformization"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.RegretBandits_Contextual_IsProbVec",
+     "local": "RegretBandits.Contextual.IsProbVec",
+     "module": "Definitions.Def_RegretBandits_Contextual_Protocol"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.StatComplexityDM_LowerBound_IsDist",
+     "local": "StatComplexityDM.LowerBound.IsDist",
+     "module": "Definitions.Def_StatComplexityDM_LowerBound_Core"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.StructEstMDP_FiniteTime_IsDist",
+     "local": "StructEstMDP.FiniteTime.IsDist",
+     "module": "Definitions.Def_StructEstMDP_FiniteTime_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.TPG_IsProbVec",
+     "local": "TPG.IsProbVec",
+     "module": "Definitions.Def_TPG_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.VWAPContract_Optimal_IsSchedule",
+     "local": "VWAPContract.Optimal.IsSchedule",
+     "module": "Definitions.Def_VWAPContract_Optimal_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.AGT_IsLottery",
+     "local": "AGT.IsLottery",
+     "module": "Definitions.Def_agt_games"
+    },
+    {
+     "name": "ORCore.Bridge.IsDist.MarkovMixing_IsDist",
+     "local": "MarkovMixing.IsDist",
+     "module": "Definitions.Def_mm_basic"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.dot",
+   "module": "Definitions.Def_ORCore_L0_dot",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ x3:T1 → ℝ ⊢ ℝ ∑ x1 , x2 x1 * x3 x1",
+   "taken_from": "Definitions.Def_SteinitzExchange_Duality_IntegralBaseSet",
+   "local_names": [
+    "dot",
+    "pairing",
+    "objective",
+    "expect",
+    "linearObjective"
+   ],
+   "copies": 41,
+   "files": 41,
+   "works": 44,
+   "bridged": 41,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.dot.AllocationIndices_linearObjective",
+     "local": "AllocationIndices.linearObjective",
+     "module": "Definitions.Def_AllocationIndices_Achievable"
+    },
+    {
+     "name": "ORCore.Bridge.dot.AlmostSSDPortfolio_AASSD_mean",
+     "local": "AlmostSSDPortfolio.AASSD.mean",
+     "module": "Definitions.Def_AlmostSSDPortfolio_AASSD_Model"
+    },
+    {
+     "name": "ORCore.Bridge.dot.BanKeskin_KnownSparsity_dot",
+     "local": "BanKeskin.KnownSparsity.dot",
+     "module": "Definitions.Def_BanKeskin_KnownSparsity_Model"
+    },
+    {
+     "name": "ORCore.Bridge.dot.CaiCandesShen_GeneralConvex_dot",
+     "local": "CaiCandesShen.GeneralConvex.dot",
+     "module": "Definitions.Def_CaiCandesShen_GeneralConvex_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.dot.ChinesePostman_Polyhedron_objective",
+     "local": "ChinesePostman.Polyhedron.objective",
+     "module": "Definitions.Def_ChinesePostman_Polyhedron_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.dot.CoherentSDDP_Inner_expect",
+     "local": "CoherentSDDP.Inner.expect",
+     "module": "Definitions.Def_CoherentSDDP_Inner_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.dot.CompetitiveChores_RichFamily_bundlePrice",
+     "local": "CompetitiveChores.RichFamily.bundlePrice",
+     "module": "Definitions.Def_CompetitiveChores_RichFamily_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.dot.ConstrNestedLogit_Space_knapsackLPObjective",
+     "local": "ConstrNestedLogit.Space.knapsackLPObjective",
+     "module": "Definitions.Def_ConstrNestedLogit_Space_KnapsackLP"
+    },
+    {
+     "name": "ORCore.Bridge.dot.ConvStochDual_Existence_dot",
+     "local": "ConvStochDual.Existence.dot",
+     "module": "Definitions.Def_ConvStochDual_Existence_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.dot.DROCalibration_Sensitivity_wMean",
+     "local": "DROCalibration.Sensitivity.wMean",
+     "module": "Definitions.Def_DROCalibration_Sensitivity_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.dot.DeepMFC_FiniteHorizon_dot",
+     "local": "DeepMFC.FiniteHorizon.dot",
+     "module": "Definitions.Def_DeepMFC_FiniteHorizon_Model"
+    },
+    {
+     "name": "ORCore.Bridge.dot.DermanSeqDecisions_LinProg_linObj",
+     "local": "DermanSeqDecisions.LinProg.linObj",
+     "module": "Definitions.Def_DermanSeqDecisions_LinProg_LinearFractional"
+    },
+    {
+     "name": "ORCore.Bridge.dot.DiscreteChoiceProx_Simplex_pair",
+     "local": "DiscreteChoiceProx.Simplex.pair",
+     "module": "Definitions.Def_DiscreteChoiceProx_Simplex_Model"
+    },
+    {
+     "name": "ORCore.Bridge.dot.DynamicOnlineLP_LowerBound_objective",
+     "local": "DynamicOnlineLP.LowerBound.objective",
+     "module": "Definitions.Def_DynamicOnlineLP_LowerBound_OnlineLP"
+    },
+    {
+     "name": "ORCore.Bridge.dot.EdmondsMatching65_Polyhedron_W",
+     "local": "EdmondsMatching65.Polyhedron.W",
+     "module": "Definitions.Def_EdmondsMatching65_Polyhedron_MatchingPolyhedron"
+    },
+    {
+     "name": "ORCore.Bridge.dot.FracPackCover_Covering_ytb",
+     "local": "FracPackCover.Covering.ytb",
+     "module": "Definitions.Def_FracPackCover_Covering_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.dot.FuzzyGames_Walras_dot",
+     "local": "FuzzyGames.Walras.dot",
+     "module": "Definitions.Def_FuzzyGames_Walras_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.dot.Gomory69_MasterFaces_rowEval",
+     "local": "Gomory69.MasterFaces.rowEval",
+     "module": "Definitions.Def_Gomory69_MasterFaces_BasicFeasible"
+    },
+    {
+     "name": "ORCore.Bridge.dot.HeldWolfeCrowder_CoreProblem_dualObj",
+     "local": "HeldWolfeCrowder.CoreProblem.dualObj",
+     "module": "Definitions.Def_HeldWolfeCrowder_CoreProblem_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.dot.HordijkKallenbergLP_Correspondence_primalObjective",
+     "local": "HordijkKallenbergLP.Correspondence.primalObjective",
+     "module": "Definitions.Def_HordijkKallenbergLP_Correspondence_Model"
+    },
+    {
+     "name": "ORCore.Bridge.dot.IsingLTL_FreeEntropy_pairing",
+     "local": "IsingLTL.FreeEntropy.pairing",
+     "module": "Definitions.Def_IsingLTL_FreeEntropy_IsingModel"
+    },
+    {
+     "name": "ORCore.Bridge.dot.JewellMRP_InfiniteStep_gain",
+     "local": "JewellMRP.InfiniteStep.gain",
+     "module": "Definitions.Def_JewellMRP_InfiniteStep_Model"
+    },
+    {
+     "name": "ORCore.Bridge.dot.LindgrenPriceDynamics_dot",
+     "local": "LindgrenPriceDynamics.dot",
+     "module": "Definitions.Def_LindgrenPriceDynamics"
+    },
+    {
+     "name": "ORCore.Bridge.dot.MinimaxRegretRL_Bernstein_finiteExp",
+     "local": "MinimaxRegretRL.Bernstein.finiteExp",
+     "module": "Definitions.Def_MinimaxRegretRL_Bernstein_FiniteVariance"
+    },
+    {
+     "name": "ORCore.Bridge.dot.ModernOnlineLearning_ToX_pairing",
+     "local": "ModernOnlineLearning.ToX.pairing",
+     "module": "Definitions.Def_ModernOnlineLearning_ToX_Rademacher"
+    },
+    {
+     "name": "ORCore.Bridge.dot.OAI_MetricKMedian_FiniteComparison_average",
+     "local": "OAI.MetricKMedian.FiniteComparison.average",
+     "module": "Definitions.Def_OAIQ053K006"
+    },
+    {
+     "name": "ORCore.Bridge.dot.OAI_KServer_KeySizeTracking_avg",
+     "local": "OAI.KServer.KeySizeTracking.avg",
+     "module": "Definitions.Def_OAIQ17Ks000"
+    },
+    {
+     "name": "ORCore.Bridge.dot.OptInapprox_Bal2Sat_dot",
+     "local": "OptInapprox.Bal2Sat.dot",
+     "module": "Definitions.Def_OptInapprox_Bal2Sat_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.dot.ReflectedBSDE_StoppingControl_dot",
+     "local": "ReflectedBSDE.StoppingControl.dot",
+     "module": "Definitions.Def_ReflectedBSDE_StoppingControl_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.dot.RobustDP_ChiSquare_expect",
+     "local": "RobustDP.ChiSquare.expect",
+     "module": "Definitions.Def_RobustDP_ChiSquare_Moments"
+    },
+    {
+     "name": "ORCore.Bridge.dot.RobustOpt2009_Bernstein_pairing",
+     "local": "RobustOpt2009.Bernstein.pairing",
+     "module": "Definitions.Def_RobustOpt2009_Bernstein_Setup"
+    },
+    {
+     "name": "ORCore.Bridge.dot.SteinitzExchange_Duality_pairing",
+     "local": "SteinitzExchange.Duality.pairing",
+     "module": "Definitions.Def_SteinitzExchange_Duality_IntegralBaseSet"
+    },
+    {
+     "name": "ORCore.Bridge.dot.SteinitzExchange_Extension_pairing",
+     "local": "SteinitzExchange.Extension.pairing",
+     "module": "Definitions.Def_SteinitzExchange_Extension_IntegralBaseSet"
+    },
+    {
+     "name": "ORCore.Bridge.dot.SteinitzExchange_LocalSupermod_pairing",
+     "local": "SteinitzExchange.LocalSupermod.pairing",
+     "module": "Definitions.Def_SteinitzExchange_LocalSupermod_IntegralBaseSet"
+    },
+    {
+     "name": "ORCore.Bridge.dot.SubsetShrink_Events_dot",
+     "local": "SubsetShrink.Events.dot",
+     "module": "Definitions.Def_SubsetShrink_Events_Model"
+    },
+    {
+     "name": "ORCore.Bridge.dot.SubsetShrink_L2_dot",
+     "local": "SubsetShrink.L2.dot",
+     "module": "Definitions.Def_SubsetShrink_L2_Model"
+    },
+    {
+     "name": "ORCore.Bridge.dot.TechFinConstr_Selection_expect",
+     "local": "TechFinConstr.Selection.expect",
+     "module": "Definitions.Def_TechFinConstr_Selection_Model"
+    },
+    {
+     "name": "ORCore.Bridge.dot.TwiceRegMDP_RobustReg_pairing",
+     "local": "TwiceRegMDP.RobustReg.pairing",
+     "module": "Definitions.Def_TwiceRegMDP_RobustReg_MDP"
+    },
+    {
+     "name": "ORCore.Bridge.dot.VanderbeiLP_Simplex_objective",
+     "local": "VanderbeiLP.Simplex.objective",
+     "module": "Definitions.Def_VanderbeiLP_Simplex_StandardForm"
+    },
+    {
+     "name": "ORCore.Bridge.dot.WilliamsonShmoys_coverLPCost",
+     "local": "WilliamsonShmoys.coverLPCost",
+     "module": "Definitions.Def_WilliamsonShmoys_SetCoverFrequency"
+    },
+    {
+     "name": "ORCore.Bridge.dot.MarkovMixing_distExp",
+     "local": "MarkovMixing.distExp",
+     "module": "Definitions.Def_mm_lower"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.l2Norm",
+   "module": "Definitions.Def_ORCore_L0_l2Norm",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ ℝ sqrt ( ∑ x1 , x2 x1 ^ 2 )",
+   "taken_from": "Definitions.Def_TensorNP_SymEigen_Defs",
+   "local_names": [
+    "norm2",
+    "eucNorm",
+    "euclNorm",
+    "euclidNorm",
+    "l2norm"
+   ],
+   "copies": 52,
+   "files": 52,
+   "works": 35,
+   "bridged": 52,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.l2Norm.AdaptiveStepIPM_WideNbhd_norm2",
+     "local": "AdaptiveStepIPM.WideNbhd.norm2",
+     "module": "Definitions.Def_AdaptiveStepIPM_WideNbhd_Neighborhoods"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.AggGameNet_Gossip_euclidNorm",
+     "local": "AggGameNet.Gossip.euclidNorm",
+     "module": "Definitions.Def_AggGameNet_Gossip_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.ApproxSparseHDSL_ExcessRisk_eucl",
+     "local": "ApproxSparseHDSL.ExcessRisk.eucl",
+     "module": "Definitions.Def_ApproxSparseHDSL_ExcessRisk_Penalty"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.CandesTao_Decoding_l2Norm",
+     "local": "CandesTao.Decoding.l2Norm",
+     "module": "Definitions.Def_CandesTao_Decoding_Norms"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.ChitourPrescribedTime_Linear_eucNorm",
+     "local": "ChitourPrescribedTime.Linear.eucNorm",
+     "module": "Definitions.Def_ChitourPrescribedTime_Linear_chain"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.CohenLeeSongLP_StochCentralPath_norm2",
+     "local": "CohenLeeSongLP.StochCentralPath.norm2",
+     "module": "Definitions.Def_CohenLeeSongLP_StochCentralPath_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.ContextualAuctions_Structure_wnorm",
+     "local": "ContextualAuctions.Structure.wnorm",
+     "module": "Definitions.Def_ContextualAuctions_Structure_Structural"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.ExtFSMFG_Existence_eucl",
+     "local": "ExtFSMFG.Existence.eucl",
+     "module": "Definitions.Def_ExtFSMFG_Existence_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.GMCPBandit_Regret_l2",
+     "local": "GMCPBandit.Regret.l2",
+     "module": "Definitions.Def_GMCPBandit_Regret_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.Gomory69_Asymptotic_euclNorm",
+     "local": "Gomory69.Asymptotic.euclNorm",
+     "module": "Definitions.Def_Gomory69_Asymptotic_IntegerProgram"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.GomoryGroup_Rel_euclNorm",
+     "local": "GomoryGroup.Rel.euclNorm",
+     "module": "Definitions.Def_GomoryGroup_Rel_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.LassoDantzig_Dantzig_euclNorm",
+     "local": "LassoDantzig.Dantzig.euclNorm",
+     "module": "Definitions.Def_LassoDantzig_Dantzig_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.LassoDantzig_Equivalence_euclNorm",
+     "local": "LassoDantzig.Equivalence.euclNorm",
+     "module": "Definitions.Def_LassoDantzig_Equivalence_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.LassoDantzig_Lasso_euclNorm",
+     "local": "LassoDantzig.Lasso.euclNorm",
+     "module": "Definitions.Def_LassoDantzig_Lasso_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.LassoDantzig_Oracle_euclNorm",
+     "local": "LassoDantzig.Oracle.euclNorm",
+     "module": "Definitions.Def_LassoDantzig_Oracle_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.LassoDantzig_REConditions_euclNorm",
+     "local": "LassoDantzig.REConditions.euclNorm",
+     "module": "Definitions.Def_LassoDantzig_REConditions_RE"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.MIQPInNP_SmallSol_euclidNorm",
+     "local": "MIQPInNP.SmallSol.euclidNorm",
+     "module": "Definitions.Def_MIQPInNP_SmallSol_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.ModernConvex_CQRepr_eucNorm",
+     "local": "ModernConvex.CQRepr.eucNorm",
+     "module": "Definitions.Def_ModernConvex_CQRepr_CQR"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.NonuniformKuramoto_CondII_euclNorm",
+     "local": "NonuniformKuramoto.CondII.euclNorm",
+     "module": "Definitions.Def_NonuniformKuramoto_CondII_Graph"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.NonuniformKuramoto_CondI_norm2",
+     "local": "NonuniformKuramoto.CondI.norm2",
+     "module": "Definitions.Def_NonuniformKuramoto_CondI_Constants"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.OffloadGNEP_Mono_eucNorm",
+     "local": "OffloadGNEP.Mono.eucNorm",
+     "module": "Definitions.Def_OffloadGNEP_Mono_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.PhaseCut_Stable_vnorm",
+     "local": "PhaseCut.Stable.vnorm",
+     "module": "Definitions.Def_PhaseCut_Stable_Defs"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.PolyhedralSOC_Sandwich_eucNorm",
+     "local": "PolyhedralSOC.Sandwich.eucNorm",
+     "module": "Definitions.Def_PolyhedralSOC_Sandwich_CQP"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.PolyhedralSOC_Shared_eucNorm",
+     "local": "PolyhedralSOC.Shared.eucNorm",
+     "module": "Definitions.Def_PolyhedralSOC_Shared_LorentzCone"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.ReflectedBSDE_StoppingControl_eucNorm",
+     "local": "ReflectedBSDE.StoppingControl.eucNorm",
+     "module": "Definitions.Def_ReflectedBSDE_StoppingControl_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.RelaxedEqMDP_Discrete_enorm2",
+     "local": "RelaxedEqMDP.Discrete.enorm2",
+     "module": "Definitions.Def_RelaxedEqMDP_Discrete_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.RobustLS_LinFrac_eucNorm",
+     "local": "RobustLS.LinFrac.eucNorm",
+     "module": "Definitions.Def_RobustLS_LinFrac_Core"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.RobustLS_Structured_eucNorm",
+     "local": "RobustLS.Structured.eucNorm",
+     "module": "Definitions.Def_RobustLS_Structured_Core"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.RobustLS_Tikhonov_eucNorm",
+     "local": "RobustLS.Tikhonov.eucNorm",
+     "module": "Definitions.Def_RobustLS_Tikhonov_Core"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.RobustLS_Unstructured_eucNorm",
+     "local": "RobustLS.Unstructured.eucNorm",
+     "module": "Definitions.Def_RobustLS_Unstructured_Core"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.RobustOpt2009_Quadratic_euclidNorm",
+     "local": "RobustOpt2009.Quadratic.euclidNorm",
+     "module": "Definitions.Def_RobustOpt2009_Quadratic_Setup"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.RobustRegLasso_WorstCaseExp_l2norm",
+     "local": "RobustRegLasso.WorstCaseExp.l2norm",
+     "module": "Definitions.Def_RobustRegLasso_WorstCaseExp_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.RobustSpecClust_Round_vecNorm",
+     "local": "RobustSpecClust.Round.vecNorm",
+     "module": "Definitions.Def_RobustSpecClust_Round_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.RobustUncLP_Ellipsoidal_euclidNorm",
+     "local": "RobustUncLP.Ellipsoidal.euclidNorm",
+     "module": "Definitions.Def_RobustUncLP_Ellipsoidal_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.StochConvexProg_FirstStage_eucNorm",
+     "local": "StochConvexProg.FirstStage.eucNorm",
+     "module": "Definitions.Def_StochConvexProg_FirstStage_FirstStage"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.SubsetShrink_Events_l2",
+     "local": "SubsetShrink.Events.l2",
+     "module": "Definitions.Def_SubsetShrink_Events_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.SubsetShrink_L2_l2",
+     "local": "SubsetShrink.L2.l2",
+     "module": "Definitions.Def_SubsetShrink_L2_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.TDApprox_Conv_euclNorm",
+     "local": "TDApprox.Conv.euclNorm",
+     "module": "Definitions.Def_TDApprox_Conv_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.TalagrandConc_LinearSuprema_coeffNorm",
+     "local": "TalagrandConc.LinearSuprema.coeffNorm",
+     "module": "Definitions.Def_TalagrandConc_LinearSuprema_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.TensorNP_SpectralNorm_l2norm",
+     "local": "TensorNP.SpectralNorm.l2norm",
+     "module": "Definitions.Def_TensorNP_SpectralNorm_Tensor"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.TensorNP_SymEigen_l2norm",
+     "local": "TensorNP.SymEigen.l2norm",
+     "module": "Definitions.Def_TensorNP_SymEigen_Defs"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.TwiceRegMDP_R2Bellman_l2norm",
+     "local": "TwiceRegMDP.R2Bellman.l2norm",
+     "module": "Definitions.Def_TwiceRegMDP_R2Bellman_MDP"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.VanderbeiLP_SelfDual_euclidNorm",
+     "local": "VanderbeiLP.SelfDual.euclidNorm",
+     "module": "Definitions.Def_VanderbeiLP_SelfDual_HomogeneousSelfDual"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.WrightPDIPM_Infeasible_norm2",
+     "local": "WrightPDIPM.Infeasible.norm2",
+     "module": "Definitions.Def_WrightPDIPM_Infeasible_IPF"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.WrightPDIPM_PathFollowing_norm2",
+     "local": "WrightPDIPM.PathFollowing.norm2",
+     "module": "Definitions.Def_WrightPDIPM_PathFollowing_Setup"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.WrightPDIPM_Potential_norm2",
+     "local": "WrightPDIPM.Potential.norm2",
+     "module": "Definitions.Def_WrightPDIPM_Potential_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.WrightPDIPM_SelfDual_norm2",
+     "local": "WrightPDIPM.SelfDual.norm2",
+     "module": "Definitions.Def_WrightPDIPM_SelfDual_Setup"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.WrightPDIPM_Termination_norm2",
+     "local": "WrightPDIPM.Termination.norm2",
+     "module": "Definitions.Def_WrightPDIPM_Termination_Setup"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.YeIPA_Center_norm2",
+     "local": "YeIPA.Center.norm2",
+     "module": "Definitions.Def_YeIPA_Center_AnalyticCenter"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.YeIPA_LP_norm2",
+     "local": "YeIPA.LP.norm2",
+     "module": "Definitions.Def_YeIPA_LP_PotentialReduction"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.YeIPA_MCP_norm2",
+     "local": "YeIPA.MCP.norm2",
+     "module": "Definitions.Def_YeIPA_MCP_HomogeneousModel"
+    },
+    {
+     "name": "ORCore.Bridge.l2Norm.YeIPA_WorstCase_norm2",
+     "local": "YeIPA.WorstCase.norm2",
+     "module": "Definitions.Def_YeIPA_WorstCase_RankOneUpdate"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.l1Norm",
+   "module": "Definitions.Def_ORCore_L0_l1Norm",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ ℝ ∑ x1 , | x2 x1 |",
+   "taken_from": "Definitions.Def_LagrangeRank_Debias_Setting",
+   "local_names": [
+    "l1",
+    "l1Norm",
+    "l1norm",
+    "norm1",
+    "sumNorm"
+   ],
+   "copies": 27,
+   "files": 27,
+   "works": 35,
+   "bridged": 27,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.l1Norm.ApproxSparseHDSL_ExcessRisk_l1",
+     "local": "ApproxSparseHDSL.ExcessRisk.l1",
+     "module": "Definitions.Def_ApproxSparseHDSL_ExcessRisk_Penalty"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.AstromPOMDP_Bounds_l1",
+     "local": "AstromPOMDP.Bounds.l1",
+     "module": "Definitions.Def_AstromPOMDP_Bounds_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.AstromPOMDP_Reduction_l1",
+     "local": "AstromPOMDP.Reduction.l1",
+     "module": "Definitions.Def_AstromPOMDP_Reduction_Belief"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.BastaniBayati_LassoBandit_l1Norm",
+     "local": "BastaniBayati.LassoBandit.l1Norm",
+     "module": "Definitions.Def_BastaniBayati_LassoBandit_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.BellmanDP_Games_l1norm",
+     "local": "BellmanDP.Games.l1norm",
+     "module": "Definitions.Def_BellmanDP_Games_MultiStage"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.CandesTao_Decoding_l1Norm",
+     "local": "CandesTao.Decoding.l1Norm",
+     "module": "Definitions.Def_CandesTao_Decoding_Norms"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.ChenWhitt93_Reflection_l1",
+     "local": "ChenWhitt93.Reflection.l1",
+     "module": "Definitions.Def_ChenWhitt93_Reflection_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.DiscreteChoiceProx_Simplex_norm1",
+     "local": "DiscreteChoiceProx.Simplex.norm1",
+     "module": "Definitions.Def_DiscreteChoiceProx_Simplex_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.FriezeKannan_CutDecomp_l1Norm",
+     "local": "FriezeKannan.CutDecomp.l1Norm",
+     "module": "Definitions.Def_FriezeKannan_CutDecomp_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.GMCPBandit_Regret_l1",
+     "local": "GMCPBandit.Regret.l1",
+     "module": "Definitions.Def_GMCPBandit_Regret_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.HighDimProb_SparseRecovery_l1Norm",
+     "local": "HighDimProb.SparseRecovery.l1Norm",
+     "module": "Definitions.Def_HighDimProb_SparseRecovery_L1Norm"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.HighDimStat_SparseLinear_l1Norm",
+     "local": "HighDimStat.SparseLinear.l1Norm",
+     "module": "Definitions.Def_HighDimStat_SparseLinear_L1Norm"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.HoffmanBound_ErrorBound_sumNorm",
+     "local": "HoffmanBound.ErrorBound.sumNorm",
+     "module": "Definitions.Def_HoffmanBound_ErrorBound_NormConstants"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.KLTNuclear_Lasso_l1Norm",
+     "local": "KLTNuclear.Lasso.l1Norm",
+     "module": "Definitions.Def_KLTNuclear_Lasso_Lasso"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.KurtzProtter91_Integrals_l1norm",
+     "local": "KurtzProtter91.Integrals.l1norm",
+     "module": "Definitions.Def_KurtzProtter91_Integrals_Skorohod"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.LagrangeRank_Debias_l1Norm",
+     "local": "LagrangeRank.Debias.l1Norm",
+     "module": "Definitions.Def_LagrangeRank_Debias_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.LassoDantzig_Lasso_l1Norm",
+     "local": "LassoDantzig.Lasso.l1Norm",
+     "module": "Definitions.Def_LassoDantzig_Lasso_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.LuoSunLiu_DIP_l1",
+     "local": "LuoSunLiu.DIP.l1",
+     "module": "Definitions.Def_LuoSunLiu_DIP_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.ManyServerQED_Scheduling_l1norm",
+     "local": "ManyServerQED.Scheduling.l1norm",
+     "module": "Definitions.Def_ManyServerQED_Scheduling_Diffusion"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.MatousekLP_SparseRecovery_l1Norm",
+     "local": "MatousekLP.SparseRecovery.l1Norm",
+     "module": "Definitions.Def_MatousekLP_SparseRecovery_BasisPursuit"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.PipelineInterv_Welfare_l1",
+     "local": "PipelineInterv.Welfare.l1",
+     "module": "Definitions.Def_PipelineInterv_Welfare_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.RegLearnGames_TotalRegret_l1",
+     "local": "RegLearnGames.TotalRegret.l1",
+     "module": "Definitions.Def_RegLearnGames_TotalRegret_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.RobustMultitask_Estimator_l1",
+     "local": "RobustMultitask.Estimator.l1",
+     "module": "Definitions.Def_RobustMultitask_Estimator_VectorNotation"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.RobustRegLasso_WorstCaseExp_l1norm",
+     "local": "RobustRegLasso.WorstCaseExp.l1norm",
+     "module": "Definitions.Def_RobustRegLasso_WorstCaseExp_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.SubsetShrink_Events_l1",
+     "local": "SubsetShrink.Events.l1",
+     "module": "Definitions.Def_SubsetShrink_Events_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.VanderbeiLP_PathFollowing_norm1",
+     "local": "VanderbeiLP.PathFollowing.norm1",
+     "module": "Definitions.Def_VanderbeiLP_PathFollowing_PathFollowingMethod"
+    },
+    {
+     "name": "ORCore.Bridge.l1Norm.XuMannorRobust_Lasso_l1norm",
+     "local": "XuMannorRobust.Lasso.l1norm",
+     "module": "Definitions.Def_XuMannorRobust_Lasso_LassoFormulation"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.itoStepSum",
+   "module": "Definitions.Def_ORCore_L0_itoStepSum",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x2:ℕ x3:ℕ → T1 → ℝ x4:T1 x5:NNReal → T1 → ℝ x6:NNReal ⊢ ℝ ∑ x1 ∈ range ( 2 ^ x2 ) , x3 x1 x4 * ( x5 ( ( ( x1 : NNReal ) + 1 ) * x6 / ( 2 : NNReal ) ^ x2 ) x4 - x5 ( ( x1 : NNReal ) * x6 / ( 2 : NNReal ) ^ x2 ) x4 )",
+   "taken_from": "Definitions.Def_EthierKurtz_itoStepSum",
+   "local_names": [
+    "itoStepSum"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 34,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.itoStepSum.EthierKurtz_itoStepSum",
+     "local": "EthierKurtz.itoStepSum",
+     "module": "Definitions.Def_EthierKurtz_itoStepSum"
+    },
+    {
+     "name": "ORCore.Bridge.itoStepSum.EthierKurtz_itoStepSum_2",
+     "local": "EthierKurtz.itoStepSum",
+     "module": "Definitions.Def_auto_M05_f3f59_EthierKurtz_itoStepSum"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.lpValue",
+   "module": "Definitions.Def_ORCore_L0_lpValue",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:Set ( T1 → ℝ ) x3:T1 → ℝ ⊢ EReal ⨅ x1 ∈ x2 , ( ( x3 ⬝ᵥ x1 : ℝ ) : EReal )",
+   "taken_from": "Definitions.Def_Polyhedron",
+   "local_names": [
+    "lpValue",
+    "supportInf"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 27,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.lpValue.LinearOptimization_lpValue",
+     "local": "LinearOptimization.lpValue",
+     "module": "Definitions.Def_Polyhedron"
+    },
+    {
+     "name": "ORCore.Bridge.lpValue.UCConvexHull_OneUC_supportInf",
+     "local": "UCConvexHull.OneUC.supportInf",
+     "module": "Definitions.Def_UCConvexHull_OneUC_HullTools"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.productWeight",
+   "module": "Definitions.Def_ORCore_L0_productWeight",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:∀ x1 , x4 x1 → ℝ x3:∀ x1 , x4 x1 ⊢ ℝ ∏ x1 , x2 x1 ( x3 x1 )",
+   "taken_from": "Definitions.Def_OAIQ17Ks000",
+   "local_names": [
+    "productMeasure",
+    "productWeight",
+    "profileProb"
+   ],
+   "copies": 3,
+   "files": 3,
+   "works": 26,
+   "bridged": 3,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.productWeight.DecompGames_Duplication_productMeasure",
+     "local": "DecompGames.Duplication.productMeasure",
+     "module": "Definitions.Def_DecompGames_Duplication_Games"
+    },
+    {
+     "name": "ORCore.Bridge.productWeight.OAI_KServer_PartitionProbabilities_productWeight",
+     "local": "OAI.KServer.PartitionProbabilities.productWeight",
+     "module": "Definitions.Def_OAIQ17Ks000"
+    },
+    {
+     "name": "ORCore.Bridge.productWeight.AGT_profileProb",
+     "local": "AGT.profileProb",
+     "module": "Definitions.Def_agt_games"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.sumOn",
+   "module": "Definitions.Def_ORCore_L0_sumOn",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:Finset T1 x3:T1 → ℝ ⊢ ℝ ∑ x1 ∈ x2 , x3 x1",
+   "taken_from": "Definitions.Def_FordFulkerson58_ArcChain_Labeling",
+   "local_names": [
+    "mass",
+    "SumOver",
+    "xSum",
+    "xsum",
+    "setTime"
+   ],
+   "copies": 28,
+   "files": 27,
+   "works": 23,
+   "bridged": 28,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.sumOn.AlgMechDesign_Local_setTime",
+     "local": "AlgMechDesign.Local.setTime",
+     "module": "Definitions.Def_AlgMechDesign_Local_Prices"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.AlgMechDesign_LowerBound_taskTime",
+     "local": "AlgMechDesign.LowerBound.taskTime",
+     "module": "Definitions.Def_AlgMechDesign_LowerBound_Model"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.AnyPriceShare_Bidding_addVal",
+     "local": "AnyPriceShare.Bidding.addVal",
+     "module": "Definitions.Def_AnyPriceShare_Bidding_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.BootRobust_Perf_mass",
+     "local": "BootRobust.Perf.mass",
+     "module": "Definitions.Def_BootRobust_Perf_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.CompetitiveChores_IndivisibleRounding_setPrice",
+     "local": "CompetitiveChores.IndivisibleRounding.setPrice",
+     "module": "Definitions.Def_CompetitiveChores_IndivisibleRounding_Indivisible"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.CurvatureSubmod_LocalSearch_linFun",
+     "local": "CurvatureSubmod.LocalSearch.linFun",
+     "module": "Definitions.Def_CurvatureSubmod_LocalSearch_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.Disjunctive_Dominants_SumOver",
+     "local": "Disjunctive.Dominants.SumOver",
+     "module": "Definitions.Def_Disjunctive_Dominants_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.Disjunctive_ExtendedFormulations_xSum",
+     "local": "Disjunctive.ExtendedFormulations.xSum",
+     "module": "Definitions.Def_Disjunctive_ExtendedFormulations_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.Disjunctive_ExtendedFormulations_xSum_2",
+     "local": "Disjunctive.ExtendedFormulations.xSum",
+     "module": "Definitions.Def_Disjunctive_ExtendedFormulations_Basic_v2"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.Disjunctive_Polymatroids_SumOver",
+     "local": "Disjunctive.Polymatroids.SumOver",
+     "module": "Definitions.Def_Disjunctive_Polymatroids_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.FordFulkerson58_ArcChain_chainLength",
+     "local": "FordFulkerson58.ArcChain.chainLength",
+     "module": "Definitions.Def_FordFulkerson58_ArcChain_Labeling"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.GenericBudgets_AlmostEqual_price",
+     "local": "GenericBudgets.AlmostEqual.price",
+     "module": "Definitions.Def_GenericBudgets_AlmostEqual_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.IwataFF_SFM_xsum",
+     "local": "IwataFF.SFM.xsum",
+     "module": "Definitions.Def_IwataFF_SFM_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.LSWCuttingPlane_SFMArcs_ysum",
+     "local": "LSWCuttingPlane.SFMArcs.ysum",
+     "module": "Definitions.Def_LSWCuttingPlane_SFMArcs_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.LeightonRao_Product_piSum",
+     "local": "LeightonRao.Product.piSum",
+     "module": "Definitions.Def_LeightonRao_Product_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.LocalSearchFL_UFL_costF",
+     "local": "LocalSearchFL.UFL.costF",
+     "module": "Definitions.Def_LocalSearchFL_UFL_uflCost"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.MatroidProphetKW_Single_wt",
+     "local": "MatroidProphetKW.Single.wt",
+     "module": "Definitions.Def_MatroidProphetKW_Single_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.MultiStoreAssort_SQR_Vs",
+     "local": "MultiStoreAssort.SQR.Vs",
+     "module": "Definitions.Def_MultiStoreAssort_SQR_Model"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.OAI_KServer_AnchorTravel_mass",
+     "local": "OAI.KServer.AnchorTravel.mass",
+     "module": "Definitions.Def_OAIQ17Ks000"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.OAI_KServer_Rounding_countingMass",
+     "local": "OAI.KServer.Rounding.countingMass",
+     "module": "Definitions.Def_OAIQ17Ks000"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.OceanicGames_Interior_wsum",
+     "local": "OceanicGames.Interior.wsum",
+     "module": "Definitions.Def_OceanicGames_Interior_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.PBElicit_RandThresh_cost",
+     "local": "PBElicit.RandThresh.cost",
+     "module": "Definitions.Def_PBElicit_RandThresh_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.PriceOfStability_Undirected_setCost",
+     "local": "PriceOfStability.Undirected.setCost",
+     "module": "Definitions.Def_PriceOfStability_Undirected_Model"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.ProviderGuarantee_Bound_val",
+     "local": "ProviderGuarantee.Bound.val",
+     "module": "Definitions.Def_ProviderGuarantee_Bound_Model"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.SchrijverSFM_Alg_xsum",
+     "local": "SchrijverSFM.Alg.xsum",
+     "module": "Definitions.Def_SchrijverSFM_Alg_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.SendSplit_DPEquations_demandSum",
+     "local": "SendSplit.DPEquations.demandSum",
+     "module": "Definitions.Def_SendSplit_DPEquations_Subproblem"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.StatComplexityDM_LowerBound_eventMass",
+     "local": "StatComplexityDM.LowerBound.eventMass",
+     "module": "Definitions.Def_StatComplexityDM_LowerBound_History"
+    },
+    {
+     "name": "ORCore.Bridge.sumOn.WilliamsonShmoys_coverCost",
+     "local": "WilliamsonShmoys.coverCost",
+     "module": "Definitions.Def_WilliamsonShmoys_SetCoverFrequency"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.indicatorVec",
+   "module": "Definitions.Def_ORCore_L0_indicatorVec",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:Finset T1 ⊢ T1 → ℝ fun x1 => if x1 ∈ x2 then 1 else 0",
+   "taken_from": "Definitions.Def_ChvatalPolytopes_Perfect_StablePolytope",
+   "local_names": [
+    "incidenceVector",
+    "indicator",
+    "indicatorVec",
+    "IncidenceVec",
+    "incidence"
+   ],
+   "copies": 21,
+   "files": 21,
+   "works": 23,
+   "bridged": 21,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.indicatorVec.BudgetedAffine_Budget_indic",
+     "local": "BudgetedAffine.Budget.indic",
+     "module": "Definitions.Def_BudgetedAffine_Budget_Model"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.ChvatalPolytopes_Neighbors_incidenceVector",
+     "local": "ChvatalPolytopes.Neighbors.incidenceVector",
+     "module": "Definitions.Def_ChvatalPolytopes_Neighbors_StablePolytope"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.ChvatalPolytopes_Perfect_incidenceVector",
+     "local": "ChvatalPolytopes.Perfect.incidenceVector",
+     "module": "Definitions.Def_ChvatalPolytopes_Perfect_StablePolytope"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.ChvatalPolytopes_Shared_incidenceVector",
+     "local": "ChvatalPolytopes.Shared.incidenceVector",
+     "module": "Definitions.Def_ChvatalPolytopes_Shared_StablePolytope"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.CompOT_DualAscent_indicatorVec",
+     "local": "CompOT.DualAscent.indicatorVec",
+     "module": "Definitions.Def_CompOT_DualAscent_Defs"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.ConstrainedQueueing_MaxThroughput_actVec",
+     "local": "ConstrainedQueueing.MaxThroughput.actVec",
+     "module": "Definitions.Def_ConstrainedQueueing_MaxThroughput_Model"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.Disjunctive_ExtendedFormulations_IncidenceVec",
+     "local": "Disjunctive.ExtendedFormulations.IncidenceVec",
+     "module": "Definitions.Def_Disjunctive_ExtendedFormulations_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.Disjunctive_ExtendedFormulations_IncidenceVec_2",
+     "local": "Disjunctive.ExtendedFormulations.IncidenceVec",
+     "module": "Definitions.Def_Disjunctive_ExtendedFormulations_Basic_v2"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.DoubleGreedyUSM_Fractional_indicator",
+     "local": "DoubleGreedyUSM.Fractional.indicator",
+     "module": "Definitions.Def_DoubleGreedyUSM_Fractional_Algorithm4"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.EdmondsMatching65_Polyhedron_incidence",
+     "local": "EdmondsMatching65.Polyhedron.incidence",
+     "module": "Definitions.Def_EdmondsMatching65_Polyhedron_Graph"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.FuzzyGames_NTUCore_coal",
+     "local": "FuzzyGames.NTUCore.coal",
+     "module": "Definitions.Def_FuzzyGames_NTUCore_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.GradDOvS_Submod_ind",
+     "local": "GradDOvS.Submod.ind",
+     "module": "Definitions.Def_GradDOvS_Submod_Model"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.LovaszSchrijver_Defect_chi",
+     "local": "LovaszSchrijver.Defect.chi",
+     "module": "Definitions.Def_LovaszSchrijver_Defect_StableSet"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.LovaszSchrijver_NPlus_chi",
+     "local": "LovaszSchrijver.NPlus.chi",
+     "module": "Definitions.Def_LovaszSchrijver_NPlus_StableSet"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.Lubbecke2005_SubcolumnPricing_incidence",
+     "local": "Lubbecke2005.SubcolumnPricing.incidence",
+     "module": "Definitions.Def_Lubbecke2005_SubcolumnPricing_Columns"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.OnlineCRS_Submod_indicatorVec",
+     "local": "OnlineCRS.Submod.indicatorVec",
+     "module": "Definitions.Def_OnlineCRS_Submod_Model"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.OptimumBranchings_Polytope_incidenceVector",
+     "local": "OptimumBranchings.Polytope.incidenceVector",
+     "module": "Definitions.Def_OptimumBranchings_Polytope_Graph"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.ProductMixAuction_Allocate_indicator",
+     "local": "ProductMixAuction.Allocate.indicator",
+     "module": "Definitions.Def_ProductMixAuction_Allocate_Algorithm"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.SteinitzExchange_LocalSupermod_charVec",
+     "local": "SteinitzExchange.LocalSupermod.charVec",
+     "module": "Definitions.Def_SteinitzExchange_LocalSupermod_IntegralBaseSet"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.StochasticProg_IntegerLShaped_indicator",
+     "local": "StochasticProg.IntegerLShaped.indicator",
+     "module": "Definitions.Def_StochasticProg_IntegerLShaped_Instance"
+    },
+    {
+     "name": "ORCore.Bridge.indicatorVec.TraceAdopt_LPReform_ind",
+     "local": "TraceAdopt.LPReform.ind",
+     "module": "Definitions.Def_TraceAdopt_LPReform_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsConvexBody",
+   "module": "Definitions.Def_ORCore_L0_IsConvexBody",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x1:Set ( EuclideanSpace ℝ T1 ) ⊢ Prop IsCompact x1 ∧ Convex ℝ x1 ∧ ( interior x1 ) . Nonempty",
+   "taken_from": "Definitions.Def_PettyProjectionVolume",
+   "local_names": [
+    "IsConvexBody"
+   ],
+   "copies": 3,
+   "files": 3,
+   "works": 22,
+   "bridged": 3,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsConvexBody.ConvexOptAlg_CenterGravity_IsConvexBody",
+     "local": "ConvexOptAlg.CenterGravity.IsConvexBody",
+     "module": "Definitions.Def_ConvexOptAlg_CenterGravity_Defs"
+    },
+    {
+     "name": "ORCore.Bridge.IsConvexBody.EntropicBarrier_Universal_IsConvexBody",
+     "local": "EntropicBarrier.Universal.IsConvexBody",
+     "module": "Definitions.Def_EntropicBarrier_Universal_EntropicBarrier"
+    },
+    {
+     "name": "ORCore.Bridge.IsConvexBody.OAI_PettyProjection_IsConvexBody",
+     "local": "OAI.PettyProjection.IsConvexBody",
+     "module": "Definitions.Def_PettyProjectionVolume"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.boolSign",
+   "module": "Definitions.Def_ORCore_L0_boolSign",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:Bool ⊢ ℝ if x1 then 1 else - 1",
+   "taken_from": "Definitions.Def_DRLogReg_Reformulation_Core",
+   "local_names": [
+    "sgn",
+    "spin",
+    "signVal",
+    "pm",
+    "lab"
+   ],
+   "copies": 22,
+   "files": 22,
+   "works": 21,
+   "bridged": 22,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.boolSign.BartlettNN_Margin_pm",
+     "local": "BartlettNN.Margin.pm",
+     "module": "Definitions.Def_BartlettNN_Margin_Classification"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.ConvexOptAlg_GoemansWilliamson_signOfBool",
+     "local": "ConvexOptAlg.GoemansWilliamson.signOfBool",
+     "module": "Definitions.Def_ConvexOptAlg_GoemansWilliamson_Defs"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.DRLogReg_Reformulation_sgn",
+     "local": "DRLogReg.Reformulation.sgn",
+     "module": "Definitions.Def_DRLogReg_Reformulation_Core"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.DRLogReg_RiskEstimation_sgn",
+     "local": "DRLogReg.RiskEstimation.sgn",
+     "module": "Definitions.Def_DRLogReg_RiskEstimation_Core"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.DynAssortPers_TypeDist_sgn",
+     "local": "DynAssortPers.TypeDist.sgn",
+     "module": "Definitions.Def_DynAssortPers_TypeDist_Estimator"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.FirstPriceLearning_NonIID_pm",
+     "local": "FirstPriceLearning.NonIID.pm",
+     "module": "Definitions.Def_FirstPriceLearning_NonIID_HardInstance"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.InfoGen_HighProb_sgn",
+     "local": "InfoGen.HighProb.sgn",
+     "module": "Definitions.Def_InfoGen_HighProb_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.InputSparsity_Embed_sgn",
+     "local": "InputSparsity.Embed.sgn",
+     "module": "Definitions.Def_InputSparsity_Embed_SparseEmbedding"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.IsingLTL_BeliefProp_spin",
+     "local": "IsingLTL.BeliefProp.spin",
+     "module": "Definitions.Def_IsingLTL_BeliefProp_IsingModel"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.IsingLTL_FreeEntropy_spin",
+     "local": "IsingLTL.FreeEntropy.spin",
+     "module": "Definitions.Def_IsingLTL_FreeEntropy_IsingModel"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.LimitedPriceChanges_LowerBound_sign",
+     "local": "LimitedPriceChanges.LowerBound.sign",
+     "module": "Definitions.Def_LimitedPriceChanges_LowerBound_Hierarchy"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.OptimalRLS_Individual_sgn",
+     "local": "OptimalRLS.Individual.sgn",
+     "module": "Definitions.Def_OptimalRLS_Individual_Model"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.PrescAnalytics_ERM_signOf",
+     "local": "PrescAnalytics.ERM.signOf",
+     "module": "Definitions.Def_PrescAnalytics_ERM_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.RadGauss_RiskBound_signVal",
+     "local": "RadGauss.RiskBound.signVal",
+     "module": "Definitions.Def_RadGauss_RiskBound_rademacherComplexity"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.RobustGeneralization_BernLower_lab",
+     "local": "RobustGeneralization.BernLower.lab",
+     "module": "Definitions.Def_RobustGeneralization_BernLower_Model"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.RobustGeneralization_BernUpper_lab",
+     "local": "RobustGeneralization.BernUpper.lab",
+     "module": "Definitions.Def_RobustGeneralization_BernUpper_Model"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.SBMThreshold_Main_spin",
+     "local": "SBMThreshold.Main.spin",
+     "module": "Definitions.Def_SBMThreshold_Main_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.SantosHirsch_Counter_sgn",
+     "local": "SantosHirsch.Counter.sgn",
+     "module": "Definitions.Def_SantosHirsch_Counter_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.StochLinOpt_LowerBound_signVal",
+     "local": "StochLinOpt.LowerBound.signVal",
+     "module": "Definitions.Def_StochLinOpt_LowerBound_circleBandit"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.SymmetricRendezvousLine_orient",
+     "local": "SymmetricRendezvousLine.orient",
+     "module": "Definitions.Def_SymmetricRendezvousLine_defs"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.UnderstandingML_sgn",
+     "local": "UnderstandingML.sgn",
+     "module": "Definitions.Def_UnderstandingML_Boosting"
+    },
+    {
+     "name": "ORCore.Bridge.boolSign.WassFSG_Lip_signVal",
+     "local": "WassFSG.Lip.signVal",
+     "module": "Definitions.Def_WassFSG_Lip_Rademacher"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsStochastic",
+   "module": "Definitions.Def_ORCore_L0_IsStochastic",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x3:T1 → T1 → ℝ ⊢ Prop ( ∀ x1 x2 , 0 ≤ x3 x1 x2 ) ∧ ∀ x1 , ∑ x2 , x3 x1 x2 = 1",
+   "taken_from": "Definitions.Def_ObsCostMDP_WellPosed_OCM",
+   "local_names": [
+    "IsStochastic",
+    "IsMarkovMatrix",
+    "IsRoutingMatrix",
+    "Stoch",
+    "IsTransitionMatrix"
+   ],
+   "copies": 10,
+   "files": 10,
+   "works": 21,
+   "bridged": 10,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsStochastic.BlackwellDiscreteDP_NearOne_IsMarkovMatrix",
+     "local": "BlackwellDiscreteDP.NearOne.IsMarkovMatrix",
+     "module": "Definitions.Def_BlackwellDiscreteDP_NearOne_LimitMatrix"
+    },
+    {
+     "name": "ORCore.Bridge.IsStochastic.FiniteTD_Markov_IsStochastic",
+     "local": "FiniteTD.Markov.IsStochastic",
+     "module": "Definitions.Def_FiniteTD_Markov_Chain"
+    },
+    {
+     "name": "ORCore.Bridge.IsStochastic.LowRankMarkov_RankMLE_IsStochastic",
+     "local": "LowRankMarkov.RankMLE.IsStochastic",
+     "module": "Definitions.Def_LowRankMarkov_RankMLE_Chain"
+    },
+    {
+     "name": "ORCore.Bridge.IsStochastic.MarkovInterference_DQBias_IsStochastic",
+     "local": "MarkovInterference.DQBias.IsStochastic",
+     "module": "Definitions.Def_MarkovInterference_DQBias_Chain"
+    },
+    {
+     "name": "ORCore.Bridge.IsStochastic.ObsCostMDP_WellPosed_IsStochastic",
+     "local": "ObsCostMDP.WellPosed.IsStochastic",
+     "module": "Definitions.Def_ObsCostMDP_WellPosed_OCM"
+    },
+    {
+     "name": "ORCore.Bridge.IsStochastic.QueueingFundamentals_Networks_IsRoutingMatrix",
+     "local": "QueueingFundamentals.Networks.IsRoutingMatrix",
+     "module": "Definitions.Def_QueueingFundamentals_Networks_ClosedJackson"
+    },
+    {
+     "name": "ORCore.Bridge.IsStochastic.QueueingFundamentals_Numerical_IsStochastic",
+     "local": "QueueingFundamentals.Numerical.IsStochastic",
+     "module": "Definitions.Def_QueueingFundamentals_Numerical_Uniformization"
+    },
+    {
+     "name": "ORCore.Bridge.IsStochastic.SqrtAgreement_SRA_Stoch",
+     "local": "SqrtAgreement.SRA.Stoch",
+     "module": "Definitions.Def_SqrtAgreement_SRA_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsStochastic.MarkovEntanglement_IsTransitionMatrix",
+     "local": "MarkovEntanglement.IsTransitionMatrix",
+     "module": "Definitions.Def_markov_entanglement"
+    },
+    {
+     "name": "ORCore.Bridge.IsStochastic.MarkovMixing_IsStochastic",
+     "local": "MarkovMixing.IsStochastic",
+     "module": "Definitions.Def_mm_basic"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.mean",
+   "module": "Definitions.Def_ORCore_L0_mean",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x2:Measure ℝ ⊢ ℝ ∫ x1 , x1 ∂ x2",
+   "taken_from": "Definitions.Def_SupplyChainTheory_contracts",
+   "local_names": [
+    "mean",
+    "meanDemand",
+    "meanOf",
+    "claimMean",
+    "rhobar"
+   ],
+   "copies": 18,
+   "files": 18,
+   "works": 20,
+   "bridged": 18,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.mean.CachonCoord_Newsvendor_meanDemand",
+     "local": "CachonCoord.Newsvendor.meanDemand",
+     "module": "Definitions.Def_CachonCoord_Newsvendor_Contracts"
+    },
+    {
+     "name": "ORCore.Bridge.mean.CappeKLUCB_Empirical_mean",
+     "local": "CappeKLUCB.Empirical.mean",
+     "module": "Definitions.Def_CappeKLUCB_Empirical_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.mean.DynReinsDiv_HJB_claimMean",
+     "local": "DynReinsDiv.HJB.claimMean",
+     "module": "Definitions.Def_DynReinsDiv_HJB_Model"
+    },
+    {
+     "name": "ORCore.Bridge.mean.ExplodingOffer_Mrl_mean",
+     "local": "ExplodingOffer.Mrl.mean",
+     "module": "Definitions.Def_ExplodingOffer_Mrl_Model"
+    },
+    {
+     "name": "ORCore.Bridge.mean.GIGnBounds_Tail_mean",
+     "local": "GIGnBounds.Tail.mean",
+     "module": "Definitions.Def_GIGnBounds_Tail_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.mean.LootBox_TB_mean",
+     "local": "LootBox.TB.mean",
+     "module": "Definitions.Def_LootBox_TB_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.mean.MDPFinance_POMDPFinance_rhobar",
+     "local": "MDPFinance.POMDPFinance.rhobar",
+     "module": "Definitions.Def_MDPFinance_POMDPFinance_Binomial"
+    },
+    {
+     "name": "ORCore.Bridge.mean.NetTraffic_OnOffFBM_mean",
+     "local": "NetTraffic.OnOffFBM.mean",
+     "module": "Definitions.Def_NetTraffic_OnOffFBM_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.mean.NetTraffic_OnOffStable_mean",
+     "local": "NetTraffic.OnOffStable.mean",
+     "module": "Definitions.Def_NetTraffic_OnOffStable_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.mean.NetTraffic_PoissonStable_muOn",
+     "local": "NetTraffic.PoissonStable.muOn",
+     "module": "Definitions.Def_NetTraffic_PoissonStable_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.mean.PoolOrNot_Moderate_meanPWT",
+     "local": "PoolOrNot.Moderate.meanPWT",
+     "module": "Definitions.Def_PoolOrNot_Moderate_Waiting"
+    },
+    {
+     "name": "ORCore.Bridge.mean.QueueingFundamentals_Bounds_meanWait",
+     "local": "QueueingFundamentals.Bounds.meanWait",
+     "module": "Definitions.Def_QueueingFundamentals_Bounds_GG1"
+    },
+    {
+     "name": "ORCore.Bridge.mean.QueueingFundamentals_GG1_meanOf",
+     "local": "QueueingFundamentals.GG1.meanOf",
+     "module": "Definitions.Def_QueueingFundamentals_GG1_Lindley"
+    },
+    {
+     "name": "ORCore.Bridge.mean.QueueingFundamentals_MG1_meanService",
+     "local": "QueueingFundamentals.MG1.meanService",
+     "module": "Definitions.Def_QueueingFundamentals_MG1_embeddedChain"
+    },
+    {
+     "name": "ORCore.Bridge.mean.SuReturns_PartialRefunds_meanValuation",
+     "local": "SuReturns.PartialRefunds.meanValuation",
+     "module": "Definitions.Def_SuReturns_PartialRefunds_Model"
+    },
+    {
+     "name": "ORCore.Bridge.mean.SupplyChainTheory_meanDemand",
+     "local": "SupplyChainTheory.meanDemand",
+     "module": "Definitions.Def_SupplyChainTheory_contracts"
+    },
+    {
+     "name": "ORCore.Bridge.mean.TerminalRank_Equilibrium_meanOf",
+     "local": "TerminalRank.Equilibrium.meanOf",
+     "module": "Definitions.Def_TerminalRank_Equilibrium_Model"
+    },
+    {
+     "name": "ORCore.Bridge.mean.ValuePersPricing_Deviation_mean",
+     "local": "ValuePersPricing.Deviation.mean",
+     "module": "Definitions.Def_ValuePersPricing_Deviation_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsProperFn",
+   "module": "Definitions.Def_ORCore_L0_IsProperFn",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x2:T1 → EReal ⊢ Prop ( ∀ x1 , x2 x1 ≠ ⊥ ) ∧ ∃ x1 , x2 x1 ≠ ⊤",
+   "taken_from": "Definitions.Def_NonconvexSplitting_Shared_StandingAssumptions",
+   "local_names": [
+    "IsProperFn",
+    "EProper",
+    "IsProper",
+    "IsProperConvex"
+   ],
+   "copies": 9,
+   "files": 9,
+   "works": 20,
+   "bridged": 9,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsProperFn.ConvexSDDP_Det_EProper",
+     "local": "ConvexSDDP.Det.EProper",
+     "module": "Definitions.Def_ConvexSDDP_Det_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.IsProperFn.GenNewtonSubgrad_ProxReg_IsProperFn",
+     "local": "GenNewtonSubgrad.ProxReg.IsProperFn",
+     "module": "Definitions.Def_GenNewtonSubgrad_ProxReg_VarAnalysis"
+    },
+    {
+     "name": "ORCore.Bridge.IsProperFn.InertialFB_IFB_IsProperFn",
+     "local": "InertialFB.IFB.IsProperFn",
+     "module": "Definitions.Def_InertialFB_IFB_ConvexAnalysis"
+    },
+    {
+     "name": "ORCore.Bridge.IsProperFn.NonconvexDRS_Tight_IsProper",
+     "local": "NonconvexDRS.Tight.IsProper",
+     "module": "Definitions.Def_NonconvexDRS_Tight_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.IsProperFn.NonconvexSplitting_ProxGrad_IsProperFn",
+     "local": "NonconvexSplitting.ProxGrad.IsProperFn",
+     "module": "Definitions.Def_NonconvexSplitting_ProxGrad_StandingAssumptions"
+    },
+    {
+     "name": "ORCore.Bridge.IsProperFn.NonconvexSplitting_Shared_IsProperFn",
+     "local": "NonconvexSplitting.Shared.IsProperFn",
+     "module": "Definitions.Def_NonconvexSplitting_Shared_StandingAssumptions"
+    },
+    {
+     "name": "ORCore.Bridge.IsProperFn.RiskAverseSDDP_Convergence_EProper",
+     "local": "RiskAverseSDDP.Convergence.EProper",
+     "module": "Definitions.Def_RiskAverseSDDP_Convergence_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.IsProperFn.RiskFunctionals_Duality_IsProperConvex",
+     "local": "RiskFunctionals.Duality.IsProperConvex",
+     "module": "Definitions.Def_RiskFunctionals_Duality_Conjugates"
+    },
+    {
+     "name": "ORCore.Bridge.IsProperFn.StochConvexProg_Duality_EProper",
+     "local": "StochConvexProg.Duality.EProper",
+     "module": "Definitions.Def_StochConvexProg_Duality_Dual"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.sumIcc",
+   "module": "Definitions.Def_ORCore_L0_sumIcc",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:ℕ x3:ℕ → ℝ ⊢ ℝ ∑ x1 ∈ Icc 1 x2 , x3 x1",
+   "taken_from": "Definitions.Def_BellWilliams2001_ThresholdPolicy_Paths",
+   "local_names": [
+    "partialSum",
+    "A",
+    "sigma",
+    "ackAttemptRate",
+    "Lsum"
+   ],
+   "copies": 10,
+   "files": 10,
+   "works": 19,
+   "bridged": 10,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.sumIcc.AdaptiveProtection_Convergence_partialSum",
+     "local": "AdaptiveProtection.Convergence.partialSum",
+     "module": "Definitions.Def_AdaptiveProtection_Convergence_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumIcc.AzumaWeightedSums_StrongLaw_A",
+     "local": "AzumaWeightedSums.StrongLaw.A",
+     "module": "Definitions.Def_AzumaWeightedSums_StrongLaw_ReversedSum"
+    },
+    {
+     "name": "ORCore.Bridge.sumIcc.BellWilliams2001_ThresholdPolicy_partialSum",
+     "local": "BellWilliams2001.ThresholdPolicy.partialSum",
+     "module": "Definitions.Def_BellWilliams2001_ThresholdPolicy_Paths"
+    },
+    {
+     "name": "ORCore.Bridge.sumIcc.ChenTeboullePMD_Rate_sigma",
+     "local": "ChenTeboullePMD.Rate.sigma",
+     "module": "Definitions.Def_ChenTeboullePMD_Rate_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumIcc.ForkJoinCtrl_Tracking_partialSum",
+     "local": "ForkJoinCtrl.Tracking.partialSum",
+     "module": "Definitions.Def_ForkJoinCtrl_Tracking_Network"
+    },
+    {
+     "name": "ORCore.Bridge.sumIcc.GenCMu_HeavyTraffic_partialSum",
+     "local": "GenCMu.HeavyTraffic.partialSum",
+     "module": "Definitions.Def_GenCMu_HeavyTraffic_Model"
+    },
+    {
+     "name": "ORCore.Bridge.sumIcc.KellyStochasticNetworks_ackAttemptRate",
+     "local": "KellyStochasticNetworks.ackAttemptRate",
+     "module": "Definitions.Def_KellyStochasticNetworks_RandomAccess"
+    },
+    {
+     "name": "ORCore.Bridge.sumIcc.MultiPriceOnline_Balance_Lsum",
+     "local": "MultiPriceOnline.Balance.Lsum",
+     "module": "Definitions.Def_MultiPriceOnline_Balance_PriceSet"
+    },
+    {
+     "name": "ORCore.Bridge.sumIcc.OfflineStochMatch_UnitPatience_Fstar",
+     "local": "OfflineStochMatch.UnitPatience.Fstar",
+     "module": "Definitions.Def_OfflineStochMatch_UnitPatience_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sumIcc.ProductFraming_Nest_EminTail",
+     "local": "ProductFraming.Nest.EminTail",
+     "module": "Definitions.Def_ProductFraming_Nest_Program"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.DetailedBalance",
+   "module": "Definitions.Def_ORCore_L0_DetailedBalance",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x3:T1 → ℝ x4:T1 → T1 → ℝ ⊢ Prop ∀ x1 x2 , x3 x1 * x4 x1 x2 = x3 x2 * x4 x2 x1",
+   "taken_from": "Definitions.Def_KellyStochasticNetworks_Balance",
+   "local_names": [
+    "DetailedBalance",
+    "BlockingBalance",
+    "IsReversible"
+   ],
+   "copies": 5,
+   "files": 5,
+   "works": 19,
+   "bridged": 5,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.DetailedBalance.KellyReversibility_Migration_BlockingBalance",
+     "local": "KellyReversibility.Migration.BlockingBalance",
+     "module": "Definitions.Def_KellyReversibility_Migration_BlockingRates"
+    },
+    {
+     "name": "ORCore.Bridge.DetailedBalance.KellyStochasticNetworks_DetailedBalance",
+     "local": "KellyStochasticNetworks.DetailedBalance",
+     "module": "Definitions.Def_KellyStochasticNetworks_Balance"
+    },
+    {
+     "name": "ORCore.Bridge.DetailedBalance.MarkovChain_IsReversible",
+     "local": "MarkovChain.IsReversible",
+     "module": "Definitions.Def_MarkovChain"
+    },
+    {
+     "name": "ORCore.Bridge.DetailedBalance.SerfozoStochasticNetworks_DetailedBalance",
+     "local": "SerfozoStochasticNetworks.DetailedBalance",
+     "module": "Definitions.Def_SerfozoStochasticNetworks_Reversible"
+    },
+    {
+     "name": "ORCore.Bridge.DetailedBalance.MarkovMixing_DetailedBalance",
+     "local": "MarkovMixing.DetailedBalance",
+     "module": "Definitions.Def_mm_basic"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.sqNorm",
+   "module": "Definitions.Def_ORCore_L0_sqNorm",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ ℝ ∑ x1 , x2 x1 ^ 2",
+   "taken_from": "Definitions.Def_RegMCBSDE_Simulation_Setting",
+   "local_names": [
+    "sqNorm",
+    "l2NormSq",
+    "sqNorm2",
+    "euclSq",
+    "sqn"
+   ],
+   "copies": 12,
+   "files": 12,
+   "works": 19,
+   "bridged": 12,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.sqNorm.EffResSparsify_ResistanceSketch_sqNorm",
+     "local": "EffResSparsify.ResistanceSketch.sqNorm",
+     "module": "Definitions.Def_EffResSparsify_ResistanceSketch_Graph"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.GloriaOtto_Variance_sqNorm",
+     "local": "GloriaOtto.Variance.sqNorm",
+     "module": "Definitions.Def_GloriaOtto_Variance_Setup"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.InputSparsity_Embed_sqNorm",
+     "local": "InputSparsity.Embed.sqNorm",
+     "module": "Definitions.Def_InputSparsity_Embed_SparseEmbedding"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.JaggiFW_Sparsity_sqNorm",
+     "local": "JaggiFW.Sparsity.sqNorm",
+     "module": "Definitions.Def_JaggiFW_Sparsity_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.KLTNuclear_Lasso_l2NormSq",
+     "local": "KLTNuclear.Lasso.l2NormSq",
+     "module": "Definitions.Def_KLTNuclear_Lasso_Lasso"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.MaGoldfarbFPC_Convergence_sqNorm2",
+     "local": "MaGoldfarbFPC.Convergence.sqNorm2",
+     "module": "Definitions.Def_MaGoldfarbFPC_Convergence_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.PowerFIPP_Charact_sqNorm",
+     "local": "PowerFIPP.Charact.sqNorm",
+     "module": "Definitions.Def_PowerFIPP_Charact_Calculus"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.ReflectedBSDE_Existence_euclSq",
+     "local": "ReflectedBSDE.Existence.euclSq",
+     "module": "Definitions.Def_ReflectedBSDE_Existence_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.RegMCBSDE_Simulation_sqn",
+     "local": "RegMCBSDE.Simulation.sqn",
+     "module": "Definitions.Def_RegMCBSDE_Simulation_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.RegretBandits_Contextual_sqNorm",
+     "local": "RegretBandits.Contextual.sqNorm",
+     "module": "Definitions.Def_RegretBandits_Contextual_Multiclass"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.RobustMultitask_Estimator_l2sq",
+     "local": "RobustMultitask.Estimator.l2sq",
+     "module": "Definitions.Def_RobustMultitask_Estimator_VectorNotation"
+    },
+    {
+     "name": "ORCore.Bridge.sqNorm.TensorComp_GD_vectorSqNorm",
+     "local": "TensorComp.GD.vectorSqNorm",
+     "module": "Definitions.Def_TensorComp_GD_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.stdNormalCdf",
+   "module": "Definitions.Def_ORCore_L0_stdNormalCdf",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:ℝ ⊢ ℝ cdf ( gaussianReal 0 1 ) x1",
+   "taken_from": "Definitions.Def_Cohen2019_Robust_Phi",
+   "local_names": [
+    "Phi",
+    "stdNormalCdf",
+    "stdNormalCDF",
+    "Φ",
+    "stdCdf"
+   ],
+   "copies": 16,
+   "files": 16,
+   "works": 19,
+   "bridged": 16,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.AMPUniversality_Polytope_Phi",
+     "local": "AMPUniversality.Polytope.Phi",
+     "module": "Definitions.Def_AMPUniversality_Polytope_Curve"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.Cohen2019_Robust_Phi",
+     "local": "Cohen2019.Robust.Phi",
+     "module": "Definitions.Def_Cohen2019_Robust_Phi"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.CryptoMembership_PerfectInfo_Phi",
+     "local": "CryptoMembership.PerfectInfo.Phi",
+     "module": "Definitions.Def_CryptoMembership_PerfectInfo_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.DurmusULA_StrongLC_Phi",
+     "local": "DurmusULA.StrongLC.Phi",
+     "module": "Definitions.Def_DurmusULA_StrongLC_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.EarlyInspect_Align_Φ",
+     "local": "EarlyInspect.Align.Φ",
+     "module": "Definitions.Def_EarlyInspect_Align_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.FZEchelon_NormalDemand_stdNormalCDF",
+     "local": "FZEchelon.NormalDemand.stdNormalCDF",
+     "module": "Definitions.Def_FZEchelon_NormalDemand_BivariateNormal"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.GittinsUCB_Patient_stdCdf",
+     "local": "GittinsUCB.Patient.stdCdf",
+     "module": "Definitions.Def_GittinsUCB_Patient_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.GreedyRS_Greedy_Phi",
+     "local": "GreedyRS.Greedy.Phi",
+     "module": "Definitions.Def_GreedyRS_Greedy_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.NonconcaveUtil_Viscosity_Phi",
+     "local": "NonconcaveUtil.Viscosity.Phi",
+     "module": "Definitions.Def_NonconcaveUtil_Viscosity_Solution"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.OptimalRLS_Individual_Phi",
+     "local": "OptimalRLS.Individual.Phi",
+     "module": "Definitions.Def_OptimalRLS_Individual_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.PreorderADI_Correlation_stdNormalCdf",
+     "local": "PreorderADI.Correlation.stdNormalCdf",
+     "module": "Definitions.Def_PreorderADI_Correlation_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.RetailVariety_Statics_stdNormalCdf",
+     "local": "RetailVariety.Statics.stdNormalCdf",
+     "module": "Definitions.Def_RetailVariety_Statics_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.Roberts1997_RWM_Phi",
+     "local": "Roberts1997.RWM.Phi",
+     "module": "Definitions.Def_Roberts1997_RWM_Speed"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.ServiceParts_Allocation_stdNormalCdf",
+     "local": "ServiceParts.Allocation.stdNormalCdf",
+     "module": "Definitions.Def_ServiceParts_Allocation_PoolingSystem"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.SysRiskPortfolio_CoER_Phi",
+     "local": "SysRiskPortfolio.CoER.Phi",
+     "module": "Definitions.Def_SysRiskPortfolio_CoER_GaussianRisk"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalCdf.WorstCaseVaR_Entropy_stdNormalCDF",
+     "local": "WorstCaseVaR.Entropy.stdNormalCDF",
+     "module": "Definitions.Def_WorstCaseVaR_Entropy_Basic"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.supVal",
+   "module": "Definitions.Def_ORCore_L0_supVal",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ ℝ ⨆ x1 , x2 x1",
+   "taken_from": "Definitions.Def_ImprovedLinBandits_UCBDelta_armModel",
+   "local_names": [
+    "top",
+    "lamMax",
+    "vmax",
+    "dMax",
+    "Lmax"
+   ],
+   "copies": 22,
+   "files": 18,
+   "works": 19,
+   "bridged": 22,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.supVal.BurnInBatch_BatchLPT_dMax",
+     "local": "BurnInBatch.BatchLPT.dMax",
+     "module": "Definitions.Def_BurnInBatch_BatchLPT_Model"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.CtxInvOpt_Pointed_lamMax",
+     "local": "CtxInvOpt.Pointed.lamMax",
+     "module": "Definitions.Def_CtxInvOpt_Pointed_EllCone"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.DIGing_Undir_Lmax",
+     "local": "DIGing.Undir.Lmax",
+     "module": "Definitions.Def_DIGing_Undir_Common"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.DIGing_Undir_muhat",
+     "local": "DIGing.Undir.muhat",
+     "module": "Definitions.Def_DIGing_Undir_Common"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.HochbaumShmoys_Uniform_largestBin",
+     "local": "HochbaumShmoys.Uniform.largestBin",
+     "module": "Definitions.Def_HochbaumShmoys_Uniform_AllPack"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.ImprovedLinBandits_UCBDelta_bestMean",
+     "local": "ImprovedLinBandits.UCBDelta.bestMean",
+     "module": "Definitions.Def_ImprovedLinBandits_UCBDelta_armModel"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.LargeCongestion_Poisson_maxU",
+     "local": "LargeCongestion.Poisson.maxU",
+     "module": "Definitions.Def_LargeCongestion_Poisson_Game"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.LeiBR_Rand_pmax",
+     "local": "LeiBR.Rand.pmax",
+     "module": "Definitions.Def_LeiBR_Rand_Constants"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.LowRankMarkov_RankMLE_piMax",
+     "local": "LowRankMarkov.RankMLE.piMax",
+     "module": "Definitions.Def_LowRankMarkov_RankMLE_Chain"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.NonuniformKuramoto_CondII_Dmax",
+     "local": "NonuniformKuramoto.CondII.Dmax",
+     "module": "Definitions.Def_NonuniformKuramoto_CondII_Constants"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.PolylogKServer_Allocation_wmax",
+     "local": "PolylogKServer.Allocation.wmax",
+     "module": "Definitions.Def_PolylogKServer_Allocation_Problem"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.ResolvingNRM_FRUpper_rMax",
+     "local": "ResolvingNRM.FRUpper.rMax",
+     "module": "Definitions.Def_ResolvingNRM_FRUpper_Model"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.ResolvingNRM_FRUpper_lamMax",
+     "local": "ResolvingNRM.FRUpper.lamMax",
+     "module": "Definitions.Def_ResolvingNRM_FRUpper_Model"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.RobustMDP_EntropyInner_vmax",
+     "local": "RobustMDP.EntropyInner.vmax",
+     "module": "Definitions.Def_RobustMDP_EntropyInner_dualFunction"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.RobustSPA_AllDist_top",
+     "local": "RobustSPA.AllDist.top",
+     "module": "Definitions.Def_RobustSPA_AllDist_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.RobustSPA_FixedReserve_top",
+     "local": "RobustSPA.FixedReserve.top",
+     "module": "Definitions.Def_RobustSPA_FixedReserve_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.RobustSPA_IID_top",
+     "local": "RobustSPA.IID.top",
+     "module": "Definitions.Def_RobustSPA_IID_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.SONATA_Undir_Ltmx",
+     "local": "SONATA.Undir.Ltmx",
+     "module": "Definitions.Def_SONATA_Undir_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.SONATA_Undir_Lmx",
+     "local": "SONATA.Undir.Lmx",
+     "module": "Definitions.Def_SONATA_Undir_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.SecretaryWD_DiscUpper_dmax",
+     "local": "SecretaryWD.DiscUpper.dmax",
+     "module": "Definitions.Def_SecretaryWD_DiscUpper_DiscountedModel"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.SecretaryWD_DiscUpper_vmax",
+     "local": "SecretaryWD.DiscUpper.vmax",
+     "module": "Definitions.Def_SecretaryWD_DiscUpper_DiscountedModel"
+    },
+    {
+     "name": "ORCore.Bridge.supVal.YuanDGD_Linear_Lh",
+     "local": "YuanDGD.Linear.Lh",
+     "module": "Definitions.Def_YuanDGD_Linear_Setting"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.frobInner",
+   "module": "Definitions.Def_ORCore_L0_frobInner",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x3:T1 → T2 → ℝ x4:T1 → T2 → ℝ ⊢ ℝ ∑ x1 , ∑ x2 , x3 x1 x2 * x4 x1 x2",
+   "taken_from": "Definitions.Def_AssignmentGame_CoreLP_Game",
+   "local_names": [
+    "frobInner",
+    "frob",
+    "traceInner",
+    "primalObj",
+    "pairing"
+   ],
+   "copies": 15,
+   "files": 15,
+   "works": 19,
+   "bridged": 15,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.frobInner.AssignmentGame_CoreLP_primalObj",
+     "local": "AssignmentGame.CoreLP.primalObj",
+     "module": "Definitions.Def_AssignmentGame_CoreLP_Game"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.CaiCandesShen_Convergence_frobInner",
+     "local": "CaiCandesShen.Convergence.frobInner",
+     "module": "Definitions.Def_CaiCandesShen_Convergence_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.CaiCandesShen_GeneralConvex_frobInner",
+     "local": "CaiCandesShen.GeneralConvex.frobInner",
+     "module": "Definitions.Def_CaiCandesShen_GeneralConvex_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.CaiCandesShen_ProximalLimit_frobInner",
+     "local": "CaiCandesShen.ProximalLimit.frobInner",
+     "module": "Definitions.Def_CaiCandesShen_ProximalLimit_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.CompOT_Assignment_frob",
+     "local": "CompOT.Assignment.frob",
+     "module": "Definitions.Def_CompOT_Assignment_Defs"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.CompOT_Barycenter_pairing",
+     "local": "CompOT.Barycenter.pairing",
+     "module": "Definitions.Def_CompOT_Barycenter_Defs"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.DermanSeqDecisions_LinProg_freqObjective",
+     "local": "DermanSeqDecisions.LinProg.freqObjective",
+     "module": "Definitions.Def_DermanSeqDecisions_LinProg_Model"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.FatkhullinPolyak_Discrete_frobInner",
+     "local": "FatkhullinPolyak.Discrete.frobInner",
+     "module": "Definitions.Def_FatkhullinPolyak_Discrete_Matrix"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.HiddenIntSDP_OracleBound_frob",
+     "local": "HiddenIntSDP.OracleBound.frob",
+     "module": "Definitions.Def_HiddenIntSDP_OracleBound_Model"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.HighDimStat_MatrixRank_traceInner",
+     "local": "HighDimStat.MatrixRank.traceInner",
+     "module": "Definitions.Def_HighDimStat_MatrixRank_Core"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.RobustAuction_ROM_innerObj",
+     "local": "RobustAuction.ROM.innerObj",
+     "module": "Definitions.Def_RobustAuction_ROM_Mechanism"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.RobustUncLP_Ellipsoidal_frob",
+     "local": "RobustUncLP.Ellipsoidal.frob",
+     "module": "Definitions.Def_RobustUncLP_Ellipsoidal_SystemC"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.RossSolandGAP_Bound_cost",
+     "local": "RossSolandGAP.Bound.cost",
+     "module": "Definitions.Def_RossSolandGAP_Bound_Model"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.SubstOverbooking_Structure_tpObjective",
+     "local": "SubstOverbooking.Structure.tpObjective",
+     "module": "Definitions.Def_SubstOverbooking_Structure_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.frobInner.WainwrightHDS_NucNorm_traceInner",
+     "local": "WainwrightHDS.NucNorm.traceInner",
+     "module": "Definitions.Def_WainwrightHDS_NucNorm_traceInner"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.normSqPoly",
+   "module": "Definitions.Def_ORCore_L0_normSqPoly",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "⊢ MvPolynomial T1 ℝ ∑ x1 , X x1 ^ 2",
+   "taken_from": "Definitions.Def_ConvexNotSOS_Octonion_Forms",
+   "local_names": [
+    "normSqPoly",
+    "radiusPolynomial"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 19,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.normSqPoly.ConvexNotSOS_Octonion_normSqPoly",
+     "local": "ConvexNotSOS.Octonion.normSqPoly",
+     "module": "Definitions.Def_ConvexNotSOS_Octonion_Forms"
+    },
+    {
+     "name": "ORCore.Bridge.normSqPoly.OAI_PettyProjection_Spherical_radiusPolynomial",
+     "local": "OAI.PettyProjection.Spherical.radiusPolynomial",
+     "module": "Definitions.Def_OAIQWPP000"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.partialSum",
+   "module": "Definitions.Def_ORCore_L0_partialSum",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:ℕ x3:ℕ → T1 → ℝ x4:T1 ⊢ ℝ ∑ x1 ∈ range x2 , x3 x1 x4",
+   "taken_from": "Definitions.Def_QueueingFundamentals_Foundations_ArrivalProcess",
+   "local_names": [
+    "partialSum",
+    "S",
+    "nTilde",
+    "Nw",
+    "RWMExpertCumulativeLoss"
+   ],
+   "copies": 12,
+   "files": 12,
+   "works": 17,
+   "bridged": 12,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.partialSum.AsympCalib_Main_nTilde",
+     "local": "AsympCalib.Main.nTilde",
+     "module": "Definitions.Def_AsympCalib_Main_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.CalibratedCE_Forecast_Nw",
+     "local": "CalibratedCE.Forecast.Nw",
+     "module": "Definitions.Def_CalibratedCE_Forecast_FracCalib"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.DurrettProbability_partialSum",
+     "local": "DurrettProbability.partialSum",
+     "module": "Definitions.Def_DurrettProbability_Series"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.FoundationsML_OnlineLearning_RWMExpertCumulativeLoss",
+     "local": "FoundationsML.OnlineLearning.RWMExpertCumulativeLoss",
+     "module": "Definitions.Def_FoundationsML_OnlineLearning_RWMExpertCumulativeLoss"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.OnlineConvexOpt_Introduction_expertLoss",
+     "local": "OnlineConvexOpt.Introduction.expertLoss",
+     "module": "Definitions.Def_OnlineConvexOpt_Introduction_Hedge"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.QueueingFundamentals_Foundations_arrivalTime",
+     "local": "QueueingFundamentals.Foundations.arrivalTime",
+     "module": "Definitions.Def_QueueingFundamentals_Foundations_ArrivalProcess"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.RobbinsSeqDesign_OptionalStopping_S",
+     "local": "RobbinsSeqDesign.OptionalStopping.S",
+     "module": "Definitions.Def_RobbinsSeqDesign_OptionalStopping_Setup"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.SelfishMiningRuin_ValueFn_arrival",
+     "local": "SelfishMiningRuin.ValueFn.arrival",
+     "module": "Definitions.Def_SelfishMiningRuin_ValueFn_Model"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.ShockWear_WearProcess_psum",
+     "local": "ShockWear.WearProcess.psum",
+     "module": "Definitions.Def_ShockWear_WearProcess_Model"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.SmithRenewal_Elementary_S",
+     "local": "SmithRenewal.Elementary.S",
+     "module": "Definitions.Def_SmithRenewal_Elementary_RenewalProcess"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.SolomonRWRE_Recurrence_partialSum",
+     "local": "SolomonRWRE.Recurrence.partialSum",
+     "module": "Definitions.Def_SolomonRWRE_Recurrence_Model"
+    },
+    {
+     "name": "ORCore.Bridge.partialSum.AGT_actionLoss",
+     "local": "AGT.actionLoss",
+     "module": "Definitions.Def_agt_regret"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.total",
+   "module": "Definitions.Def_ORCore_L0_total",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ ℝ ∑ x1 , x2 x1",
+   "taken_from": "Definitions.Def_BinPackingGap",
+   "local_names": [
+    "totalDemand",
+    "total",
+    "objective",
+    "primalValue",
+    "tme"
+   ],
+   "copies": 23,
+   "files": 22,
+   "works": 16,
+   "bridged": 23,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.total.OAI_BinPackingGap_FractionalCover_objective",
+     "local": "OAI.BinPackingGap.FractionalCover.objective",
+     "module": "Definitions.Def_BinPackingGap"
+    },
+    {
+     "name": "ORCore.Bridge.total.CachonCoord_Proportional_Model_total",
+     "local": "CachonCoord.Proportional.Model.total",
+     "module": "Definitions.Def_CachonCoord_Proportional_Game"
+    },
+    {
+     "name": "ORCore.Bridge.total.ChvatalPolytopes_SeriesParallel_primalValue",
+     "local": "ChvatalPolytopes.SeriesParallel.primalValue",
+     "module": "Definitions.Def_ChvatalPolytopes_SeriesParallel_OddCycleLP"
+    },
+    {
+     "name": "ORCore.Bridge.total.CoProdBundle_Equil_total",
+     "local": "CoProdBundle.Equil.total",
+     "module": "Definitions.Def_CoProdBundle_Equil_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.FlagshipMEA_Monopoly_tme",
+     "local": "FlagshipMEA.Monopoly.tme",
+     "module": "Definitions.Def_FlagshipMEA_Monopoly_Model"
+    },
+    {
+     "name": "ORCore.Bridge.total.LimitPoA_RegVar_totalDemand",
+     "local": "LimitPoA.RegVar.totalDemand",
+     "module": "Definitions.Def_LimitPoA_RegVar_Model"
+    },
+    {
+     "name": "ORCore.Bridge.total.MatousekLP_Codes_delsarteObjective",
+     "local": "MatousekLP.Codes.delsarteObjective",
+     "module": "Definitions.Def_MatousekLP_Codes_DelsarteLP"
+    },
+    {
+     "name": "ORCore.Bridge.total.NAPPAL_KL_LOm",
+     "local": "NAPPAL.KL.LOm",
+     "module": "Definitions.Def_NAPPAL_KL_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.NonuniformKuramoto_CondII_kappa",
+     "local": "NonuniformKuramoto.CondII.kappa",
+     "module": "Definitions.Def_NonuniformKuramoto_CondII_Constants"
+    },
+    {
+     "name": "ORCore.Bridge.total.PoWMining_CostStatics_cumCost",
+     "local": "PoWMining.CostStatics.cumCost",
+     "module": "Definitions.Def_PoWMining_CostStatics_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.PoWMining_Equilibrium_aggH",
+     "local": "PoWMining.Equilibrium.aggH",
+     "module": "Definitions.Def_PoWMining_Equilibrium_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.PoWMining_Investment_activeCumCost",
+     "local": "PoWMining.Investment.activeCumCost",
+     "module": "Definitions.Def_PoWMining_Investment_ClosedForm"
+    },
+    {
+     "name": "ORCore.Bridge.total.RunwayCPS_TotalDelay_totalDelay",
+     "local": "RunwayCPS.TotalDelay.totalDelay",
+     "module": "Definitions.Def_RunwayCPS_TotalDelay_Network"
+    },
+    {
+     "name": "ORCore.Bridge.total.SchedSurvey_O2_T₁",
+     "local": "SchedSurvey.O2.T₁",
+     "module": "Definitions.Def_SchedSurvey_O2_Model"
+    },
+    {
+     "name": "ORCore.Bridge.total.SchedSurvey_O2_T₂",
+     "local": "SchedSurvey.O2.T₂",
+     "module": "Definitions.Def_SchedSurvey_O2_Model"
+    },
+    {
+     "name": "ORCore.Bridge.total.SensitivityPoA_Continuity_totalDemand",
+     "local": "SensitivityPoA.Continuity.totalDemand",
+     "module": "Definitions.Def_SensitivityPoA_Continuity_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.SensitivityPoA_Holder_totalDemand",
+     "local": "SensitivityPoA.Holder.totalDemand",
+     "module": "Definitions.Def_SensitivityPoA_Holder_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.SensitivityPoA_Lipschitz_totalDemand",
+     "local": "SensitivityPoA.Lipschitz.totalDemand",
+     "module": "Definitions.Def_SensitivityPoA_Lipschitz_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.SensitivityPoA_NoUniform_totalDemand",
+     "local": "SensitivityPoA.NoUniform.totalDemand",
+     "module": "Definitions.Def_SensitivityPoA_NoUniform_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.SensitivityPoA_SmallDemand_totalDemand",
+     "local": "SensitivityPoA.SmallDemand.totalDemand",
+     "module": "Definitions.Def_SensitivityPoA_SmallDemand_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.SeqLoss_FixedFraction_total",
+     "local": "SeqLoss.FixedFraction.total",
+     "module": "Definitions.Def_SeqLoss_FixedFraction_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.WardropTraffic_MeanSpeed_totalFlow",
+     "local": "WardropTraffic.MeanSpeed.totalFlow",
+     "module": "Definitions.Def_WardropTraffic_MeanSpeed_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.total.WeightedMajority_Shifting_totalWeight",
+     "local": "WeightedMajority.Shifting.totalWeight",
+     "module": "Definitions.Def_WeightedMajority_Shifting_WML"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.bernWeight",
+   "module": "Definitions.Def_ORCore_L0_bernWeight",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:Bool x2:ℝ ⊢ ℝ if x1 then x2 else 1 - x2",
+   "taken_from": "Definitions.Def_OfflineStochMatch_Attenuation_Setting",
+   "local_names": [
+    "bern",
+    "prior",
+    "binaryCoinMass",
+    "bitW",
+    "bernProb"
+   ],
+   "copies": 16,
+   "files": 16,
+   "works": 16,
+   "bridged": 16,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.bernWeight.AnalystRank_Informativeness_prior",
+     "local": "AnalystRank.Informativeness.prior",
+     "module": "Definitions.Def_AnalystRank_Informativeness_Model"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.CPDNetworks_Lower_bern",
+     "local": "CPDNetworks.Lower.bern",
+     "module": "Definitions.Def_CPDNetworks_Lower_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.TwoDegenerateGraphs_binaryCoinMass",
+     "local": "TwoDegenerateGraphs.binaryCoinMass",
+     "module": "Definitions.Def_CompactnessAndDegeneracy"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.ConfoundPromo_LongRun_prior",
+     "local": "ConfoundPromo.LongRun.prior",
+     "module": "Definitions.Def_ConfoundPromo_LongRun_Model"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.CostlySeeding_EdgeQuery_bitW",
+     "local": "CostlySeeding.EdgeQuery.bitW",
+     "module": "Definitions.Def_CostlySeeding_EdgeQuery_Algorithm"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.DiffNeighbors_Bias_bernProb",
+     "local": "DiffNeighbors.Bias.bernProb",
+     "module": "Definitions.Def_DiffNeighbors_Bias_Model"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.IntCapAlloc_OrgChoice_prior1",
+     "local": "IntCapAlloc.OrgChoice.prior1",
+     "module": "Definitions.Def_IntCapAlloc_OrgChoice_Model"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.OAI_MetricKMedian_FiniteLaw_coinWeight",
+     "local": "OAI.MetricKMedian.FiniteLaw.coinWeight",
+     "module": "Definitions.Def_OAIQ053K006"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.OAI_KServer_RosterExpectation_bernoulli",
+     "local": "OAI.KServer.RosterExpectation.bernoulli",
+     "module": "Definitions.Def_OAIQ17Ks000"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.OfflineStochMatch_Attenuation_bern",
+     "local": "OfflineStochMatch.Attenuation.bern",
+     "module": "Definitions.Def_OfflineStochMatch_Attenuation_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.OfflineStochMatch_InfinitePatience_bern",
+     "local": "OfflineStochMatch.InfinitePatience.bern",
+     "module": "Definitions.Def_OfflineStochMatch_InfinitePatience_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.OnlineCombOpt_BanditLB_bernMass",
+     "local": "OnlineCombOpt.BanditLB.bernMass",
+     "module": "Definitions.Def_OnlineCombOpt_BanditLB_Games"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.RankAssort_SimpleLearn_bern",
+     "local": "RankAssort.SimpleLearn.bern",
+     "module": "Definitions.Def_RankAssort_SimpleLearn_Model"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.RegretBandits_Adversarial_bernoulliMass",
+     "local": "RegretBandits.Adversarial.bernoulliMass",
+     "module": "Definitions.Def_RegretBandits_Adversarial_BernoulliModel"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.TSTutorial_KnownStandard_prior",
+     "local": "TSTutorial.KnownStandard.prior",
+     "module": "Definitions.Def_TSTutorial_KnownStandard_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.bernWeight.TestDistancing_Equilibrium_bern",
+     "local": "TestDistancing.Equilibrium.bern",
+     "module": "Definitions.Def_TestDistancing_Equilibrium_Cascade"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.supNorm",
+   "module": "Definitions.Def_ORCore_L0_supNorm",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ ℝ ⨆ x1 , | x2 x1 |",
+   "taken_from": "Definitions.Def_RobustDP_Discounted_Bellman",
+   "local_names": [
+    "supNorm",
+    "normInf",
+    "linfNorm",
+    "maxNorm",
+    "linf"
+   ],
+   "copies": 17,
+   "files": 17,
+   "works": 16,
+   "bridged": 17,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.supNorm.AdaptiveStepIPM_WideNbhd_normInf",
+     "local": "AdaptiveStepIPM.WideNbhd.normInf",
+     "module": "Definitions.Def_AdaptiveStepIPM_WideNbhd_Neighborhoods"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.ApproxSparseHDSL_ExcessRisk_supNorm",
+     "local": "ApproxSparseHDSL.ExcessRisk.supNorm",
+     "module": "Definitions.Def_ApproxSparseHDSL_ExcessRisk_Penalty"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.DiscountedDP_Stationary_supNorm",
+     "local": "DiscountedDP.Stationary.supNorm",
+     "module": "Definitions.Def_DiscountedDP_Stationary_Operators"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.DynAssortPers_Regret_supNorm",
+     "local": "DynAssortPers.Regret.supNorm",
+     "module": "Definitions.Def_DynAssortPers_Regret_MNL"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.HighDimStat_SparseLinear_linfNorm",
+     "local": "HighDimStat.SparseLinear.linfNorm",
+     "module": "Definitions.Def_HighDimStat_SparseLinear_LInftyNorm"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.HoffmanBound_ErrorBound_maxNorm",
+     "local": "HoffmanBound.ErrorBound.maxNorm",
+     "module": "Definitions.Def_HoffmanBound_ErrorBound_NormConstants"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.LogSobolevMC_LowerBound_supNorm",
+     "local": "LogSobolevMC.LowerBound.supNorm",
+     "module": "Definitions.Def_LogSobolevMC_LowerBound_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.ModPolicyIter_Conv_supNorm",
+     "local": "ModPolicyIter.Conv.supNorm",
+     "module": "Definitions.Def_ModPolicyIter_Conv_Model"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.PipelineInterv_Welfare_supNorm",
+     "local": "PipelineInterv.Welfare.supNorm",
+     "module": "Definitions.Def_PipelineInterv_Welfare_Model"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.RobustDP_Discounted_supNorm",
+     "local": "RobustDP.Discounted.supNorm",
+     "module": "Definitions.Def_RobustDP_Discounted_Bellman"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.RobustMultitask_Estimator_linf",
+     "local": "RobustMultitask.Estimator.linf",
+     "module": "Definitions.Def_RobustMultitask_Estimator_VectorNotation"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.SubsetShrink_Events_lInf",
+     "local": "SubsetShrink.Events.lInf",
+     "module": "Definitions.Def_SubsetShrink_Events_Model"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.VanderbeiLP_PathFollowing_normInf",
+     "local": "VanderbeiLP.PathFollowing.normInf",
+     "module": "Definitions.Def_VanderbeiLP_PathFollowing_PathFollowingMethod"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.WrightPDIPM_Potential_normInf",
+     "local": "WrightPDIPM.Potential.normInf",
+     "module": "Definitions.Def_WrightPDIPM_Potential_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.YeIPA_Center_normInf",
+     "local": "YeIPA.Center.normInf",
+     "module": "Definitions.Def_YeIPA_Center_AnalyticCenter"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.YeIPA_LP_normInf",
+     "local": "YeIPA.LP.normInf",
+     "module": "Definitions.Def_YeIPA_LP_PotentialReduction"
+    },
+    {
+     "name": "ORCore.Bridge.supNorm.YeIPA_WorstCase_normInf",
+     "local": "YeIPA.WorstCase.normInf",
+     "module": "Definitions.Def_YeIPA_WorstCase_RankOneUpdate"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.risk",
+   "module": "Definitions.Def_ORCore_L0_risk",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x2:T1 → T2 → ℝ x3:T1 x4:Measure T2 ⊢ ℝ ∫ x1 , x2 x3 x1 ∂ x4",
+   "taken_from": "Definitions.Def_UnderstandingML_Framework",
+   "local_names": [
+    "risk"
+   ],
+   "copies": 4,
+   "files": 4,
+   "works": 15,
+   "bridged": 4,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.risk.LearnStability_Characterization_risk",
+     "local": "LearnStability.Characterization.risk",
+     "module": "Definitions.Def_LearnStability_Characterization_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.risk.LearnStability_ConvexSCO_risk",
+     "local": "LearnStability.ConvexSCO.risk",
+     "module": "Definitions.Def_LearnStability_ConvexSCO_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.risk.LearnStability_ERMLOO_risk",
+     "local": "LearnStability.ERMLOO.risk",
+     "module": "Definitions.Def_LearnStability_ERMLOO_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.risk.UnderstandingML_risk",
+     "local": "UnderstandingML.risk",
+     "module": "Definitions.Def_UnderstandingML_Framework"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.trueError",
+   "module": "Definitions.Def_ORCore_L0_trueError",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x1:Measure T1 x3:T1 → Bool x4:T1 → Bool ⊢ ℝ ( x1 { x2 | x3 x2 ≠ x4 x2 } ) . toReal",
+   "taken_from": "Definitions.Def_UnderstandingML_Framework",
+   "local_names": [
+    "errorOf",
+    "trueError"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 15,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.trueError.ComputationalLearning_errorOf",
+     "local": "ComputationalLearning.errorOf",
+     "module": "Definitions.Def_ComputationalLearning_PAC"
+    },
+    {
+     "name": "ORCore.Bridge.trueError.UnderstandingML_trueError",
+     "local": "UnderstandingML.trueError",
+     "module": "Definitions.Def_UnderstandingML_Framework"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.empRisk",
+   "module": "Definitions.Def_ORCore_L0_empRisk",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x2:T1 → T2 → ℝ x3:T1 x4:T3 → T2 x5:ℕ ⊢ ℝ ( ∑ x1 , x2 x3 ( x4 x1 ) ) / x5",
+   "taken_from": "Definitions.Def_UnderstandingML_Framework",
+   "local_names": [
+    "empRisk"
+   ],
+   "copies": 4,
+   "files": 4,
+   "works": 15,
+   "bridged": 4,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.empRisk.LearnStability_Characterization_empRisk",
+     "local": "LearnStability.Characterization.empRisk",
+     "module": "Definitions.Def_LearnStability_Characterization_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.empRisk.LearnStability_ConvexSCO_empRisk",
+     "local": "LearnStability.ConvexSCO.empRisk",
+     "module": "Definitions.Def_LearnStability_ConvexSCO_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.empRisk.LearnStability_ERMLOO_empRisk",
+     "local": "LearnStability.ERMLOO.empRisk",
+     "module": "Definitions.Def_LearnStability_ERMLOO_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.empRisk.UnderstandingML_empRisk",
+     "local": "UnderstandingML.empRisk",
+     "module": "Definitions.Def_UnderstandingML_Framework"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.pointMass",
+   "module": "Definitions.Def_ORCore_L0_pointMass",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x2:T1 ⊢ T1 → ℝ fun x1 => if x1 = x2 then 1 else 0",
+   "taken_from": "Definitions.Def_BlottoLP_Flow_ZeroSum",
+   "local_names": [
+    "pureLottery",
+    "CharVec",
+    "chi",
+    "pointMass",
+    "pureMixed"
+   ],
+   "copies": 13,
+   "files": 13,
+   "works": 15,
+   "bridged": 13,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.pointMass.BlottoLP_Flow_pureMixed",
+     "local": "BlottoLP.Flow.pureMixed",
+     "module": "Definitions.Def_BlottoLP_Flow_ZeroSum"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.DGPNash_Gadget_pureLottery",
+     "local": "DGPNash.Gadget.pureLottery",
+     "module": "Definitions.Def_DGPNash_Gadget_EpsNash"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.DiscreteConvex_CombinatorialB_CharVec",
+     "local": "DiscreteConvex.CombinatorialB.CharVec",
+     "module": "Definitions.Def_DiscreteConvex_CombinatorialB_CharVec"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.DiscreteConvex_CombinatorialC_CharVec",
+     "local": "DiscreteConvex.CombinatorialC.CharVec",
+     "module": "Definitions.Def_DiscreteConvex_CombinatorialC_CharVec"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.IwataFF_SFM_chi",
+     "local": "IwataFF.SFM.chi",
+     "module": "Definitions.Def_IwataFF_SFM_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.JSQHalfinWhitt_Tightness_indicatorState",
+     "local": "JSQHalfinWhitt.Tightness.indicatorState",
+     "module": "Definitions.Def_JSQHalfinWhitt_Tightness_Stationary"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.MetricalTaskSystem_Randomized_unitTask",
+     "local": "MetricalTaskSystem.Randomized.unitTask",
+     "module": "Definitions.Def_MetricalTaskSystem_Randomized_TaskDistribution"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.OAI_KServer_SingletonPayment_point",
+     "local": "OAI.KServer.SingletonPayment.point",
+     "module": "Definitions.Def_OAIQ17Ks000"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.RobustOpt2009_RobustMDP_Setup_pointMass",
+     "local": "RobustOpt2009.RobustMDP.Setup.pointMass",
+     "module": "Definitions.Def_RobustOpt2009_RobustMDP_Setup"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.SampleComplexityRL_CPI_pointMass",
+     "local": "SampleComplexityRL.CPI.pointMass",
+     "module": "Definitions.Def_SampleComplexityRL_CPI_ExactCPI"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.SchrijverSFM_Alg_chi",
+     "local": "SchrijverSFM.Alg.chi",
+     "module": "Definitions.Def_SchrijverSFM_Alg_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.TheoryOfGames_Minimax_pureVec",
+     "local": "TheoryOfGames.Minimax.pureVec",
+     "module": "Definitions.Def_TheoryOfGames_Minimax_MixedStrategy"
+    },
+    {
+     "name": "ORCore.Bridge.pointMass.WorstCaseEq_Identical_pureLottery",
+     "local": "WorstCaseEq.Identical.pureLottery",
+     "module": "Definitions.Def_WorstCaseEq_Identical_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.labeledLaw",
+   "module": "Definitions.Def_ORCore_L0_labeledLaw",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x1:Measure T1 x3:T1 → Bool ⊢ Measure ( T1 × Bool ) x1.map ( fun x2 ↦ ( x2 , x3 x2 ) )",
+   "taken_from": "Definitions.Def_UnderstandingML_Framework",
+   "local_names": [
+    "exampleLaw",
+    "labeledLaw"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 15,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.labeledLaw.ComputationalLearning_exampleLaw",
+     "local": "ComputationalLearning.exampleLaw",
+     "module": "Definitions.Def_ComputationalLearning_PAC"
+    },
+    {
+     "name": "ORCore.Bridge.labeledLaw.UnderstandingML_labeledLaw",
+     "local": "UnderstandingML.labeledLaw",
+     "module": "Definitions.Def_UnderstandingML_Framework"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.empiricalMeasure",
+   "module": "Definitions.Def_ORCore_L0_empiricalMeasure",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x1:ℕ x3:T2 → T1 ⊢ Measure T1 ( x1 : ENNReal ) ⁻ ¹ • ∑ x2 , dirac ( x3 x2 )",
+   "taken_from": "Definitions.Def_WassersteinDRO_Duality_empiricalDistribution",
+   "local_names": [
+    "empirical",
+    "empiricalMeasure",
+    "empMeasure",
+    "empiricalDistribution",
+    "empMeas"
+   ],
+   "copies": 9,
+   "files": 9,
+   "works": 15,
+   "bridged": 9,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.empiricalMeasure.LocalPF_Block_empirical",
+     "local": "LocalPF.Block.empirical",
+     "module": "Definitions.Def_LocalPF_Block_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.empiricalMeasure.MFGLimit_LDP_empMeas",
+     "local": "MFGLimit.LDP.empMeas",
+     "module": "Definitions.Def_MFGLimit_LDP_Model"
+    },
+    {
+     "name": "ORCore.Bridge.empiricalMeasure.MinimaxWass_Smooth_empiricalMeasure",
+     "local": "MinimaxWass.Smooth.empiricalMeasure",
+     "module": "Definitions.Def_MinimaxWass_Smooth_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.empiricalMeasure.RiskSensMFG_Nash_empMeasure",
+     "local": "RiskSensMFG.Nash.empMeasure",
+     "module": "Definitions.Def_RiskSensMFG_Nash_Game"
+    },
+    {
+     "name": "ORCore.Bridge.empiricalMeasure.SubsampVB_Consist_empirical",
+     "local": "SubsampVB.Consist.empirical",
+     "module": "Definitions.Def_SubsampVB_Consist_Empirical"
+    },
+    {
+     "name": "ORCore.Bridge.empiricalMeasure.WassFSG_Lip_empMeasure",
+     "local": "WassFSG.Lip.empMeasure",
+     "module": "Definitions.Def_WassFSG_Lip_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.empiricalMeasure.WassersteinDRO_Duality_empiricalDistribution",
+     "local": "WassersteinDRO.Duality.empiricalDistribution",
+     "module": "Definitions.Def_WassersteinDRO_Duality_empiricalDistribution"
+    },
+    {
+     "name": "ORCore.Bridge.empiricalMeasure.WassersteinDRO_Regularization_empiricalDistribution",
+     "local": "WassersteinDRO.Regularization.empiricalDistribution",
+     "module": "Definitions.Def_WassersteinDRO_Regularization_empiricalDistribution"
+    },
+    {
+     "name": "ORCore.Bridge.empiricalMeasure.XuMannorRobust_Quantile_empiricalMeasure",
+     "local": "XuMannorRobust.Quantile.empiricalMeasure",
+     "module": "Definitions.Def_XuMannorRobust_Quantile_LossQuantile"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.finBelow",
+   "module": "Definitions.Def_ORCore_L0_finBelow",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:ℕ ⊢ Finset T1 filter ( fun x1 => x1.val < x2 )",
+   "taken_from": "Definitions.Def_RetailVariety_Structure_Model",
+   "local_names": [
+    "nbr",
+    "prefixJobs",
+    "complete",
+    "prefixSet",
+    "baseSet"
+   ],
+   "copies": 19,
+   "files": 19,
+   "works": 15,
+   "bridged": 19,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.finBelow.BollobasChromatic_Main_baseSet",
+     "local": "BollobasChromatic.Main.baseSet",
+     "module": "Definitions.Def_BollobasChromatic_Main_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.BurnInBatch_ReleaseTmax_prefixJobs",
+     "local": "BurnInBatch.ReleaseTmax.prefixJobs",
+     "module": "Definitions.Def_BurnInBatch_ReleaseTmax_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.ChoiceRM_FareOrder_complete",
+     "local": "ChoiceRM.FareOrder.complete",
+     "module": "Definitions.Def_ChoiceRM_FareOrder_FareOrder"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.ChoiceRM_MNL_complete",
+     "local": "ChoiceRM.MNL.complete",
+     "module": "Definitions.Def_ChoiceRM_MNL_FareOrder"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.ComonoNetPricing_DebtEquity_Network_firstBanks",
+     "local": "ComonoNetPricing.DebtEquity.Network.firstBanks",
+     "module": "Definitions.Def_ComonoNetPricing_DebtEquity_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.DynamicOnlineLP_DLA_firstTimes",
+     "local": "DynamicOnlineLP.DLA.firstTimes",
+     "module": "Definitions.Def_DynamicOnlineLP_DLA_Instance"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.HiringLP_SimUpper_valueOrdered",
+     "local": "HiringLP.SimUpper.valueOrdered",
+     "module": "Definitions.Def_HiringLP_SimUpper_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.MultiStoreAssort_SMR_prefixSet",
+     "local": "MultiStoreAssort.SMR.prefixSet",
+     "module": "Definitions.Def_MultiStoreAssort_SMR_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.NestedLogitVariants_Competitive_nbr",
+     "local": "NestedLogitVariants.Competitive.nbr",
+     "module": "Definitions.Def_NestedLogitVariants_Competitive_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.NestedLogitVariants_General_nbr",
+     "local": "NestedLogitVariants.General.nbr",
+     "module": "Definitions.Def_NestedLogitVariants_General_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.NestedLogitVariants_LP_nbr",
+     "local": "NestedLogitVariants.LP.nbr",
+     "module": "Definitions.Def_NestedLogitVariants_LP_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.NestedLogitVariants_PartialCompetitive_nbr",
+     "local": "NestedLogitVariants.PartialCompetitive.nbr",
+     "module": "Definitions.Def_NestedLogitVariants_PartialCompetitive_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.NestedLogitVariants_PowersDelta_nbr",
+     "local": "NestedLogitVariants.PowersDelta.nbr",
+     "module": "Definitions.Def_NestedLogitVariants_PowersDelta_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.NestedLogitVariants_Synergistic_nbr",
+     "local": "NestedLogitVariants.Synergistic.nbr",
+     "module": "Definitions.Def_NestedLogitVariants_Synergistic_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.NonRandomChoice_Assort_roSet",
+     "local": "NonRandomChoice.Assort.roSet",
+     "module": "Definitions.Def_NonRandomChoice_Assort_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.RetailVariety_Structure_popularSet",
+     "local": "RetailVariety.Structure.popularSet",
+     "module": "Definitions.Def_RetailVariety_Structure_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.RobustPrefLearn_MTP_prefixSet",
+     "local": "RobustPrefLearn.MTP.prefixSet",
+     "module": "Definitions.Def_RobustPrefLearn_MTP_OA"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.ThresholdMNL_Pricing_ordAssort",
+     "local": "ThresholdMNL.Pricing.ordAssort",
+     "module": "Definitions.Def_ThresholdMNL_Pricing_Model"
+    },
+    {
+     "name": "ORCore.Bridge.finBelow.TwoAgentSched_LateLate_prefixJobs",
+     "local": "TwoAgentSched.LateLate.prefixJobs",
+     "module": "Definitions.Def_TwoAgentSched_LateLate_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.boolInd",
+   "module": "Definitions.Def_ORCore_L0_boolInd",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:Bool ⊢ ℝ if x1 then 1 else 0",
+   "taken_from": "Definitions.Def_UnderstandingML_Online",
+   "local_names": [
+    "ind",
+    "bit",
+    "truth",
+    "yval",
+    "act"
+   ],
+   "copies": 14,
+   "files": 14,
+   "works": 14,
+   "bridged": 14,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.boolInd.AssortOpt_HMF_ind",
+     "local": "AssortOpt.HMF.ind",
+     "module": "Definitions.Def_AssortOpt_HMF_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.ClassifAgg_Aggregation_yval",
+     "local": "ClassifAgg.Aggregation.yval",
+     "module": "Definitions.Def_ClassifAgg_Aggregation_Model"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.DiffNeighbors_Bias_ind",
+     "local": "DiffNeighbors.Bias.ind",
+     "module": "Definitions.Def_DiffNeighbors_Bias_Model"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.InfoNudge_Cutoff_act",
+     "local": "InfoNudge.Cutoff.act",
+     "module": "Definitions.Def_InfoNudge_Cutoff_Model"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.IntCapAlloc_OrgChoice_th",
+     "local": "IntCapAlloc.OrgChoice.th",
+     "module": "Definitions.Def_IntCapAlloc_OrgChoice_Model"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.MonopolyDemandUncertainty_SBSMP_ind",
+     "local": "MonopolyDemandUncertainty.SBSMP.ind",
+     "module": "Definitions.Def_MonopolyDemandUncertainty_SBSMP_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.OAI_MetricKMedian_ChargeTransfer_bit",
+     "local": "OAI.MetricKMedian.ChargeTransfer.bit",
+     "module": "Definitions.Def_OAIQ053K002"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.OAI_MetricKMedian_FiniteComparison_endpoint",
+     "local": "OAI.MetricKMedian.FiniteComparison.endpoint",
+     "module": "Definitions.Def_OAIQ053K006"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.OAI_BinPackingGames_Foundations_PCP_AssignmentTester_truth",
+     "local": "OAI.BinPackingGames.Foundations.PCP.AssignmentTester.truth",
+     "module": "Definitions.Def_OAIQ082C002"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.OAI_MaxCutGames_Foundations_PCP_AssignmentTester_truth",
+     "local": "OAI.MaxCutGames.Foundations.PCP.AssignmentTester.truth",
+     "module": "Definitions.Def_OAIQ087A004"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.OAI_KServer_LaminarMatching_bit",
+     "local": "OAI.KServer.LaminarMatching.bit",
+     "module": "Definitions.Def_OAIQ17Ks000"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.RegretBandits_Adversarial_rewardVal",
+     "local": "RegretBandits.Adversarial.rewardVal",
+     "module": "Definitions.Def_RegretBandits_Adversarial_BernoulliModel"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.Sherlocking_InfoPolicy_recommend",
+     "local": "Sherlocking.InfoPolicy.recommend",
+     "module": "Definitions.Def_Sherlocking_InfoPolicy_Model"
+    },
+    {
+     "name": "ORCore.Bridge.boolInd.UnderstandingML_labelR",
+     "local": "UnderstandingML.labelR",
+     "module": "Definitions.Def_UnderstandingML_Online"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.EConvex",
+   "module": "Definitions.Def_ORCore_L0_EConvex",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x2:T1 → EReal ⊢ Prop Convex ℝ { x1 : T1 × ℝ | x2 x1.1 ≤ ( x1.2 : EReal ) }",
+   "taken_from": "Definitions.Def_DualityStability_WeakDuality_ConvexFunctions",
+   "local_names": [
+    "EConvex",
+    "ConvexEpi",
+    "ConvexFn",
+    "EpiConvex",
+    "EpigraphConvex"
+   ],
+   "copies": 9,
+   "files": 9,
+   "works": 14,
+   "bridged": 9,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.EConvex.ChanceStateCtrl_General_ConvexEpi",
+     "local": "ChanceStateCtrl.General.ConvexEpi",
+     "module": "Definitions.Def_ChanceStateCtrl_General_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.EConvex.CoherentSDDP_Inner_EConvex",
+     "local": "CoherentSDDP.Inner.EConvex",
+     "module": "Definitions.Def_CoherentSDDP_Inner_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.EConvex.ConvexSDDP_Det_EConvex",
+     "local": "ConvexSDDP.Det.EConvex",
+     "module": "Definitions.Def_ConvexSDDP_Det_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.EConvex.DualityStability_Stability_ConvexFn",
+     "local": "DualityStability.Stability.ConvexFn",
+     "module": "Definitions.Def_DualityStability_Stability_ConvexFunction"
+    },
+    {
+     "name": "ORCore.Bridge.EConvex.DualityStability_StrongDuality_EpiConvex",
+     "local": "DualityStability.StrongDuality.EpiConvex",
+     "module": "Definitions.Def_DualityStability_StrongDuality_Program"
+    },
+    {
+     "name": "ORCore.Bridge.EConvex.DualityStability_WeakDuality_EpigraphConvex",
+     "local": "DualityStability.WeakDuality.EpigraphConvex",
+     "module": "Definitions.Def_DualityStability_WeakDuality_ConvexFunctions"
+    },
+    {
+     "name": "ORCore.Bridge.EConvex.InertialFB_IFB_IsConvexFn",
+     "local": "InertialFB.IFB.IsConvexFn",
+     "module": "Definitions.Def_InertialFB_IFB_ConvexAnalysis"
+    },
+    {
+     "name": "ORCore.Bridge.EConvex.RiskAverseSDDP_Convergence_EConvex",
+     "local": "RiskAverseSDDP.Convergence.EConvex",
+     "module": "Definitions.Def_RiskAverseSDDP_Convergence_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.EConvex.StochConvexProg_Duality_EConvex",
+     "local": "StochConvexProg.Duality.EConvex",
+     "module": "Definitions.Def_StochConvexProg_Duality_Dual"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.ones",
+   "module": "Definitions.Def_ORCore_L0_ones",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "⊢ T1 → ℝ fun x1 => 1",
+   "taken_from": "Definitions.Def_RiskEU_OOSUVar_Setting",
+   "local_names": [
+    "ones",
+    "d19",
+    "d6",
+    "eN",
+    "allOnes"
+   ],
+   "copies": 14,
+   "files": 14,
+   "works": 12,
+   "bridged": 14,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.ones.AffinePolicies_LargeGap_d19",
+     "local": "AffinePolicies.LargeGap.d19",
+     "module": "Definitions.Def_AffinePolicies_LargeGap_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.ones.AffinePolicies_TwoGap_d6",
+     "local": "AffinePolicies.TwoGap.d6",
+     "module": "Definitions.Def_AffinePolicies_TwoGap_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.ones.FairRandomObject_Bads_eN",
+     "local": "FairRandomObject.Bads.eN",
+     "module": "Definitions.Def_FairRandomObject_Bads_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.ones.KleinbergHITS_Conv_allOnes",
+     "local": "KleinbergHITS.Conv.allOnes",
+     "module": "Definitions.Def_KleinbergHITS_Conv_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.ones.NetPriceDisc_Random_ones",
+     "local": "NetPriceDisc.Random.ones",
+     "module": "Definitions.Def_NetPriceDisc_Random_Model"
+    },
+    {
+     "name": "ORCore.Bridge.ones.OffloadGNEP_Mono_ones",
+     "local": "OffloadGNEP.Mono.ones",
+     "module": "Definitions.Def_OffloadGNEP_Mono_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.ones.PalmQueueing_Recurrence_onesVec",
+     "local": "PalmQueueing.Recurrence.onesVec",
+     "module": "Definitions.Def_PalmQueueing_Recurrence_MonotoneHomogeneous"
+    },
+    {
+     "name": "ORCore.Bridge.ones.PassiveIndexing_PriceEfficiency_marketPortfolio",
+     "local": "PassiveIndexing.PriceEfficiency.marketPortfolio",
+     "module": "Definitions.Def_PassiveIndexing_PriceEfficiency_Model"
+    },
+    {
+     "name": "ORCore.Bridge.ones.RiskEU_OOSUVar_ones",
+     "local": "RiskEU.OOSUVar.ones",
+     "module": "Definitions.Def_RiskEU_OOSUVar_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.ones.SelfDualLP_Complexity_ones",
+     "local": "SelfDualLP.Complexity.ones",
+     "module": "Definitions.Def_SelfDualLP_Complexity_HLP"
+    },
+    {
+     "name": "ORCore.Bridge.ones.SelfDualLP_Output_ones",
+     "local": "SelfDualLP.Output.ones",
+     "module": "Definitions.Def_SelfDualLP_Output_HLP"
+    },
+    {
+     "name": "ORCore.Bridge.ones.SysRiskPortfolio_CoER_ones",
+     "local": "SysRiskPortfolio.CoER.ones",
+     "module": "Definitions.Def_SysRiskPortfolio_CoER_Optimizer"
+    },
+    {
+     "name": "ORCore.Bridge.ones.YeIPA_Center_ones",
+     "local": "YeIPA.Center.ones",
+     "module": "Definitions.Def_YeIPA_Center_AnalyticCenter"
+    },
+    {
+     "name": "ORCore.Bridge.ones.YeIPA_LP_ones",
+     "local": "YeIPA.LP.ones",
+     "module": "Definitions.Def_YeIPA_LP_PotentialReduction"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.uniformDist",
+   "module": "Definitions.Def_ORCore_L0_uniformDist",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "⊢ T1 → ℝ fun x1 => ( card T1 : ℝ ) ⁻ ¹",
+   "taken_from": "Definitions.Def_mm_basic",
+   "local_names": [
+    "unif",
+    "uniformDist"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 12,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.uniformDist.MarkovChain_unif",
+     "local": "MarkovChain.unif",
+     "module": "Definitions.Def_MarkovChain"
+    },
+    {
+     "name": "ORCore.Bridge.uniformDist.MarkovMixing_uniformDist",
+     "local": "MarkovMixing.uniformDist",
+     "module": "Definitions.Def_mm_basic"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.nullSigma",
+   "module": "Definitions.Def_ORCore_L0_nullSigma",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x2:Measure T1 ⊢ MeasurableSpace T1 generateFrom { x1 | MeasurableSet x1 ∧ x2 x1 = 0 }",
+   "taken_from": "Definitions.Def_ReflectedBSDE_Existence_Setting",
+   "local_names": [
+    "nullSigma"
+   ],
+   "copies": 7,
+   "files": 7,
+   "works": 12,
+   "bridged": 7,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.nullSigma.ClosedLoopMFG_Limit_nullSigma",
+     "local": "ClosedLoopMFG.Limit.nullSigma",
+     "module": "Definitions.Def_ClosedLoopMFG_Limit_Model"
+    },
+    {
+     "name": "ORCore.Bridge.nullSigma.MFGLiquidation_Equilibrium_nullSigma",
+     "local": "MFGLiquidation.Equilibrium.nullSigma",
+     "module": "Definitions.Def_MFGLiquidation_Equilibrium_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.nullSigma.MFGLiquidation_Nash_nullSigma",
+     "local": "MFGLiquidation.Nash.nullSigma",
+     "module": "Definitions.Def_MFGLiquidation_Nash_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.nullSigma.MFGLiquidation_Penalized_nullSigma",
+     "local": "MFGLiquidation.Penalized.nullSigma",
+     "module": "Definitions.Def_MFGLiquidation_Penalized_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.nullSigma.MartingaleHT_InfiniteServer_nullSigma",
+     "local": "MartingaleHT.InfiniteServer.nullSigma",
+     "module": "Definitions.Def_MartingaleHT_InfiniteServer_Model"
+    },
+    {
+     "name": "ORCore.Bridge.nullSigma.ReflectedBSDE_Existence_nullSigma",
+     "local": "ReflectedBSDE.Existence.nullSigma",
+     "module": "Definitions.Def_ReflectedBSDE_Existence_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.nullSigma.WeakMFG_Existence_nullSigma",
+     "local": "WeakMFG.Existence.nullSigma",
+     "module": "Definitions.Def_WeakMFG_Existence_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.Shatters",
+   "module": "Definitions.Def_ORCore_L0_Shatters",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x2:Finset T1 x4:Set ( T1 → Bool ) ⊢ Prop ∀ x1 : x2 → Bool , ∃ x3 ∈ x4 , ∀ x5 : x2 , x3 x5 = x1 x5",
+   "taken_from": "Definitions.Def_UnderstandingML_VC",
+   "local_names": [
+    "Shatters"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 11,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.Shatters.ComputationalLearning_Shatters",
+     "local": "ComputationalLearning.Shatters",
+     "module": "Definitions.Def_ComputationalLearning_VC"
+    },
+    {
+     "name": "ORCore.Bridge.Shatters.UnderstandingML_Shatters",
+     "local": "UnderstandingML.Shatters",
+     "module": "Definitions.Def_UnderstandingML_VC"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsRowStochastic",
+   "module": "Definitions.Def_ORCore_L0_IsRowStochastic",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x3:T1 → T2 → ℝ ⊢ Prop ∀ x1 , ( ∀ x2 , 0 ≤ x3 x1 x2 ) ∧ ∑ x2 , x3 x1 x2 = 1",
+   "taken_from": "Definitions.Def_FoundationsML_ReinforcementLearning_IsPolicy",
+   "local_names": [
+    "IsPolicy"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 11,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsRowStochastic.AccelVI_MVC_IsPolicy",
+     "local": "AccelVI.MVC.IsPolicy",
+     "module": "Definitions.Def_AccelVI_MVC_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.IsRowStochastic.FoundationsML_ReinforcementLearning_IsPolicy",
+     "local": "FoundationsML.ReinforcementLearning.IsPolicy",
+     "module": "Definitions.Def_FoundationsML_ReinforcementLearning_IsPolicy"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.extIntegral",
+   "module": "Definitions.Def_ORCore_L0_extIntegral",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x2:T1 → EReal x3:Measure T1 ⊢ EReal ( ( ∫⁻ x1 , ( x2 x1 ) . toENNReal ∂ x3 : ENNReal ) : EReal ) - ( ( ∫⁻ x1 , ( - x2 x1 ) . toENNReal ∂ x3 : ENNReal ) : EReal )",
+   "taken_from": "Definitions.Def_ModelRiskOT_Duality_extIntegral",
+   "local_names": [
+    "eExp",
+    "eMean",
+    "extIntegral",
+    "extExp"
+   ],
+   "copies": 6,
+   "files": 6,
+   "works": 11,
+   "bridged": 6,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.extIntegral.KingmanSubadditive_BanachAlgebra_eMean",
+     "local": "KingmanSubadditive.BanachAlgebra.eMean",
+     "module": "Definitions.Def_KingmanSubadditive_BanachAlgebra_Process"
+    },
+    {
+     "name": "ORCore.Bridge.extIntegral.MKVDPP_BStrong_eExp",
+     "local": "MKVDPP.BStrong.eExp",
+     "module": "Definitions.Def_MKVDPP_BStrong_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.extIntegral.MKVDPP_Weak_eExp",
+     "local": "MKVDPP.Weak.eExp",
+     "module": "Definitions.Def_MKVDPP_Weak_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.extIntegral.MKVLimit_Value_eExp",
+     "local": "MKVLimit.Value.eExp",
+     "module": "Definitions.Def_MKVLimit_Value_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.extIntegral.ModelRiskOT_Duality_extIntegral",
+     "local": "ModelRiskOT.Duality.extIntegral",
+     "module": "Definitions.Def_ModelRiskOT_Duality_extIntegral"
+    },
+    {
+     "name": "ORCore.Bridge.extIntegral.NondomArb_Superhedge_extExp",
+     "local": "NondomArb.Superhedge.extExp",
+     "module": "Definitions.Def_NondomArb_Superhedge_Basic"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.binaryKL",
+   "module": "Definitions.Def_ORCore_L0_binaryKL",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:ℝ x2:ℝ ⊢ ℝ x1 * log ( x1 / x2 ) + ( 1 - x1 ) * log ( ( 1 - x1 ) / ( 1 - x2 ) )",
+   "taken_from": "Definitions.Def_RegretBandits_Stochastic_klBernoulli",
+   "local_names": [
+    "binaryKL",
+    "klBer",
+    "klBern",
+    "kl",
+    "bernoulliRelativeEntropy"
+   ],
+   "copies": 5,
+   "files": 5,
+   "works": 11,
+   "bridged": 5,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.binaryKL.InventoryBounds_binaryKL",
+     "local": "InventoryBounds.binaryKL",
+     "module": "Definitions.Def_InventoryBounds_StationaryValuation"
+    },
+    {
+     "name": "ORCore.Bridge.binaryKL.LimitedPriceChanges_LowerBound_klBer",
+     "local": "LimitedPriceChanges.LowerBound.klBer",
+     "module": "Definitions.Def_LimitedPriceChanges_LowerBound_KL"
+    },
+    {
+     "name": "ORCore.Bridge.binaryKL.RegretBandits_Stochastic_klBern",
+     "local": "RegretBandits.Stochastic.klBern",
+     "module": "Definitions.Def_RegretBandits_Stochastic_klBernoulli"
+    },
+    {
+     "name": "ORCore.Bridge.binaryKL.RobustPrefLearn_MTP_kl",
+     "local": "RobustPrefLearn.MTP.kl",
+     "module": "Definitions.Def_RobustPrefLearn_MTP_Model"
+    },
+    {
+     "name": "ORCore.Bridge.binaryKL.BanditAlgorithm_bernoulliRelativeEntropy",
+     "local": "BanditAlgorithm.bernoulliRelativeEntropy",
+     "module": "Definitions.Def_bernoulliRelativeEntropy"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsProj",
+   "module": "Definitions.Def_ORCore_L0_IsProj",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:T1 x2:Set T1 x4:T1 ⊢ Prop x1 ∈ x2 ∧ ∀ x3 ∈ x2 , ‖ x4 - x1 ‖ ≤ ‖ x4 - x3 ‖",
+   "taken_from": "Definitions.Def_RandomGradFree_Nonsmooth_IsMetricProjection",
+   "local_names": [
+    "IsProj",
+    "IsMetricProjection"
+   ],
+   "copies": 3,
+   "files": 3,
+   "works": 11,
+   "bridged": 3,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsProj.MoreauProx_Decomposition_IsProj",
+     "local": "MoreauProx.Decomposition.IsProj",
+     "module": "Definitions.Def_MoreauProx_Decomposition_Cones"
+    },
+    {
+     "name": "ORCore.Bridge.IsProj.ProjReflGrad_Weak_IsProj",
+     "local": "ProjReflGrad.Weak.IsProj",
+     "module": "Definitions.Def_ProjReflGrad_Weak_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.IsProj.RandomGradFree_Nonsmooth_IsMetricProjection",
+     "local": "RandomGradFree.Nonsmooth.IsMetricProjection",
+     "module": "Definitions.Def_RandomGradFree_Nonsmooth_IsMetricProjection"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.frobSq",
+   "module": "Definitions.Def_ORCore_L0_frobSq",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x3:T1 → T2 → ℝ ⊢ ℝ ∑ x1 , ∑ x2 , x3 x1 x2 ^ 2",
+   "taken_from": "Definitions.Def_GaussianMatrix_basic",
+   "local_names": [
+    "frobSq",
+    "frob2"
+   ],
+   "copies": 9,
+   "files": 9,
+   "works": 11,
+   "bridged": 9,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.frobSq.GaussianMatrix_frobSq",
+     "local": "GaussianMatrix.frobSq",
+     "module": "Definitions.Def_GaussianMatrix_basic"
+    },
+    {
+     "name": "ORCore.Bridge.frobSq.InputSparsity_Embed_frobSq",
+     "local": "InputSparsity.Embed.frobSq",
+     "module": "Definitions.Def_InputSparsity_Embed_SparseEmbedding"
+    },
+    {
+     "name": "ORCore.Bridge.frobSq.InventoryAnomaly_EW_frobSq",
+     "local": "InventoryAnomaly.EW.frobSq",
+     "module": "Definitions.Def_InventoryAnomaly_EW_Model"
+    },
+    {
+     "name": "ORCore.Bridge.frobSq.NeuroMV_Chaos_frob2",
+     "local": "NeuroMV.Chaos.frob2",
+     "module": "Definitions.Def_NeuroMV_Chaos_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.frobSq.NeuroMV_WellPosed_frobSq",
+     "local": "NeuroMV.WellPosed.frobSq",
+     "module": "Definitions.Def_NeuroMV_WellPosed_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.frobSq.RegMCBSDE_Simulation_frobSq",
+     "local": "RegMCBSDE.Simulation.frobSq",
+     "module": "Definitions.Def_RegMCBSDE_Simulation_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.frobSq.RobustSpecClust_Round_frobSq",
+     "local": "RobustSpecClust.Round.frobSq",
+     "module": "Definitions.Def_RobustSpecClust_Round_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.frobSq.TinyCoreset_DimRed_frobSq",
+     "local": "TinyCoreset.DimRed.frobSq",
+     "module": "Definitions.Def_TinyCoreset_DimRed_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.frobSq.WainwrightHDS_NucNorm_frobSq",
+     "local": "WainwrightHDS.NucNorm.frobSq",
+     "module": "Definitions.Def_WainwrightHDS_NucNorm_frobSq"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.restrictions",
+   "module": "Definitions.Def_ORCore_L0_restrictions",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x1:Finset T1 x4:Set ( T1 → Bool ) ⊢ Set ( x1 → Bool ) { x2 | ∃ x3 ∈ x4 , ∀ x5 : x1 , x2 x5 = x3 x5 }",
+   "taken_from": "Definitions.Def_UnderstandingML_VC",
+   "local_names": [
+    "restrictions",
+    "restriction"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 11,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.restrictions.ComputationalLearning_restrictions",
+     "local": "ComputationalLearning.restrictions",
+     "module": "Definitions.Def_ComputationalLearning_VC"
+    },
+    {
+     "name": "ORCore.Bridge.restrictions.UnderstandingML_restriction",
+     "local": "UnderstandingML.restriction",
+     "module": "Definitions.Def_UnderstandingML_VC"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.hessian",
+   "module": "Definitions.Def_ORCore_L0_hessian",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x1:EuclideanSpace ℝ T1 → ℝ x2:EuclideanSpace ℝ T1 ⊢ EuclideanSpace ℝ T1 → L [ ℝ ] EuclideanSpace ℝ T1 fderiv ℝ ( gradient x1 ) x2",
+   "taken_from": "Definitions.Def_NonconvexSplitting_Shared_StandingAssumptions",
+   "local_names": [
+    "hess",
+    "hessian"
+   ],
+   "copies": 5,
+   "files": 5,
+   "works": 11,
+   "bridged": 5,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.hessian.NonconvexSplitting_ProxGrad_hess",
+     "local": "NonconvexSplitting.ProxGrad.hess",
+     "module": "Definitions.Def_NonconvexSplitting_ProxGrad_StandingAssumptions"
+    },
+    {
+     "name": "ORCore.Bridge.hessian.NonconvexSplitting_Shared_hess",
+     "local": "NonconvexSplitting.Shared.hess",
+     "module": "Definitions.Def_NonconvexSplitting_Shared_StandingAssumptions"
+    },
+    {
+     "name": "ORCore.Bridge.hessian.ProxNewton_Exact_hessian",
+     "local": "ProxNewton.Exact.hessian",
+     "module": "Definitions.Def_ProxNewton_Exact_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.hessian.ProxNewton_Inexact_hessian",
+     "local": "ProxNewton.Inexact.hessian",
+     "module": "Definitions.Def_ProxNewton_Inexact_CompositeStep"
+    },
+    {
+     "name": "ORCore.Bridge.hessian.SelfScaledIPM_ShortStep_hess",
+     "local": "SelfScaledIPM.ShortStep.hess",
+     "module": "Definitions.Def_SelfScaledIPM_ShortStep_Setting"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.zer",
+   "module": "Definitions.Def_ORCore_L0_zer",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x2:T1 → Set T1 ⊢ Set T1 { x1 | ( 0 : T1 ) ∈ x2 x1 }",
+   "taken_from": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators",
+   "local_names": [
+    "zer",
+    "zeroSet"
+   ],
+   "copies": 3,
+   "files": 3,
+   "works": 10,
+   "bridged": 3,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.zer.AccelPPM_FPR_zeroSet",
+     "local": "AccelPPM.FPR.zeroSet",
+     "module": "Definitions.Def_AccelPPM_FPR_IsMaximalMonotone"
+    },
+    {
+     "name": "ORCore.Bridge.zer.ThreeOpSplitting_Accel_zer",
+     "local": "ThreeOpSplitting.Accel.zer",
+     "module": "Definitions.Def_ThreeOpSplitting_Accel_MonotoneOperators"
+    },
+    {
+     "name": "ORCore.Bridge.zer.ThreeOpSplitting_Convergence_zer",
+     "local": "ThreeOpSplitting.Convergence.zer",
+     "module": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.SubsetSumYes",
+   "module": "Definitions.Def_ORCore_L0_SubsetSumYes",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x3:List ℕ x4:ℕ ⊢ Prop ∃ x1 : Finset T1 , ∑ x2 ∈ x1 , x3.get x2 = x4",
+   "taken_from": "Definitions.Def_ProjSchedTW_Complexity_Encoding",
+   "local_names": [
+    "SubsetSumYes",
+    "KnapsackYes"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 10,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.SubsetSumYes.ProjSchedTW_Complexity_SubsetSumYes",
+     "local": "ProjSchedTW.Complexity.SubsetSumYes",
+     "module": "Definitions.Def_ProjSchedTW_Complexity_Encoding"
+    },
+    {
+     "name": "ORCore.Bridge.SubsetSumYes.SchedComplexity_OneMachine_KnapsackYes",
+     "local": "SchedComplexity.OneMachine.KnapsackYes",
+     "module": "Definitions.Def_SchedComplexity_OneMachine_Knapsack"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.l1NormE",
+   "module": "Definitions.Def_ORCore_L0_l1NormE",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:EuclideanSpace ℝ T1 ⊢ ℝ ∑ x1 , | x2 x1 |",
+   "taken_from": "Definitions.Def_BoydADMM_Prox_Basic",
+   "local_names": [
+    "l1",
+    "l1norm",
+    "l1Norm"
+   ],
+   "copies": 10,
+   "files": 10,
+   "works": 10,
+   "bridged": 10,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.l1NormE.ApproachRegret_Calibration_l1norm",
+     "local": "ApproachRegret.Calibration.l1norm",
+     "module": "Definitions.Def_ApproachRegret_Calibration_Game"
+    },
+    {
+     "name": "ORCore.Bridge.l1NormE.BoydADMM_ModelFit_l1norm",
+     "local": "BoydADMM.ModelFit.l1norm",
+     "module": "Definitions.Def_BoydADMM_ModelFit_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l1NormE.BoydADMM_Prox_l1Norm",
+     "local": "BoydADMM.Prox.l1Norm",
+     "module": "Definitions.Def_BoydADMM_Prox_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l1NormE.SemilinearHJ_Verification_l1",
+     "local": "SemilinearHJ.Verification.l1",
+     "module": "Definitions.Def_SemilinearHJ_Verification_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l1NormE.StochKolmogorov_Classify_l1",
+     "local": "StochKolmogorov.Classify.l1",
+     "module": "Definitions.Def_StochKolmogorov_Classify_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1NormE.StochKolmogorov_Extinct_l1",
+     "local": "StochKolmogorov.Extinct.l1",
+     "module": "Definitions.Def_StochKolmogorov_Extinct_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1NormE.StochKolmogorov_Persist_l1",
+     "local": "StochKolmogorov.Persist.l1",
+     "module": "Definitions.Def_StochKolmogorov_Persist_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1NormE.SubsetShrink_DFO_l1",
+     "local": "SubsetShrink.DFO.l1",
+     "module": "Definitions.Def_SubsetShrink_DFO_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l1NormE.UnifErgHW_Diffusion_l1",
+     "local": "UnifErgHW.Diffusion.l1",
+     "module": "Definitions.Def_UnifErgHW_Diffusion_Lyapunov"
+    },
+    {
+     "name": "ORCore.Bridge.l1NormE.UnifiedMEstimator_General_l1Norm",
+     "local": "UnifiedMEstimator.General.l1Norm",
+     "module": "Definitions.Def_UnifiedMEstimator_General_L1Example"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.conj",
+   "module": "Definitions.Def_ORCore_L0_conj",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x2:T1 x3:T1 → EReal ⊢ EReal ⨆ x1 , ( ( ⟪ x1 , x2 ⟫ _ℝ : ℝ ) : EReal ) - x3 x1",
+   "taken_from": "Definitions.Def_MoreauProx_Characterization_GammaZero",
+   "local_names": [
+    "conj"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 10,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.conj.MoreauProx_Characterization_conj",
+     "local": "MoreauProx.Characterization.conj",
+     "module": "Definitions.Def_MoreauProx_Characterization_GammaZero"
+    },
+    {
+     "name": "ORCore.Bridge.conj.MoreauProx_Decomposition_conj",
+     "local": "MoreauProx.Decomposition.conj",
+     "module": "Definitions.Def_MoreauProx_Decomposition_ConvexDuality"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.grad",
+   "module": "Definitions.Def_ORCore_L0_grad",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:( T1 → ℝ ) → ℝ x3:T1 → ℝ ⊢ T1 → ℝ fun x1 => fderiv ℝ x2 x3 ( single x1 1 )",
+   "taken_from": "Definitions.Def_ManyServerQED_Scheduling_Diffusion",
+   "local_names": [
+    "grad"
+   ],
+   "copies": 6,
+   "files": 6,
+   "works": 10,
+   "bridged": 6,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.grad.ALADIN_DualDecomp_grad",
+     "local": "ALADIN.DualDecomp.grad",
+     "module": "Definitions.Def_ALADIN_DualDecomp_Problem"
+    },
+    {
+     "name": "ORCore.Bridge.grad.FuzzyGames_TUCore_grad",
+     "local": "FuzzyGames.TUCore.grad",
+     "module": "Definitions.Def_FuzzyGames_TUCore_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.grad.LagrangeRank_Debias_grad",
+     "local": "LagrangeRank.Debias.grad",
+     "module": "Definitions.Def_LagrangeRank_Debias_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.grad.ManyServerQED_Scheduling_grad",
+     "local": "ManyServerQED.Scheduling.grad",
+     "module": "Definitions.Def_ManyServerQED_Scheduling_Diffusion"
+    },
+    {
+     "name": "ORCore.Bridge.grad.Peng1990_SMP_grad",
+     "local": "Peng1990.SMP.grad",
+     "module": "Definitions.Def_Peng1990_SMP_ControlProblem"
+    },
+    {
+     "name": "ORCore.Bridge.grad.RegretBandits_Linear_grad",
+     "local": "RegretBandits.Linear.grad",
+     "module": "Definitions.Def_RegretBandits_Linear_ConvexBasics"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.fiber",
+   "module": "Definitions.Def_ORCore_L0_fiber",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → T2 x3:T2 ⊢ Finset T1 filter ( fun x1 => x2 x1 = x3 )",
+   "taken_from": "Definitions.Def_CompactnessAndDegeneracy",
+   "local_names": [
+    "bundle",
+    "nbhd",
+    "taskSet",
+    "colorSet",
+    "allocBundle"
+   ],
+   "copies": 14,
+   "files": 14,
+   "works": 10,
+   "bridged": 14,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.fiber.AlgMechDesign_Additive_taskSet",
+     "local": "AlgMechDesign.Additive.taskSet",
+     "module": "Definitions.Def_AlgMechDesign_Additive_Model"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.AlgMechDesign_LowerBound_taskSet",
+     "local": "AlgMechDesign.LowerBound.taskSet",
+     "module": "Definitions.Def_AlgMechDesign_LowerBound_Model"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.AnyPriceShare_Bidding_allocBundle",
+     "local": "AnyPriceShare.Bidding.allocBundle",
+     "module": "Definitions.Def_AnyPriceShare_Bidding_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.TwoDegenerateGraphs_classificationGroup",
+     "local": "TwoDegenerateGraphs.classificationGroup",
+     "module": "Definitions.Def_CompactnessAndDegeneracy"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.CompetitiveChores_IndivisibleRounding_bundle",
+     "local": "CompetitiveChores.IndivisibleRounding.bundle",
+     "module": "Definitions.Def_CompetitiveChores_IndivisibleRounding_Indivisible"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.GenericBudgets_AlmostEqual_bundle",
+     "local": "GenericBudgets.AlmostEqual.bundle",
+     "module": "Definitions.Def_GenericBudgets_AlmostEqual_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.GenericBudgets_MaximinShare_bundle",
+     "local": "GenericBudgets.MaximinShare.bundle",
+     "module": "Definitions.Def_GenericBudgets_MaximinShare_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.KelsoCrawford_NoCore_assignedTo",
+     "local": "KelsoCrawford.NoCore.assignedTo",
+     "module": "Definitions.Def_KelsoCrawford_NoCore_Notions"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.LocalSearchFL_KMedian_nbhd",
+     "local": "LocalSearchFL.KMedian.nbhd",
+     "module": "Definitions.Def_LocalSearchFL_KMedian_kmCost"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.LocalSearchFL_MultiSwap_nbhd",
+     "local": "LocalSearchFL.MultiSwap.nbhd",
+     "module": "Definitions.Def_LocalSearchFL_MultiSwap_capture"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.LocalSearchFL_UFL_nbhd",
+     "local": "LocalSearchFL.UFL.nbhd",
+     "module": "Definitions.Def_LocalSearchFL_UFL_uflCost"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.OAI_BinPackingGames_Foundations_PCP_CloudRounding_colorSet",
+     "local": "OAI.BinPackingGames.Foundations.PCP.CloudRounding.colorSet",
+     "module": "Definitions.Def_OAIQ082C002"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.OAI_MaxCutGames_Foundations_PCP_CloudRounding_colorSet",
+     "local": "OAI.MaxCutGames.Foundations.PCP.CloudRounding.colorSet",
+     "module": "Definitions.Def_OAIQ087A004"
+    },
+    {
+     "name": "ORCore.Bridge.fiber.RossSolandGAP_Bound_Jset",
+     "local": "RossSolandGAP.Bound.Jset",
+     "module": "Definitions.Def_RossSolandGAP_Bound_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsNearestPoint",
+   "module": "Definitions.Def_ORCore_L0_IsNearestPoint",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:EuclideanSpace ℝ T1 x2:Set ( EuclideanSpace ℝ T1 ) x4:EuclideanSpace ℝ T1 ⊢ Prop x1 ∈ x2 ∧ ∀ x3 ∈ x2 , ‖ x1 - x4 ‖ ≤ ‖ x3 - x4 ‖",
+   "taken_from": "Definitions.Def_UnderstandingML_SGD",
+   "local_names": [
+    "IsProj",
+    "IsNearestPoint",
+    "IsProjection"
+   ],
+   "copies": 5,
+   "files": 5,
+   "works": 10,
+   "bridged": 5,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsNearestPoint.ApproachRegret_Calibration_IsProj",
+     "local": "ApproachRegret.Calibration.IsProj",
+     "module": "Definitions.Def_ApproachRegret_Calibration_Game"
+    },
+    {
+     "name": "ORCore.Bridge.IsNearestPoint.ChanPangGQVI_Shared_IsProj",
+     "local": "ChanPangGQVI.Shared.IsProj",
+     "module": "Definitions.Def_ChanPangGQVI_Shared_Projection"
+    },
+    {
+     "name": "ORCore.Bridge.IsNearestPoint.LogRegretOCO_OGD_IsProj",
+     "local": "LogRegretOCO.OGD.IsProj",
+     "module": "Definitions.Def_LogRegretOCO_OGD_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsNearestPoint.RegretBandits_Nonlinear_IsNearestPoint",
+     "local": "RegretBandits.Nonlinear.IsNearestPoint",
+     "module": "Definitions.Def_RegretBandits_Nonlinear_OSGD"
+    },
+    {
+     "name": "ORCore.Bridge.IsNearestPoint.UnderstandingML_IsProjection",
+     "local": "UnderstandingML.IsProjection",
+     "module": "Definitions.Def_UnderstandingML_SGD"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.restrictTo",
+   "module": "Definitions.Def_ORCore_L0_restrictTo",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:Finset T1 x3:T1 → ℝ ⊢ T1 → ℝ fun x1 => if x1 ∈ x2 then x3 x1 else 0",
+   "taken_from": "Definitions.Def_OAIQ17Ks000",
+   "local_names": [
+    "restrict",
+    "restrictTo",
+    "wIndic",
+    "U",
+    "restrictVec"
+   ],
+   "copies": 10,
+   "files": 10,
+   "works": 10,
+   "bridged": 10,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.restrictTo.BoydADMM_Nonconvex_restrictTo",
+     "local": "BoydADMM.Nonconvex.restrictTo",
+     "module": "Definitions.Def_BoydADMM_Nonconvex_ProjectionBasics"
+    },
+    {
+     "name": "ORCore.Bridge.restrictTo.BudgetedAffine_Budget_wIndic",
+     "local": "BudgetedAffine.Budget.wIndic",
+     "module": "Definitions.Def_BudgetedAffine_Budget_Rescaling"
+    },
+    {
+     "name": "ORCore.Bridge.restrictTo.FastBestSubset_CDSS_U",
+     "local": "FastBestSubset.CDSS.U",
+     "module": "Definitions.Def_FastBestSubset_CDSS_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.restrictTo.GoldfarbIdnani_DualQP_restrict",
+     "local": "GoldfarbIdnani.DualQP.restrict",
+     "module": "Definitions.Def_GoldfarbIdnani_DualQP_QP"
+    },
+    {
+     "name": "ORCore.Bridge.restrictTo.HoffmanBound_ErrorBound_restrictVec",
+     "local": "HoffmanBound.ErrorBound.restrictVec",
+     "module": "Definitions.Def_HoffmanBound_ErrorBound_Model"
+    },
+    {
+     "name": "ORCore.Bridge.restrictTo.LassoDantzig_REConditions_restrict",
+     "local": "LassoDantzig.REConditions.restrict",
+     "module": "Definitions.Def_LassoDantzig_REConditions_RE"
+    },
+    {
+     "name": "ORCore.Bridge.restrictTo.LimitPoA_RegVar_restrict",
+     "local": "LimitPoA.RegVar.restrict",
+     "module": "Definitions.Def_LimitPoA_RegVar_Limit"
+    },
+    {
+     "name": "ORCore.Bridge.restrictTo.OAI_KServer_ChangingDomains_transposeSide",
+     "local": "OAI.KServer.ChangingDomains.transposeSide",
+     "module": "Definitions.Def_OAIQ17Ks000"
+    },
+    {
+     "name": "ORCore.Bridge.restrictTo.RobustMultitask_Estimator_restrict",
+     "local": "RobustMultitask.Estimator.restrict",
+     "module": "Definitions.Def_RobustMultitask_Estimator_VectorNotation"
+    },
+    {
+     "name": "ORCore.Bridge.restrictTo.SubsetShrink_LowerBound_restrict",
+     "local": "SubsetShrink.LowerBound.restrict",
+     "module": "Definitions.Def_SubsetShrink_LowerBound_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.klDivFin",
+   "module": "Definitions.Def_ORCore_L0_klDivFin",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ x3:T1 → ℝ ⊢ ℝ ∑ x1 , x2 x1 * log ( x2 x1 / x3 x1 )",
+   "taken_from": "Definitions.Def_OAIQ087A004",
+   "local_names": [
+    "kl",
+    "relEntropy",
+    "klObj",
+    "RelativeEntropy",
+    "relEnt"
+   ],
+   "copies": 11,
+   "files": 11,
+   "works": 10,
+   "bridged": 11,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.klDivFin.AvgRewardPMD_SPMD_kl",
+     "local": "AvgRewardPMD.SPMD.kl",
+     "module": "Definitions.Def_AvgRewardPMD_SPMD_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.CloudMWU_Bicriteria_klObj",
+     "local": "CloudMWU.Bicriteria.klObj",
+     "module": "Definitions.Def_CloudMWU_Bicriteria_Model"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.DataDrivenRO_KS_relEntropy",
+     "local": "DataDrivenRO.KS.relEntropy",
+     "module": "Definitions.Def_DataDrivenRO_KS_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.FoundationsML_MaxEnt_RelativeEntropy",
+     "local": "FoundationsML.MaxEnt.RelativeEntropy",
+     "module": "Definitions.Def_FoundationsML_MaxEnt_RelativeEntropy"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.GraphAlignment_Impossible_kl",
+     "local": "GraphAlignment.Impossible.kl",
+     "module": "Definitions.Def_GraphAlignment_Impossible_InfoMeasures"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.LogSobolevMC_Entropy_relEnt",
+     "local": "LogSobolevMC.Entropy.relEnt",
+     "module": "Definitions.Def_LogSobolevMC_Entropy_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.OAI_MaxCutGames_Foundations_Information_relativeEntropy",
+     "local": "OAI.MaxCutGames.Foundations.Information.relativeEntropy",
+     "module": "Definitions.Def_OAIQ087A004"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.OfflineCMC_Minimax_klDivFin",
+     "local": "OfflineCMC.Minimax.klDivFin",
+     "module": "Definitions.Def_OfflineCMC_Minimax_HardFamily"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.OnlineCombOpt_BanditLB_klFin",
+     "local": "OnlineCombOpt.BanditLB.klFin",
+     "module": "Definitions.Def_OnlineCombOpt_BanditLB_Games"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.RobustDP_ChiSquare_relEntropy",
+     "local": "RobustDP.ChiSquare.relEntropy",
+     "module": "Definitions.Def_RobustDP_ChiSquare_RelEntropy"
+    },
+    {
+     "name": "ORCore.Bridge.klDivFin.RobustMDP_EntropyInner_klDiv",
+     "local": "RobustMDP.EntropyInner.klDiv",
+     "module": "Definitions.Def_RobustMDP_EntropyInner_klBall"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsListing",
+   "module": "Definitions.Def_ORCore_L0_IsListing",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x1:List T1 x3:Finset T1 ⊢ Prop x1.Nodup ∧ ∀ x2 , x2 ∈ x1 ↔ x2 ∈ x3",
+   "taken_from": "Definitions.Def_MooreLateJobs_Shared_completionTime",
+   "local_names": [
+    "ListsJobs",
+    "IsOrdering",
+    "IsSchedule",
+    "IsTourOn"
+   ],
+   "copies": 4,
+   "files": 4,
+   "works": 10,
+   "bridged": 4,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsListing.BurnInBatch_ListSched_ListsJobs",
+     "local": "BurnInBatch.ListSched.ListsJobs",
+     "module": "Definitions.Def_BurnInBatch_ListSched_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsListing.IwataFF_SFM_IsOrdering",
+     "local": "IwataFF.SFM.IsOrdering",
+     "module": "Definitions.Def_IwataFF_SFM_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.IsListing.MooreLateJobs_Shared_IsSchedule",
+     "local": "MooreLateJobs.Shared.IsSchedule",
+     "module": "Definitions.Def_MooreLateJobs_Shared_completionTime"
+    },
+    {
+     "name": "ORCore.Bridge.IsListing.UnsplitCVRP_Combinatorial_IsTourOn",
+     "local": "UnsplitCVRP.Combinatorial.IsTourOn",
+     "module": "Definitions.Def_UnsplitCVRP_Combinatorial_Setting"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsTimeChange",
+   "module": "Definitions.Def_ORCore_L0_IsTimeChange",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:NNReal → NNReal ⊢ Prop Continuous x1 ∧ StrictMono x1 ∧ Surjective x1",
+   "taken_from": "Definitions.Def_KurtzProtter91_Integrals_Skorohod",
+   "local_names": [
+    "IsTimeChange"
+   ],
+   "copies": 3,
+   "files": 3,
+   "works": 9,
+   "bridged": 3,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsTimeChange.KurtzProtter91_Integrals_IsTimeChange",
+     "local": "KurtzProtter91.Integrals.IsTimeChange",
+     "module": "Definitions.Def_KurtzProtter91_Integrals_Skorohod"
+    },
+    {
+     "name": "ORCore.Bridge.IsTimeChange.NetTraffic_PoissonFBM_IsTimeChange",
+     "local": "NetTraffic.PoissonFBM.IsTimeChange",
+     "module": "Definitions.Def_NetTraffic_PoissonFBM_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.IsTimeChange.PuhaWardFluid_Limit_IsTimeChange",
+     "local": "PuhaWardFluid.Limit.IsTimeChange",
+     "module": "Definitions.Def_PuhaWardFluid_Limit_Paths"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.posSupport",
+   "module": "Definitions.Def_ORCore_L0_posSupport",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ Finset T1 filter ( fun x1 => 0 < x2 x1 )",
+   "taken_from": "Definitions.Def_DiscreteConvex_CombinatorialB_SuppPosR",
+   "local_names": [
+    "SuppPosR",
+    "active",
+    "Mplus",
+    "Qplus",
+    "SuppPosR'"
+   ],
+   "copies": 11,
+   "files": 10,
+   "works": 9,
+   "bridged": 11,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.posSupport.ConstRegretMatch_Upper_Mplus",
+     "local": "ConstRegretMatch.Upper.Mplus",
+     "module": "Definitions.Def_ConstRegretMatch_Upper_SPP"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.ConstRegretMatch_Upper_Qplus",
+     "local": "ConstRegretMatch.Upper.Qplus",
+     "module": "Definitions.Def_ConstRegretMatch_Upper_SPP"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.DiscreteConvex_AlgorithmsB_SuppPosR_",
+     "local": "DiscreteConvex.AlgorithmsB.SuppPosR'",
+     "module": "Definitions.Def_DiscreteConvex_AlgorithmsB_SuppPosR"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.DiscreteConvex_CombinatorialB_SuppPosR",
+     "local": "DiscreteConvex.CombinatorialB.SuppPosR",
+     "module": "Definitions.Def_DiscreteConvex_CombinatorialB_SuppPosR"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.DiscreteConvex_CombinatorialC_SuppPosR",
+     "local": "DiscreteConvex.CombinatorialC.SuppPosR",
+     "module": "Definitions.Def_DiscreteConvex_CombinatorialC_SuppPosR"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.DisruptReroute_GenEq_active",
+     "local": "DisruptReroute.GenEq.active",
+     "module": "Definitions.Def_DisruptReroute_GenEq_Model"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.KangKurtz_Combine_supp",
+     "local": "KangKurtz.Combine.supp",
+     "module": "Definitions.Def_KangKurtz_Combine_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.KangKurtz_SecondScale_support",
+     "local": "KangKurtz.SecondScale.support",
+     "module": "Definitions.Def_KangKurtz_SecondScale_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.MarkovChainChoice_DimReduction_drSupp",
+     "local": "MarkovChainChoice.DimReduction.drSupp",
+     "module": "Definitions.Def_MarkovChainChoice_DimReduction_Algorithm"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.MatousekLP_BFS_positiveIndices",
+     "local": "MatousekLP.BFS.positiveIndices",
+     "module": "Definitions.Def_MatousekLP_BFS_EquationalForm"
+    },
+    {
+     "name": "ORCore.Bridge.posSupport.PoWMining_Equilibrium_active",
+     "local": "PoWMining.Equilibrium.active",
+     "module": "Definitions.Def_PoWMining_Equilibrium_Setting"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsMonotoneOp",
+   "module": "Definitions.Def_ORCore_L0_IsMonotoneOp",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x5:T1 → Set T1 ⊢ Prop ∀ x1 x2 x3 x4 , x3 ∈ x5 x1 → x4 ∈ x5 x2 → 0 ≤ ⟪ x1 - x2 , x3 - x4 ⟫ _ℝ",
+   "taken_from": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators",
+   "local_names": [
+    "IsMonotoneOp"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 9,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsMonotoneOp.ThreeOpSplitting_Accel_IsMonotoneOp",
+     "local": "ThreeOpSplitting.Accel.IsMonotoneOp",
+     "module": "Definitions.Def_ThreeOpSplitting_Accel_MonotoneOperators"
+    },
+    {
+     "name": "ORCore.Bridge.IsMonotoneOp.ThreeOpSplitting_Convergence_IsMonotoneOp",
+     "local": "ThreeOpSplitting.Convergence.IsMonotoneOp",
+     "module": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsResolvent",
+   "module": "Definitions.Def_ORCore_L0_IsResolvent",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x2:ℝ x3:T1 → T1 x4:T1 → Set T1 ⊢ Prop ∀ x1 , x2 ⁻ ¹ • ( x1 - x3 x1 ) ∈ x4 ( x3 x1 )",
+   "taken_from": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators",
+   "local_names": [
+    "IsResolvent"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 9,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsResolvent.ThreeOpSplitting_Accel_IsResolvent",
+     "local": "ThreeOpSplitting.Accel.IsResolvent",
+     "module": "Definitions.Def_ThreeOpSplitting_Accel_MonotoneOperators"
+    },
+    {
+     "name": "ORCore.Bridge.IsResolvent.ThreeOpSplitting_Convergence_IsResolvent",
+     "local": "ThreeOpSplitting.Convergence.IsResolvent",
+     "module": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsIrreducible",
+   "module": "Definitions.Def_ORCore_L0_IsIrreducible",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x4:T1 → T1 → ℝ ⊢ Prop ∀ x1 x2 , ∃ x3 : ℕ , 0 < ( x4 ^ x3 ) x1 x2",
+   "taken_from": "Definitions.Def_mm_basic",
+   "local_names": [
+    "IsIrreducible",
+    "Irreducible"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 9,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsIrreducible.ActorCritic_Finite_IsIrreducible",
+     "local": "ActorCritic.Finite.IsIrreducible",
+     "module": "Definitions.Def_ActorCritic_Finite_MDP"
+    },
+    {
+     "name": "ORCore.Bridge.IsIrreducible.MarkovMixing_Irreducible",
+     "local": "MarkovMixing.Irreducible",
+     "module": "Definitions.Def_mm_basic"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.totalNat",
+   "module": "Definitions.Def_ORCore_L0_totalNat",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℕ ⊢ ℕ ∑ x1 , x2 x1",
+   "taken_from": "Definitions.Def_JacksonJobshop_Equilibrium_System",
+   "local_names": [
+    "numHalfEdges",
+    "S",
+    "totalPop",
+    "effArms",
+    "ksum"
+   ],
+   "copies": 12,
+   "files": 11,
+   "works": 9,
+   "bridged": 12,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.totalNat.ContagionGrowth_FluidLimit_numHalfEdges",
+     "local": "ContagionGrowth.FluidLimit.numHalfEdges",
+     "module": "Definitions.Def_ContagionGrowth_FluidLimit_Network"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.JacksonJobshop_Equilibrium_S",
+     "local": "JacksonJobshop.Equilibrium.S",
+     "module": "Definitions.Def_JacksonJobshop_Equilibrium_System"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.MonoApport_Flow_totalPop",
+     "local": "MonoApport.Flow.totalPop",
+     "module": "Definitions.Def_MonoApport_Flow_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.PeriodicMAB_Upper_effArms",
+     "local": "PeriodicMAB.Upper.effArms",
+     "module": "Definitions.Def_PeriodicMAB_Upper_Model"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.PrimalDualLDR_Multistage_ksum",
+     "local": "PrimalDualLDR.Multistage.ksum",
+     "module": "Definitions.Def_PrimalDualLDR_Multistage_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.RobustOpt2009_Adjustable_observationSize",
+     "local": "RobustOpt2009.Adjustable.observationSize",
+     "module": "Definitions.Def_RobustOpt2009_Adjustable_Model"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.SchedComplexity_Tardiness_bigA",
+     "local": "SchedComplexity.Tardiness.bigA",
+     "module": "Definitions.Def_SchedComplexity_Tardiness_Construction"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.SchedComplexity_TotalCompletion_sumA",
+     "local": "SchedComplexity.TotalCompletion.sumA",
+     "module": "Definitions.Def_SchedComplexity_TotalCompletion_Construction"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.TwoAgentSched_Knapsack_uHat",
+     "local": "TwoAgentSched.Knapsack.uHat",
+     "module": "Definitions.Def_TwoAgentSched_Knapsack_Construction"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.TwoAgentSched_Knapsack_wHat",
+     "local": "TwoAgentSched.Knapsack.wHat",
+     "module": "Definitions.Def_TwoAgentSched_Knapsack_Construction"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.TwoAgentSched_TotalTotal_bigP",
+     "local": "TwoAgentSched.TotalTotal.bigP",
+     "module": "Definitions.Def_TwoAgentSched_TotalTotal_Construction"
+    },
+    {
+     "name": "ORCore.Bridge.totalNat.UnknownLoads_Coxian_total",
+     "local": "UnknownLoads.Coxian.total",
+     "module": "Definitions.Def_UnknownLoads_Coxian_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsCocoercive",
+   "module": "Definitions.Def_ORCore_L0_IsCocoercive",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x3:ℝ x4:T1 → T1 ⊢ Prop ∀ x1 x2 , x3 * ‖ x4 x1 - x4 x2 ‖ ^ 2 ≤ ⟪ x4 x1 - x4 x2 , x1 - x2 ⟫ _ℝ",
+   "taken_from": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators",
+   "local_names": [
+    "IsCocoercive"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 9,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsCocoercive.ThreeOpSplitting_Accel_IsCocoercive",
+     "local": "ThreeOpSplitting.Accel.IsCocoercive",
+     "module": "Definitions.Def_ThreeOpSplitting_Accel_MonotoneOperators"
+    },
+    {
+     "name": "ORCore.Bridge.IsCocoercive.ThreeOpSplitting_Convergence_IsCocoercive",
+     "local": "ThreeOpSplitting.Convergence.IsCocoercive",
+     "module": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.opSum",
+   "module": "Definitions.Def_ORCore_L0_opSum",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x4:T1 → Set T1 x6:T1 → Set T1 x7:T1 → T1 ⊢ T1 → Set T1 fun x1 => { x2 | ∃ x3 ∈ x4 x1 , ∃ x5 ∈ x6 x1 , x2 = x3 + x5 + x7 x1 }",
+   "taken_from": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators",
+   "local_names": [
+    "opSum"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 9,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.opSum.ThreeOpSplitting_Accel_opSum",
+     "local": "ThreeOpSplitting.Accel.opSum",
+     "module": "Definitions.Def_ThreeOpSplitting_Accel_MonotoneOperators"
+    },
+    {
+     "name": "ORCore.Bridge.opSum.ThreeOpSplitting_Convergence_opSum",
+     "local": "ThreeOpSplitting.Convergence.opSum",
+     "module": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.timeReversal",
+   "module": "Definitions.Def_ORCore_L0_timeReversal",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x3:T1 → ℝ x4:T1 → T1 → ℝ ⊢ ( T1 → T1 → ℝ ) fun x1 x2 => x3 x2 * x4 x2 x1 / x3 x1",
+   "taken_from": "Definitions.Def_mm_basic",
+   "local_names": [
+    "Pstar",
+    "timeReversal"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 9,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.timeReversal.LowRankMarkov_RankMLE_Pstar",
+     "local": "LowRankMarkov.RankMLE.Pstar",
+     "module": "Definitions.Def_LowRankMarkov_RankMLE_Chain"
+    },
+    {
+     "name": "ORCore.Bridge.timeReversal.MarkovMixing_timeReversal",
+     "local": "MarkovMixing.timeReversal",
+     "module": "Definitions.Def_mm_basic"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.coneGen",
+   "module": "Definitions.Def_ORCore_L0_coneGen",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x4:T2 → EuclideanSpace ℝ T1 ⊢ Set ( EuclideanSpace ℝ T1 ) { x1 | ∃ x2 : T2 → ℝ , ( ∀ x3 , 0 ≤ x2 x3 ) ∧ x1 = ∑ x3 , x2 x3 • x4 x3 }",
+   "taken_from": "Definitions.Def_MatousekLP_Duality_Cones",
+   "local_names": [
+    "simplicialCone",
+    "coneGen"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 9,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.coneGen.CtxInvOpt_PolyCone_simplicialCone",
+     "local": "CtxInvOpt.PolyCone.simplicialCone",
+     "module": "Definitions.Def_CtxInvOpt_PolyCone_Cones"
+    },
+    {
+     "name": "ORCore.Bridge.coneGen.MatousekLP_Duality_coneGen",
+     "local": "MatousekLP.Duality.coneGen",
+     "module": "Definitions.Def_MatousekLP_Duality_Cones"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.expLeftover",
+   "module": "Definitions.Def_ORCore_L0_expLeftover",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x2:ℝ x3:Measure ℝ ⊢ ℝ ∫ x1 , max ( x2 - x1 ) 0 ∂ x3",
+   "taken_from": "Definitions.Def_SupplyChainTheory_contracts",
+   "local_names": [
+    "expLeftover",
+    "spareMean"
+   ],
+   "copies": 3,
+   "files": 3,
+   "works": 9,
+   "bridged": 3,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.expLeftover.CachonCoord_Newsvendor_expLeftover",
+     "local": "CachonCoord.Newsvendor.expLeftover",
+     "module": "Definitions.Def_CachonCoord_Newsvendor_Contracts"
+    },
+    {
+     "name": "ORCore.Bridge.expLeftover.KellyLossNetworks_Routing_spareMean",
+     "local": "KellyLossNetworks.Routing.spareMean",
+     "module": "Definitions.Def_KellyLossNetworks_Routing_Model"
+    },
+    {
+     "name": "ORCore.Bridge.expLeftover.SupplyChainTheory_expLeftover",
+     "local": "SupplyChainTheory.expLeftover",
+     "module": "Definitions.Def_SupplyChainTheory_contracts"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.support",
+   "module": "Definitions.Def_ORCore_L0_support",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ Finset T1 filter ( fun x1 => x2 x1 ≠ 0 )",
+   "taken_from": "Definitions.Def_LeightonRao_Product_Setting",
+   "local_names": [
+    "supp",
+    "support",
+    "demandNodes"
+   ],
+   "copies": 13,
+   "files": 13,
+   "works": 9,
+   "bridged": 13,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.support.FastBestSubset_CDSS_supp",
+     "local": "FastBestSubset.CDSS.supp",
+     "module": "Definitions.Def_FastBestSubset_CDSS_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.support.KLTNuclear_Lasso_supp",
+     "local": "KLTNuclear.Lasso.supp",
+     "module": "Definitions.Def_KLTNuclear_Lasso_Lasso"
+    },
+    {
+     "name": "ORCore.Bridge.support.LassoDantzig_Dantzig_supp",
+     "local": "LassoDantzig.Dantzig.supp",
+     "module": "Definitions.Def_LassoDantzig_Dantzig_Model"
+    },
+    {
+     "name": "ORCore.Bridge.support.LassoDantzig_Equivalence_supp",
+     "local": "LassoDantzig.Equivalence.supp",
+     "module": "Definitions.Def_LassoDantzig_Equivalence_Model"
+    },
+    {
+     "name": "ORCore.Bridge.support.LassoDantzig_Lasso_supp",
+     "local": "LassoDantzig.Lasso.supp",
+     "module": "Definitions.Def_LassoDantzig_Lasso_Model"
+    },
+    {
+     "name": "ORCore.Bridge.support.LassoDantzig_Oracle_supp",
+     "local": "LassoDantzig.Oracle.supp",
+     "module": "Definitions.Def_LassoDantzig_Oracle_Model"
+    },
+    {
+     "name": "ORCore.Bridge.support.LassoDantzig_REConditions_supp",
+     "local": "LassoDantzig.REConditions.supp",
+     "module": "Definitions.Def_LassoDantzig_REConditions_RE"
+    },
+    {
+     "name": "ORCore.Bridge.support.LeightonRao_Product_support",
+     "local": "LeightonRao.Product.support",
+     "module": "Definitions.Def_LeightonRao_Product_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.support.LuoSunLiu_DIP_supp",
+     "local": "LuoSunLiu.DIP.supp",
+     "module": "Definitions.Def_LuoSunLiu_DIP_PLB"
+    },
+    {
+     "name": "ORCore.Bridge.support.MatousekLP_SparseRecovery_supp",
+     "local": "MatousekLP.SparseRecovery.supp",
+     "module": "Definitions.Def_MatousekLP_SparseRecovery_BasisPursuit"
+    },
+    {
+     "name": "ORCore.Bridge.support.ReluMIP_Ideal_supp",
+     "local": "ReluMIP.Ideal.supp",
+     "module": "Definitions.Def_ReluMIP_Ideal_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.support.SendSplit_DPEquations_demandNodes",
+     "local": "SendSplit.DPEquations.demandNodes",
+     "module": "Definitions.Def_SendSplit_DPEquations_Subproblem"
+    },
+    {
+     "name": "ORCore.Bridge.support.SubsetShrink_LowerBound_supp",
+     "local": "SubsetShrink.LowerBound.supp",
+     "module": "Definitions.Def_SubsetShrink_LowerBound_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.l2NormDot",
+   "module": "Definitions.Def_ORCore_L0_l2NormDot",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x1:T1 → ℝ ⊢ ℝ sqrt ( x1 ⬝ᵥ x1 )",
+   "taken_from": "Definitions.Def_IQCAlg_Main_Setting",
+   "local_names": [
+    "euclNorm",
+    "eucNorm",
+    "enorm",
+    "l2",
+    "norm2"
+   ],
+   "copies": 9,
+   "files": 9,
+   "works": 9,
+   "bridged": 9,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.l2NormDot.ApproxOLO_FullInfo_euclNorm",
+     "local": "ApproxOLO.FullInfo.euclNorm",
+     "module": "Definitions.Def_ApproxOLO_FullInfo_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormDot.DataDrivenRO_Moment_enorm",
+     "local": "DataDrivenRO.Moment.enorm",
+     "module": "Definitions.Def_DataDrivenRO_Moment_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormDot.DriftLinBandit_BOB_l2",
+     "local": "DriftLinBandit.BOB.l2",
+     "module": "Definitions.Def_DriftLinBandit_BOB_Model"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormDot.EllipsoidGLS_Rounded_euclNorm",
+     "local": "EllipsoidGLS.Rounded.euclNorm",
+     "module": "Definitions.Def_EllipsoidGLS_Rounded_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormDot.IQCAlg_Main_norm2",
+     "local": "IQCAlg.Main.norm2",
+     "module": "Definitions.Def_IQCAlg_Main_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormDot.ModernConvex_EllipsoidMethod_eucNorm",
+     "local": "ModernConvex.EllipsoidMethod.eucNorm",
+     "module": "Definitions.Def_ModernConvex_EllipsoidMethod_EllipsoidMethod"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormDot.MostlyExplorationFree_GreedyBandit_l2norm",
+     "local": "MostlyExplorationFree.GreedyBandit.l2norm",
+     "module": "Definitions.Def_MostlyExplorationFree_GreedyBandit_Matrix"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormDot.NonsmoothQN_ExactNorm_eucNorm",
+     "local": "NonsmoothQN.ExactNorm.eucNorm",
+     "module": "Definitions.Def_NonsmoothQN_ExactNorm_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormDot.SynDigits_Ridge_vnorm",
+     "local": "SynDigits.Ridge.vnorm",
+     "module": "Definitions.Def_SynDigits_Ridge_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.newsboyLoss",
+   "module": "Definitions.Def_ORCore_L0_newsboyLoss",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:ℝ x2:ℝ x3:ℝ x4:ℝ ⊢ ℝ x1 * max ( x2 - x3 ) 0 + x4 * max ( x3 - x2 ) 0",
+   "taken_from": "Definitions.Def_InventoryControl_newsboy",
+   "local_names": [
+    "stageCost",
+    "newsboyLoss"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 8,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.newsboyLoss.InventoryBounds_stageCost",
+     "local": "InventoryBounds.stageCost",
+     "module": "Definitions.Def_InventoryBounds_Primitives"
+    },
+    {
+     "name": "ORCore.Bridge.newsboyLoss.InventoryControl_newsboyLoss",
+     "local": "InventoryControl.newsboyLoss",
+     "module": "Definitions.Def_InventoryControl_newsboy"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.stdNormalPdf",
+   "module": "Definitions.Def_ORCore_L0_stdNormalPdf",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:ℝ ⊢ ℝ gaussianPDFReal 0 1 x1",
+   "taken_from": "Definitions.Def_OAIQWUS000",
+   "local_names": [
+    "phi",
+    "φ",
+    "stdNormalPDF",
+    "density",
+    "stdNormalPdf"
+   ],
+   "copies": 8,
+   "files": 8,
+   "works": 8,
+   "bridged": 8,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.stdNormalPdf.AMPUniversality_Polytope_phi",
+     "local": "AMPUniversality.Polytope.phi",
+     "module": "Definitions.Def_AMPUniversality_Polytope_Curve"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalPdf.EarlyInspect_Align_φ",
+     "local": "EarlyInspect.Align.φ",
+     "module": "Definitions.Def_EarlyInspect_Align_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalPdf.FZEchelon_NormalDemand_stdNormalPDF",
+     "local": "FZEchelon.NormalDemand.stdNormalPDF",
+     "module": "Definitions.Def_FZEchelon_NormalDemand_BivariateNormal"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalPdf.OAI_OptimalMaxCut_GaussianBellman_density",
+     "local": "OAI.OptimalMaxCut.GaussianBellman.density",
+     "module": "Definitions.Def_OAIQ087A005"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalPdf.OAI_UniformSparsestCut_GaussianCDF_φ",
+     "local": "OAI.UniformSparsestCut.GaussianCDF.φ",
+     "module": "Definitions.Def_OAIQWUS000"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalPdf.PreorderADI_Correlation_stdNormalPdf",
+     "local": "PreorderADI.Correlation.stdNormalPdf",
+     "module": "Definitions.Def_PreorderADI_Correlation_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalPdf.SpeedFactory_BreakEven_stdNormalPDF",
+     "local": "SpeedFactory.BreakEven.stdNormalPDF",
+     "module": "Definitions.Def_SpeedFactory_BreakEven_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalPdf.SysRiskPortfolio_CoER_phi",
+     "local": "SysRiskPortfolio.CoER.phi",
+     "module": "Definitions.Def_SysRiskPortfolio_CoER_GaussianRisk"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.infVal",
+   "module": "Definitions.Def_ORCore_L0_infVal",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:T1 → ℝ ⊢ ℝ ⨅ x1 , x2 x1",
+   "taken_from": "Definitions.Def_LogSobolevMC_LowerBound_Setting",
+   "local_names": [
+    "piMin",
+    "vmin",
+    "projectLevel",
+    "pmin",
+    "Dmin"
+   ],
+   "copies": 10,
+   "files": 9,
+   "works": 8,
+   "bridged": 10,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.infVal.AssemblyCoord_Feedback_projectLevel",
+     "local": "AssemblyCoord.Feedback.projectLevel",
+     "module": "Definitions.Def_AssemblyCoord_Feedback_Model"
+    },
+    {
+     "name": "ORCore.Bridge.infVal.LeiBR_Rand_pmin",
+     "local": "LeiBR.Rand.pmin",
+     "module": "Definitions.Def_LeiBR_Rand_Constants"
+    },
+    {
+     "name": "ORCore.Bridge.infVal.LogSobolevMC_LowerBound_piMin",
+     "local": "LogSobolevMC.LowerBound.piMin",
+     "module": "Definitions.Def_LogSobolevMC_LowerBound_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.infVal.LowRankMarkov_RankMLE_piMin",
+     "local": "LowRankMarkov.RankMLE.piMin",
+     "module": "Definitions.Def_LowRankMarkov_RankMLE_Chain"
+    },
+    {
+     "name": "ORCore.Bridge.infVal.NonuniformKuramoto_PhaseSync_Dmin",
+     "local": "NonuniformKuramoto.PhaseSync.Dmin",
+     "module": "Definitions.Def_NonuniformKuramoto_PhaseSync_Rate"
+    },
+    {
+     "name": "ORCore.Bridge.infVal.ReusablePricing_DPCB_General_epsMin",
+     "local": "ReusablePricing.DPCB.General.epsMin",
+     "module": "Definitions.Def_ReusablePricing_DPCB_Control"
+    },
+    {
+     "name": "ORCore.Bridge.infVal.SONATA_Undir_mutmn",
+     "local": "SONATA.Undir.mutmn",
+     "module": "Definitions.Def_SONATA_Undir_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.infVal.SONATA_Undir_Dlmn",
+     "local": "SONATA.Undir.Dlmn",
+     "module": "Definitions.Def_SONATA_Undir_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.infVal.YeIPA_Center_vmin",
+     "local": "YeIPA.Center.vmin",
+     "module": "Definitions.Def_YeIPA_Center_AnalyticCenter"
+    },
+    {
+     "name": "ORCore.Bridge.infVal.YeIPA_LP_vmin",
+     "local": "YeIPA.LP.vmin",
+     "module": "Definitions.Def_YeIPA_LP_PotentialReduction"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.frobNorm",
+   "module": "Definitions.Def_ORCore_L0_frobNorm",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x3:T1 → T2 → ℝ ⊢ ℝ sqrt ( ∑ x1 , ∑ x2 , x3 x1 x2 ^ 2 )",
+   "taken_from": "Definitions.Def_MKVDPP_Weak_Canonical",
+   "local_names": [
+    "frobNorm",
+    "frob"
+   ],
+   "copies": 8,
+   "files": 8,
+   "works": 8,
+   "bridged": 8,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.frobNorm.FatkhullinPolyak_Discrete_frobNorm",
+     "local": "FatkhullinPolyak.Discrete.frobNorm",
+     "module": "Definitions.Def_FatkhullinPolyak_Discrete_Matrix"
+    },
+    {
+     "name": "ORCore.Bridge.frobNorm.FatkhullinPolyak_Flow_frobNorm",
+     "local": "FatkhullinPolyak.Flow.frobNorm",
+     "module": "Definitions.Def_FatkhullinPolyak_Flow_LQR"
+    },
+    {
+     "name": "ORCore.Bridge.frobNorm.FriezeKannan_CutDecomp_frobNorm",
+     "local": "FriezeKannan.CutDecomp.frobNorm",
+     "module": "Definitions.Def_FriezeKannan_CutDecomp_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.frobNorm.MKVDPP_Weak_frob",
+     "local": "MKVDPP.Weak.frob",
+     "module": "Definitions.Def_MKVDPP_Weak_Canonical"
+    },
+    {
+     "name": "ORCore.Bridge.frobNorm.RegMCBSDE_Projection_frobNorm",
+     "local": "RegMCBSDE.Projection.frobNorm",
+     "module": "Definitions.Def_RegMCBSDE_Projection_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.frobNorm.RegretBandits_Contextual_frobNorm",
+     "local": "RegretBandits.Contextual.frobNorm",
+     "module": "Definitions.Def_RegretBandits_Contextual_Multiclass"
+    },
+    {
+     "name": "ORCore.Bridge.frobNorm.RobustLS_Unstructured_frobNorm",
+     "local": "RobustLS.Unstructured.frobNorm",
+     "module": "Definitions.Def_RobustLS_Unstructured_Core"
+    },
+    {
+     "name": "ORCore.Bridge.frobNorm.StructEstMDP_FiniteTime_frobNorm",
+     "local": "StructEstMDP.FiniteTime.frobNorm",
+     "module": "Definitions.Def_StructEstMDP_FiniteTime_Setting"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.maxVal",
+   "module": "Definitions.Def_ORCore_L0_maxVal",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x1:T1 → ℝ ⊢ ℝ sup' univ_nonempty x1",
+   "taken_from": "Definitions.Def_RobinsonFP_Convergence_VectorSystem",
+   "local_names": [
+    "maxArm",
+    "ymax",
+    "actMax",
+    "vmax",
+    "maxV"
+   ],
+   "copies": 7,
+   "files": 7,
+   "works": 8,
+   "bridged": 7,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.maxVal.InfoRelaxTS_Gap_maxArm",
+     "local": "InfoRelaxTS.Gap.maxArm",
+     "module": "Definitions.Def_InfoRelaxTS_Gap_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.maxVal.LSWCuttingPlane_SFMArcs_ymax",
+     "local": "LSWCuttingPlane.SFMArcs.ymax",
+     "module": "Definitions.Def_LSWCuttingPlane_SFMArcs_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.maxVal.ObsCostMDP_WellPosed_actMax",
+     "local": "ObsCostMDP.WellPosed.actMax",
+     "module": "Definitions.Def_ObsCostMDP_WellPosed_QVI"
+    },
+    {
+     "name": "ORCore.Bridge.maxVal.RobinsonFP_Convergence_vmax",
+     "local": "RobinsonFP.Convergence.vmax",
+     "module": "Definitions.Def_RobinsonFP_Convergence_VectorSystem"
+    },
+    {
+     "name": "ORCore.Bridge.maxVal.SamuelCahnProphet_IID_maxV",
+     "local": "SamuelCahnProphet.IID.maxV",
+     "module": "Definitions.Def_SamuelCahnProphet_IID_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.maxVal.SharedVehicleApprox_Pricing_rmax",
+     "local": "SharedVehicleApprox.Pricing.rmax",
+     "module": "Definitions.Def_SharedVehicleApprox_Pricing_Model"
+    },
+    {
+     "name": "ORCore.Bridge.maxVal.StableDispatch_Markov_muMax",
+     "local": "StableDispatch.Markov.muMax",
+     "module": "Definitions.Def_StableDispatch_Markov_Setting"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.expSales",
+   "module": "Definitions.Def_ORCore_L0_expSales",
+   "level": 0,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x2:ℝ x3:Measure ℝ ⊢ ℝ ∫ x1 , min x2 x1 ∂ x3",
+   "taken_from": "Definitions.Def_SupplyChainTheory_contracts",
+   "local_names": [
+    "expSales"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 8,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.expSales.CachonCoord_Newsvendor_expSales",
+     "local": "CachonCoord.Newsvendor.expSales",
+     "module": "Definitions.Def_CachonCoord_Newsvendor_Contracts"
+    },
+    {
+     "name": "ORCore.Bridge.expSales.SupplyChainTheory_expSales",
+     "local": "SupplyChainTheory.expSales",
+     "module": "Definitions.Def_SupplyChainTheory_contracts"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.hsNorm",
+   "module": "Definitions.Def_ORCore_L0_hsNorm",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x3:T1 → T1 → ℝ ⊢ ℝ sqrt ( ∑ x1 , ∑ x2 , x3 x1 x2 ^ 2 )",
+   "taken_from": "Definitions.Def_FriezeKannan_PseudoReg_Setting",
+   "local_names": [
+    "frobNorm",
+    "hsNorm",
+    "frob"
+   ],
+   "copies": 6,
+   "files": 6,
+   "works": 8,
+   "bridged": 6,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.hsNorm.FriezeKannan_PseudoReg_frobNorm",
+     "local": "FriezeKannan.PseudoReg.frobNorm",
+     "module": "Definitions.Def_FriezeKannan_PseudoReg_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.hsNorm.GPhNGIDiffusion_EMError_hsNorm",
+     "local": "GPhNGIDiffusion.EMError.hsNorm",
+     "module": "Definitions.Def_GPhNGIDiffusion_EMError_Model"
+    },
+    {
+     "name": "ORCore.Bridge.hsNorm.MeanFieldPDE_Classical_frob",
+     "local": "MeanFieldPDE.Classical.frob",
+     "module": "Definitions.Def_MeanFieldPDE_Classical_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.hsNorm.ModernConvex_PathFollowing_frobNorm",
+     "local": "ModernConvex.PathFollowing.frobNorm",
+     "module": "Definitions.Def_ModernConvex_PathFollowing_SDP"
+    },
+    {
+     "name": "ORCore.Bridge.hsNorm.StochGradTrack_Dimin_frobNorm",
+     "local": "StochGradTrack.Dimin.frobNorm",
+     "module": "Definitions.Def_StochGradTrack_Dimin_Model"
+    },
+    {
+     "name": "ORCore.Bridge.hsNorm.TDApprox_Conv_frobNorm",
+     "local": "TDApprox.Conv.frobNorm",
+     "module": "Definitions.Def_TDApprox_Conv_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.WeakConv",
+   "module": "Definitions.Def_ORCore_L0_WeakConv",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x3:ℕ → T1 x4:T1 ⊢ Prop ∀ x1 , Tendsto ( fun x2 => ⟪ x3 x2 , x1 ⟫ _ℝ ) atTop ( 𝓝 ⟪ x4 , x1 ⟫ _ℝ )",
+   "taken_from": "Definitions.Def_ThreeOpSplitting_Convergence_WeakConvergence",
+   "local_names": [
+    "WeakConv",
+    "WeakTendsto"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 8,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.WeakConv.MoreauChance_Consistency_WeakConv",
+     "local": "MoreauChance.Consistency.WeakConv",
+     "module": "Definitions.Def_MoreauChance_Consistency_Basic"
+    },
+    {
+     "name": "ORCore.Bridge.WeakConv.ThreeOpSplitting_Convergence_WeakTendsto",
+     "local": "ThreeOpSplitting.Convergence.WeakTendsto",
+     "module": "Definitions.Def_ThreeOpSplitting_Convergence_WeakConvergence"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.avgObjective",
+   "module": "Definitions.Def_ORCore_L0_avgObjective",
+   "level": 0,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x1:ℕ x3:T1 → EuclideanSpace ℝ T2 → ℝ x4:EuclideanSpace ℝ T2 ⊢ ℝ ( 1 / ( x1 : ℝ ) ) * ∑ x2 , x3 x2 x4",
+   "taken_from": "Definitions.Def_SAGA_Convex_finiteSum",
+   "local_names": [
+    "objective",
+    "fbar",
+    "fAvg"
+   ],
+   "copies": 4,
+   "files": 4,
+   "works": 8,
+   "bridged": 4,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.avgObjective.DIGing_Undir_objective",
+     "local": "DIGing.Undir.objective",
+     "module": "Definitions.Def_DIGing_Undir_Common"
+    },
+    {
+     "name": "ORCore.Bridge.avgObjective.ExtraConsensus_Sublinear_fbar",
+     "local": "ExtraConsensus.Sublinear.fbar",
+     "module": "Definitions.Def_ExtraConsensus_Sublinear_Model"
+    },
+    {
+     "name": "ORCore.Bridge.avgObjective.SAGA_Convex_fAvg",
+     "local": "SAGA.Convex.fAvg",
+     "module": "Definitions.Def_SAGA_Convex_finiteSum"
+    },
+    {
+     "name": "ORCore.Bridge.avgObjective.StochQuasiNewton_SQN_objective",
+     "local": "StochQuasiNewton.SQN.objective",
+     "module": "Definitions.Def_StochQuasiNewton_SQN_FiniteSum"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsCadlag",
+   "module": "Definitions.Def_ORCore_L0_IsCadlag",
+   "level": 0,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x2:NNReal → T1 ⊢ Prop ( ∀ x1 : NNReal , ContinuousWithinAt x2 ( Ici x1 ) x1 ) ∧ ∀ x1 : NNReal , 0 < x1 → ∃ x3 , Tendsto x2 ( 𝓝 [ < ] x1 ) ( 𝓝 x3 )",
+   "taken_from": "Definitions.Def_KurtzProtter91_Integrals_Skorohod",
+   "local_names": [
+    "IsCadlag"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 8,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsCadlag.KurtzProtter91_Integrals_IsCadlag",
+     "local": "KurtzProtter91.Integrals.IsCadlag",
+     "module": "Definitions.Def_KurtzProtter91_Integrals_Skorohod"
+    },
+    {
+     "name": "ORCore.Bridge.IsCadlag.PuhaWardFluid_Limit_IsCadlag",
+     "local": "PuhaWardFluid.Limit.IsCadlag",
+     "module": "Definitions.Def_PuhaWardFluid_Limit_Paths"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsMixed",
+   "module": "Definitions.Def_ORCore_L1_IsMixed",
+   "level": 1,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x2:∀ x1 , x3 x1 → ℝ ⊢ Prop ∀ x1 , §1451f7ed7b ( x2 x1 )",
+   "taken_from": "Definitions.Def_agt_games",
+   "local_names": [
+    "IsMixed",
+    "IsMixedProfile"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 24,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsMixed.TimeDepFolk_Asymptotic_IsMixed",
+     "local": "TimeDepFolk.Asymptotic.IsMixed",
+     "module": "Definitions.Def_TimeDepFolk_Asymptotic_Model"
+    },
+    {
+     "name": "ORCore.Bridge.IsMixed.AGT_IsMixedProfile",
+     "local": "AGT.IsMixedProfile",
+     "module": "Definitions.Def_agt_games"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.vcDim",
+   "module": "Definitions.Def_ORCore_L1_vcDim",
+   "level": 1,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x3:Set ( T1 → Bool ) ⊢ ℕ ∞ ⨆ ( x1 : Finset T1 ) ( x2 : §7e4f22e3cf x3 x1 ) , ( x1.card : ℕ ∞ )",
+   "taken_from": "Definitions.Def_UnderstandingML_VC",
+   "local_names": [
+    "vcDim"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 11,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.vcDim.ComputationalLearning_vcDim",
+     "local": "ComputationalLearning.vcDim",
+     "module": "Definitions.Def_ComputationalLearning_VC"
+    },
+    {
+     "name": "ORCore.Bridge.vcDim.UnderstandingML_vcDim",
+     "local": "UnderstandingML.vcDim",
+     "module": "Definitions.Def_UnderstandingML_VC"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.l2NormOfSq",
+   "module": "Definitions.Def_ORCore_L1_l2NormOfSq",
+   "level": 1,
+   "carrier": "finite",
+   "origin": "shape",
+   "shape": "x1:T1 → ℝ ⊢ ℝ sqrt ( §dfeb2246d3 x1 )",
+   "taken_from": "Definitions.Def_ReflectedBSDE_Existence_Setting",
+   "local_names": [
+    "l2Norm",
+    "euclNorm",
+    "vectorNorm"
+   ],
+   "copies": 3,
+   "files": 3,
+   "works": 10,
+   "bridged": 3,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.l2NormOfSq.KLTNuclear_Lasso_l2Norm",
+     "local": "KLTNuclear.Lasso.l2Norm",
+     "module": "Definitions.Def_KLTNuclear_Lasso_Lasso"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormOfSq.ReflectedBSDE_Existence_euclNorm",
+     "local": "ReflectedBSDE.Existence.euclNorm",
+     "module": "Definitions.Def_ReflectedBSDE_Existence_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.l2NormOfSq.TensorComp_GD_vectorNorm",
+     "local": "TensorComp.GD.vectorNorm",
+     "module": "Definitions.Def_TensorComp_GD_Model"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.IsMaximalMonotone",
+   "module": "Definitions.Def_ORCore_L1_IsMaximalMonotone",
+   "level": 1,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x1:T1 → Set T1 ⊢ Prop §77418c3177 x1 ∧ ∀ x2 : T1 → Set T1 , §77418c3177 x2 → ( ∀ x3 , x1 x3 ⊆ x2 x3 ) → x2 = x1",
+   "taken_from": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators",
+   "local_names": [
+    "IsMaximalMonotone"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 9,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.IsMaximalMonotone.ThreeOpSplitting_Accel_IsMaximalMonotone",
+     "local": "ThreeOpSplitting.Accel.IsMaximalMonotone",
+     "module": "Definitions.Def_ThreeOpSplitting_Accel_MonotoneOperators"
+    },
+    {
+     "name": "ORCore.Bridge.IsMaximalMonotone.ThreeOpSplitting_Convergence_IsMaximalMonotone",
+     "local": "ThreeOpSplitting.Convergence.IsMaximalMonotone",
+     "module": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.buybackTransfer",
+   "module": "Definitions.Def_ORCore_L1_buybackTransfer",
+   "level": 1,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x1:ℝ x2:ℝ x3:ℝ x4:Measure ℝ ⊢ ℝ x1 * x2 - x3 * §af59662999 x4 x2",
+   "taken_from": "Definitions.Def_SupplyChainTheory_contracts",
+   "local_names": [
+    "buybackTransfer"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 8,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.buybackTransfer.CachonCoord_Newsvendor_buybackTransfer",
+     "local": "CachonCoord.Newsvendor.buybackTransfer",
+     "module": "Definitions.Def_CachonCoord_Newsvendor_Contracts"
+    },
+    {
+     "name": "ORCore.Bridge.buybackTransfer.SupplyChainTheory_buybackTransfer",
+     "local": "SupplyChainTheory.buybackTransfer",
+     "module": "Definitions.Def_SupplyChainTheory_contracts"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.stdNormalQuantile",
+   "module": "Definitions.Def_ORCore_L1_stdNormalQuantile",
+   "level": 1,
+   "carrier": "none",
+   "origin": "shape",
+   "shape": "x2:ℝ ⊢ ℝ sInf { x1 : ℝ | x2 ≤ §76831160ce x1 }",
+   "taken_from": "Definitions.Def_Cohen2019_Robust_Phi",
+   "local_names": [
+    "PhiInvReal",
+    "gaussQuantile",
+    "stdQuantile",
+    "PhiInv",
+    "normalQuantile"
+   ],
+   "copies": 5,
+   "files": 5,
+   "works": 8,
+   "bridged": 5,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.stdNormalQuantile.Cohen2019_Robust_PhiInvReal",
+     "local": "Cohen2019.Robust.PhiInvReal",
+     "module": "Definitions.Def_Cohen2019_Robust_Phi"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalQuantile.DurmusULA_StrongLC_gaussQuantile",
+     "local": "DurmusULA.StrongLC.gaussQuantile",
+     "module": "Definitions.Def_DurmusULA_StrongLC_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalQuantile.GittinsUCB_Patient_stdQuantile",
+     "local": "GittinsUCB.Patient.stdQuantile",
+     "module": "Definitions.Def_GittinsUCB_Patient_Model"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalQuantile.SysRiskPortfolio_CoER_PhiInv",
+     "local": "SysRiskPortfolio.CoER.PhiInv",
+     "module": "Definitions.Def_SysRiskPortfolio_CoER_GaussianRisk"
+    },
+    {
+     "name": "ORCore.Bridge.stdNormalQuantile.WorstCaseVaR_Entropy_normalQuantile",
+     "local": "WorstCaseVaR.Entropy.normalQuantile",
+     "module": "Definitions.Def_WorstCaseVaR_Entropy_Basic"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.augmentedFiltration",
+   "module": "Definitions.Def_ORCore_L2_augmentedFiltration",
+   "level": 2,
+   "carrier": "measure",
+   "origin": "shape",
+   "shape": "x1:§02606566c1 x2 x5 x2:Measure T1 ⊢ Filtration NNReal mΩ where seq t §e6c631aad4 x1 t ⊔ §53f6504d8f x2 mono' x3 x3 hst := sup_le_sup_right ( ( §e6c631aad4 x1 ) . mono hst ) x3 le' t := sup_le ( ( §e6c631aad4 x1 ) . le t ) ( generateFrom_le fun x3 x4 => x4.1 )",
+   "taken_from": "Definitions.Def_ReflectedBSDE_Existence_Setting",
+   "local_names": [
+    "augmentedFiltration",
+    "augFiltration"
+   ],
+   "copies": 2,
+   "files": 2,
+   "works": 8,
+   "bridged": 2,
+   "bridges": [
+    {
+     "name": "ORCore.Bridge.augmentedFiltration.ReflectedBSDE_Existence_augmentedFiltration",
+     "local": "ReflectedBSDE.Existence.augmentedFiltration",
+     "module": "Definitions.Def_ReflectedBSDE_Existence_Setting"
+    },
+    {
+     "name": "ORCore.Bridge.augmentedFiltration.ReflectedBSDE_StoppingControl_augFiltration",
+     "local": "ReflectedBSDE.StoppingControl.augFiltration",
+     "module": "Definitions.Def_ReflectedBSDE_StoppingControl_Setting"
+    }
+   ]
+  },
+  {
+   "name": "ORCore.toMeasure",
+   "module": "Definitions.Def_ORCore_L0_toMeasure",
+   "level": 0,
+   "origin": "hand",
+   "title": "toMeasure: the measure of a finite weight function"
+  },
+  {
+   "name": "ORCore.toKernel",
+   "module": "Definitions.Def_ORCore_L1_toKernel",
+   "level": 1,
+   "origin": "hand",
+   "title": "toKernel: the Markov kernel of a finite transition function"
+  }
+ ],
+ "lemmas": [
+  {
+   "name": "ORCore.isDist_iff_mem_stdSimplex",
+   "kind": "anchor",
+   "title": "A finite distribution is a point of the standard simplex",
+   "module": "Theorems.Thm_ORCore_isDist_iff_mem_stdSimplex"
+  },
+  {
+   "name": "ORCore.dot_eq_dotProduct",
+   "kind": "anchor",
+   "title": "The dot product is Mathlib's dotProduct",
+   "module": "Theorems.Thm_ORCore_dot_eq_dotProduct"
+  },
+  {
+   "name": "ORCore.isStochastic_iff_mem_rowStochastic",
+   "kind": "anchor",
+   "title": "A stochastic matrix is a member of Mathlib's rowStochastic",
+   "module": "Theorems.Thm_ORCore_isStochastic_iff_mem_rowStochastic"
+  },
+  {
+   "name": "ORCore.l2Norm_eq_norm",
+   "kind": "anchor",
+   "title": "The Euclidean norm is the norm of EuclideanSpace",
+   "module": "Theorems.Thm_ORCore_l2Norm_eq_norm"
+  },
+  {
+   "name": "ORCore.stdNormalCdf_eq",
+   "kind": "anchor",
+   "title": "The standard normal distribution function is the cdf of gaussianReal 0 1",
+   "module": "Theorems.Thm_ORCore_stdNormalCdf_eq"
+  },
+  {
+   "name": "ORCore.isStochastic_iff_forall_isDist",
+   "kind": "join",
+   "title": "A matrix is stochastic when each row is a distribution",
+   "module": "Theorems.Thm_ORCore_isStochastic_iff_forall_isDist"
+  },
+  {
+   "name": "ORCore.isRowStochastic_iff_forall_isDist",
+   "kind": "join",
+   "title": "A rectangular stochastic matrix is a family of distributions",
+   "module": "Theorems.Thm_ORCore_isRowStochastic_iff_forall_isDist"
+  },
+  {
+   "name": "ORCore.sqNorm_eq_dot_self",
+   "kind": "join",
+   "title": "The squared norm is the dot product of a vector with itself",
+   "module": "Theorems.Thm_ORCore_sqNorm_eq_dot_self"
+  },
+  {
+   "name": "ORCore.l2NormOfSq_eq_l2Norm",
+   "kind": "join",
+   "title": "Two forms of the Euclidean norm agree (square root of the squared norm)",
+   "module": "Theorems.Thm_ORCore_l2NormOfSq_eq_l2Norm"
+  },
+  {
+   "name": "ORCore.l2NormDot_eq_l2Norm",
+   "kind": "join",
+   "title": "Two forms of the Euclidean norm agree (square root of the dot product)",
+   "module": "Theorems.Thm_ORCore_l2NormDot_eq_l2Norm"
+  },
+  {
+   "name": "ORCore.l1NormE_eq_l1Norm",
+   "kind": "rung",
+   "title": "The l1 norm on EuclideanSpace is the l1 norm of the coordinate function",
+   "module": "Theorems.Thm_ORCore_l1NormE_eq_l1Norm"
+  },
+  {
+   "name": "ORCore.isProbabilityMeasure_toMeasure",
+   "kind": "rung",
+   "title": "A finite distribution gives a probability measure",
+   "module": "Theorems.Thm_ORCore_isProbabilityMeasure_toMeasure"
+  },
+  {
+   "name": "ORCore.integral_toMeasure",
+   "kind": "rung",
+   "title": "The integral against the measure of a weight function is the weighted sum",
+   "module": "Theorems.Thm_ORCore_integral_toMeasure"
+  },
+  {
+   "name": "ORCore.isMarkovKernel_toKernel",
+   "kind": "rung",
+   "title": "A stochastic matrix gives a Markov kernel",
+   "module": "Theorems.Thm_ORCore_isMarkovKernel_toKernel"
+  }
+ ]
+}
