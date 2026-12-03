@@ -1,0 +1,1747 @@
+{
+ "count": 100,
+ "env": "0df444a",
+ "items": [
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_Polyhedron",
+   "name": "Polyhedron",
+   "title": "Polyhedron and standard-form polyhedron",
+   "id": "d3bc1c62-c930-489a-ac94-8c60c04604ce",
+   "url": "https://prove2.me/theorems/d3bc1c62-c930-489a-ac94-8c60c04604ce",
+   "author": "@Shuze Chen",
+   "works": 26,
+   "declares": [
+    "polyhedron",
+    "stdPolyhedron",
+    "IsBoundedSet",
+    "lpValue",
+    "IsLpOptimal"
+   ],
+   "area": "Linear programming and polyhedra",
+   "n": 1
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_agt_games",
+   "name": "agt_games",
+   "title": "Finite games, mixed strategies, and equilibria",
+   "id": "9d1501fb-ff45-4636-ae15-4fb55a6d50b1",
+   "url": "https://prove2.me/theorems/9d1501fb-ff45-4636-ae15-4fb55a6d50b1",
+   "author": "@Shuze Chen",
+   "works": 24,
+   "declares": [
+    "IsLottery",
+    "IsMixedProfile",
+    "profileProb",
+    "expectedPayoff",
+    "IsDominantSolution",
+    "IsPureNash",
+    "IsMixedNash",
+    "matrixGameStrat"
+   ],
+   "area": "Games and mechanisms",
+   "n": 2
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_EthierKurtz_IsStandardBrownian",
+   "name": "EthierKurtz_IsStandardBrownian",
+   "title": "Standard multidimensional Brownian motion",
+   "id": "a36910ec-fa61-41eb-9372-3f1c14f64ed9",
+   "url": "https://prove2.me/theorems/a36910ec-fa61-41eb-9372-3f1c14f64ed9",
+   "author": "@mikedeng1",
+   "works": 24,
+   "declares": [
+    "IsStandardBrownian"
+   ],
+   "area": "Probability and stochastic analysis",
+   "n": 3
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_EthierKurtz_HasBrownianItoIntegral",
+   "name": "EthierKurtz_HasBrownianItoIntegral",
+   "title": "Brownian Itô integral by step approximation",
+   "id": "98a18f5a-cd5a-46a2-9afe-d7611d81623d",
+   "url": "https://prove2.me/theorems/98a18f5a-cd5a-46a2-9afe-d7611d81623d",
+   "author": "@mikedeng1",
+   "works": 30,
+   "declares": [
+    "HasBrownianItoIntegral"
+   ],
+   "area": "Probability and stochastic analysis",
+   "n": 4
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_EthierKurtz_itoStepSum",
+   "name": "EthierKurtz_itoStepSum",
+   "title": "Left-point dyadic stochastic sum",
+   "id": "9c3db194-2bed-44d0-8134-751fdb144b29",
+   "url": "https://prove2.me/theorems/9c3db194-2bed-44d0-8134-751fdb144b29",
+   "author": "@mikedeng1",
+   "works": 33,
+   "declares": [
+    "itoStepSum"
+   ],
+   "area": "Probability and stochastic analysis",
+   "n": 5
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_EthierKurtz_itoStepValue",
+   "name": "EthierKurtz_itoStepValue",
+   "title": "Dyadic predictable step integrand",
+   "id": "1f753f26-3eb3-4c24-8be8-5d6762b3be19",
+   "url": "https://prove2.me/theorems/1f753f26-3eb3-4c24-8be8-5d6762b3be19",
+   "author": "@mikedeng1",
+   "works": 33,
+   "declares": [
+    "itoStepValue"
+   ],
+   "area": "Probability and stochastic analysis",
+   "n": 6
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_EthierKurtz_SDEState",
+   "name": "EthierKurtz_SDEState",
+   "title": "Euclidean state space",
+   "id": "94f89378-9bfb-4153-956d-d2e81d044420",
+   "url": "https://prove2.me/theorems/94f89378-9bfb-4153-956d-d2e81d044420",
+   "author": "@mikedeng1",
+   "works": 25,
+   "declares": [
+    "SDEState"
+   ],
+   "area": "Probability and stochastic analysis",
+   "n": 7
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_FoundationsML_ReinforcementLearning_IsTransitionKernel",
+   "name": "FoundationsML_ReinforcementLearning_IsTransitionKernel",
+   "title": "MDP transition kernel (Definition 17.1)",
+   "id": "33dee61c-a01a-4761-9eb9-c00334b91285",
+   "url": "https://prove2.me/theorems/33dee61c-a01a-4761-9eb9-c00334b91285",
+   "author": "@mikedeng1",
+   "works": 16,
+   "declares": [
+    "IsTransitionKernel"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 8
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_NonconvexSplitting_Shared_LimitingSubdiff",
+   "name": "NonconvexSplitting_Shared_LimitingSubdiff",
+   "title": "Limiting subdifferential of an extended-real-valued function",
+   "id": "0998ec63-dbcc-43e0-a08c-0d79f6a777d5",
+   "url": "https://prove2.me/theorems/0998ec63-dbcc-43e0-a08c-0d79f6a777d5",
+   "author": "@mikedeng1",
+   "works": 16,
+   "declares": [
+    "IsRegularSubgrad",
+    "LimitingSubdiff"
+   ],
+   "area": "Convex analysis and optimization",
+   "n": 9
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_WassersteinDRO_Duality_wassersteinDistance",
+   "name": "WassersteinDRO_Duality_wassersteinDistance",
+   "title": "Type-$p$ Wasserstein distance",
+   "id": "230c1449-51f2-4622-83e8-2427508cbdbb",
+   "url": "https://prove2.me/theorems/230c1449-51f2-4622-83e8-2427508cbdbb",
+   "author": "@mikedeng1",
+   "works": 15,
+   "declares": [
+    "wassersteinDistance"
+   ],
+   "area": "Probability and stochastic analysis",
+   "n": 10
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_CookPvsNP_defs",
+   "name": "CookPvsNP_defs",
+   "title": "Cook's Turing machines; the classes P, NP, coNP; reductions; NP-completeness; CNF-SAT",
+   "id": "7c6b3da6-5145-4b2d-9550-f07c61d2c766",
+   "url": "https://prove2.me/theorems/7c6b3da6-5145-4b2d-9550-f07c61d2c766",
+   "author": "@Lucas",
+   "works": 15,
+   "declares": [
+    "Lang",
+    "Move",
+    "TM",
+    "Cfg",
+    "IsHalting",
+    "step",
+    "run",
+    "init"
+   ],
+   "area": "Combinatorial optimization and complexity",
+   "n": 11
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_NonmonotoneSubmod_Shared_Submodular",
+   "name": "NonmonotoneSubmod_Shared_Submodular",
+   "title": "Definition 1.1 — submodular set function",
+   "id": "4a2ce664-df57-4fb0-b790-6149e0f66993",
+   "url": "https://prove2.me/theorems/4a2ce664-df57-4fb0-b790-6149e0f66993",
+   "author": "@mikedeng1",
+   "works": 14,
+   "declares": [
+    "Submodular"
+   ],
+   "area": "Combinatorial optimization and complexity",
+   "n": 12
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_FourierMotzkinStep",
+   "name": "FourierMotzkinStep",
+   "title": "Fourier–Motzkin elimination step",
+   "id": "195393a6-58a0-420a-9ad6-91d2a5ff806b",
+   "url": "https://prove2.me/theorems/195393a6-58a0-420a-9ad6-91d2a5ff806b",
+   "author": "@Shuze Chen",
+   "works": 14,
+   "declares": [
+    "fourierMotzkinBound",
+    "fourierMotzkinEliminate"
+   ],
+   "area": "Linear programming and polyhedra",
+   "n": 13
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_FoundationsML_ReinforcementLearning_InducedTransition",
+   "name": "FoundationsML_ReinforcementLearning_InducedTransition",
+   "title": "Transition matrix induced by a fixed policy",
+   "id": "81153875-49b9-4410-9449-cabd0fc3e6ac",
+   "url": "https://prove2.me/theorems/81153875-49b9-4410-9449-cabd0fc3e6ac",
+   "author": "@mikedeng1",
+   "works": 13,
+   "declares": [
+    "InducedTransition"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 14
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_RWPI_SqrtLasso_transportCost",
+   "name": "RWPI_SqrtLasso_transportCost",
+   "title": "Optimal transport cost $D_c(P,Q)$ for a $[0,\\infty]$-valued cost (Eq. (7))",
+   "id": "75a7b3ce-9809-4242-9a9b-5630a38ce98c",
+   "url": "https://prove2.me/theorems/75a7b3ce-9809-4242-9a9b-5630a38ce98c",
+   "author": "@mikedeng1",
+   "works": 13,
+   "declares": [
+    "transportCost"
+   ],
+   "area": "Probability and stochastic analysis",
+   "n": 15
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_UnderstandingML_Framework",
+   "name": "UnderstandingML_Framework",
+   "title": "Chapters 2-4: risk, empirical risk, i.i.d. samples, ERM, learners; PAC learnability (Def. 3.1), agnostic PAC learnability (Def. 3.4), ε-representative samples and uniform convergence",
+   "id": "0fccafb3-79e4-4d73-909b-aa590a7d7e42",
+   "url": "https://prove2.me/theorems/0fccafb3-79e4-4d73-909b-aa590a7d7e42",
+   "author": "@naimengye",
+   "works": 13,
+   "declares": [
+    "risk",
+    "empRisk",
+    "iidLaw",
+    "IsERM",
+    "Learner",
+    "IsERMLearner",
+    "IsAgnosticPACWith",
+    "AgnosticPACLearnable"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 16
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_FoundationsML_ReinforcementLearning_InducedReward",
+   "name": "FoundationsML_ReinforcementLearning_InducedReward",
+   "title": "Expected reward induced by a fixed policy",
+   "id": "4e9b7c9c-9792-46ba-9ab6-0d4c154bf5f6",
+   "url": "https://prove2.me/theorems/4e9b7c9c-9792-46ba-9ab6-0d4c154bf5f6",
+   "author": "@mikedeng1",
+   "works": 12,
+   "declares": [
+    "InducedReward"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 17
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_StochasticBandit",
+   "name": "StochasticBandit",
+   "title": "StochasticBandit",
+   "id": "0ee47234-3591-409f-a9bc-10967234be29",
+   "url": "https://prove2.me/theorems/0ee47234-3591-409f-a9bc-10967234be29",
+   "author": "@Shuze Chen",
+   "works": 12,
+   "declares": [
+    "StochasticBandit",
+    "banditArmMean",
+    "banditOptimalMean",
+    "banditGap",
+    "IsSubgaussianBandit"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 18
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_FoundationsML_ReinforcementLearning_IsPolicy",
+   "name": "FoundationsML_ReinforcementLearning_IsPolicy",
+   "title": "Stationary policy (Definition 17.2)",
+   "id": "174640f1-9609-4286-8628-c2c3ef1976d2",
+   "url": "https://prove2.me/theorems/174640f1-9609-4286-8628-c2c3ef1976d2",
+   "author": "@mikedeng1",
+   "works": 11,
+   "declares": [
+    "IsPolicy"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 19
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_BanditPolicy",
+   "name": "BanditPolicy",
+   "title": "BanditPolicy",
+   "id": "cf0b6cda-7014-4926-858f-21803d1c81e3",
+   "url": "https://prove2.me/theorems/cf0b6cda-7014-4926-858f-21803d1c81e3",
+   "author": "@Shuze Chen",
+   "works": 11,
+   "declares": [
+    "BanditHistory",
+    "BanditPolicy",
+    "banditRewardKernel",
+    "banditStepKernel",
+    "banditMeasure",
+    "armPullCount",
+    "armEmpiricalMean"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 20
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_Supermodularity_Monotonicity_SupermodularOn",
+   "name": "Supermodularity_Monotonicity_SupermodularOn",
+   "title": "A supermodular function, possibly relativized to a subset of a lattice",
+   "id": "c18de795-dbd1-4c1d-a8c3-841f0b199d2b",
+   "url": "https://prove2.me/theorems/c18de795-dbd1-4c1d-a8c3-841f0b199d2b",
+   "author": "@mikedeng1",
+   "works": 11,
+   "declares": [
+    "SupermodularOn"
+   ],
+   "area": "Combinatorial optimization and complexity",
+   "n": 21
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_FoundationsML_ReinforcementLearning_OccupationDist",
+   "name": "FoundationsML_ReinforcementLearning_OccupationDist",
+   "title": "State-occupation distribution of the policy-induced Markov chain",
+   "id": "879d4b3c-0871-46fb-b423-1ef94f8bb17e",
+   "url": "https://prove2.me/theorems/879d4b3c-0871-46fb-b423-1ef94f8bb17e",
+   "author": "@mikedeng1",
+   "works": 10,
+   "declares": [
+    "OccupationDist"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 22
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_FoundationsML_ReinforcementLearning_PolicyValue",
+   "name": "FoundationsML_ReinforcementLearning_PolicyValue",
+   "title": "Policy value, infinite discounted horizon (Definition 17.3)",
+   "id": "defc5da6-b20f-4fcd-ab62-991439b8a3ff",
+   "url": "https://prove2.me/theorems/defc5da6-b20f-4fcd-ab62-991439b8a3ff",
+   "author": "@mikedeng1",
+   "works": 10,
+   "declares": [
+    "PolicyValue"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 23
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_ActiveConstraints",
+   "name": "ActiveConstraints",
+   "title": "Active constraints at a point of a polyhedron",
+   "id": "9ef550b0-f90f-491c-b194-5a68b41b2e6a",
+   "url": "https://prove2.me/theorems/9ef550b0-f90f-491c-b194-5a68b41b2e6a",
+   "author": "@Shuze Chen",
+   "works": 10,
+   "declares": [
+    "ConstraintRel",
+    "LinearConstraint",
+    "IsSatisfiedAt",
+    "IsActiveAt",
+    "constraintSet",
+    "generalFormSystem",
+    "stdFormSystem"
+   ],
+   "area": "Linear programming and polyhedra",
+   "n": 24
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_Supermodularity_Cooperative_ShapleyValue",
+   "name": "Supermodularity_Cooperative_ShapleyValue",
+   "title": "Section 5.1 - the Shapley value",
+   "id": "b8edee48-a8f4-4fe5-8d9f-6e9980a0528f",
+   "url": "https://prove2.me/theorems/b8edee48-a8f4-4fe5-8d9f-6e9980a0528f",
+   "author": "@mikedeng1",
+   "works": 9,
+   "declares": [
+    "ShapleyValue"
+   ],
+   "area": "Games and mechanisms",
+   "n": 25
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_UnderstandingML_VC",
+   "name": "UnderstandingML_VC",
+   "title": "Chapter 6: restriction H_C, shattering, VC-dimension, growth function, pointwise separability, and the threshold, interval and rectangle classes",
+   "id": "4c511509-7812-4936-9ad4-859a63d90d2a",
+   "url": "https://prove2.me/theorems/4c511509-7812-4936-9ad4-859a63d90d2a",
+   "author": "@naimengye",
+   "works": 9,
+   "declares": [
+    "restriction",
+    "Shatters",
+    "vcDim",
+    "growth",
+    "PointwiseSeparable",
+    "threshold",
+    "thresholds",
+    "interval"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 26
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_ChoiceCDLP_MNL_mnlObjective",
+   "name": "ChoiceCDLP_MNL_mnlObjective",
+   "title": "Objective (14) of the single-segment MNL offer-set problem: f(S) = (Σ_{j∈S} w_j v_j)/(Σ_{j∈S} v_j + v_0)",
+   "id": "87caf2bb-5737-4a10-8b27-fe8fba1bec55",
+   "url": "https://prove2.me/theorems/87caf2bb-5737-4a10-8b27-fe8fba1bec55",
+   "author": "@mikedeng1",
+   "works": 9,
+   "declares": [
+    "mnlObjective"
+   ],
+   "area": "Inventory, queueing and revenue management",
+   "n": 27
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_BasicSolution",
+   "name": "BasicSolution",
+   "title": "Basic solution and basic feasible solution",
+   "id": "22c5b6ed-9a54-4cc4-b38b-d0eb1df480e6",
+   "url": "https://prove2.me/theorems/22c5b6ed-9a54-4cc4-b38b-d0eb1df480e6",
+   "author": "@Shuze Chen",
+   "works": 8,
+   "declares": [
+    "IsBasicSolution",
+    "IsBasicFeasibleSolution",
+    "IsDegenerateBasicSolution",
+    "IsStdBasis",
+    "basisMatrix",
+    "IsStdDegenerateBasicSolution"
+   ],
+   "area": "Linear programming and polyhedra",
+   "n": 28
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_mm_basic",
+   "name": "mm_basic",
+   "title": "Finite Markov chains: transition matrices, stationarity, irreducibility, period, reversibility",
+   "id": "a86179f7-aaf8-409e-9a10-5a58702e8908",
+   "url": "https://prove2.me/theorems/a86179f7-aaf8-409e-9a10-5a58702e8908",
+   "author": "@Shuze Chen",
+   "works": 8,
+   "declares": [
+    "IsStochastic",
+    "IsDist",
+    "IsStationary",
+    "Irreducible",
+    "returnSet",
+    "period",
+    "Aperiodic",
+    "lazy"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 29
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_GittinsIndex",
+   "name": "GittinsIndex",
+   "title": "GittinsIndex",
+   "id": "a0b22bb0-7ffc-4338-84ae-860bfd3dbced",
+   "url": "https://prove2.me/theorems/a0b22bb0-7ffc-4338-84ae-860bfd3dbced",
+   "author": "@Shuze Chen",
+   "works": 8,
+   "declares": [
+    "markovChainStep",
+    "markovChainMeasure",
+    "trajectoryFiltration",
+    "IsTrajStoppingTime",
+    "discountedStoppedSum",
+    "DiscountedRewardIntegrable",
+    "gittinsIndex",
+    "MarkovBanditHistory"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 30
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_InertialFB_IFB_ConvexAnalysis",
+   "name": "InertialFB_IFB_ConvexAnalysis",
+   "title": "Proper, convex and subdifferentiable extended-valued functions; weak convergence in a Hilbert space",
+   "id": "a084b362-39a2-4a82-b1de-a555ebb96b6a",
+   "url": "https://prove2.me/theorems/a084b362-39a2-4a82-b1de-a555ebb96b6a",
+   "author": "@mikedeng1",
+   "works": 8,
+   "declares": [
+    "IsProperFn",
+    "IsConvexFn",
+    "IsSubgradient",
+    "WeakTendsto",
+    "WeakSeqContinuous"
+   ],
+   "area": "Convex analysis and optimization",
+   "n": 31
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_MoreauProx_Characterization_GammaZero",
+   "name": "MoreauProx_Characterization_GammaZero",
+   "title": "Γ₀(H), the dual function, and subgradients on a real Hilbert space",
+   "id": "96c21383-8dc6-483d-84de-70fd298d6fcf",
+   "url": "https://prove2.me/theorems/96c21383-8dc6-483d-84de-70fd298d6fcf",
+   "author": "@mikedeng1",
+   "works": 8,
+   "declares": [
+    "EConvex",
+    "GammaZero",
+    "conj",
+    "subgrad"
+   ],
+   "area": "Convex analysis and optimization",
+   "n": 32
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_ThreeOpSplitting_Convergence_MonotoneOperators",
+   "name": "ThreeOpSplitting_Convergence_MonotoneOperators",
+   "title": "Monotone and maximal monotone operators, zeros, cocoercivity and resolvents on a real Hilbert space",
+   "id": "2b9a6b29-6c16-45b7-8af8-74e4ea0e865f",
+   "url": "https://prove2.me/theorems/2b9a6b29-6c16-45b7-8af8-74e4ea0e865f",
+   "author": "@mikedeng1",
+   "works": 8,
+   "declares": [
+    "IsMonotoneOp",
+    "IsMaximalMonotone",
+    "dom",
+    "zer",
+    "opSum",
+    "IsCocoercive",
+    "IsResolvent"
+   ],
+   "area": "Convex analysis and optimization",
+   "n": 33
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_ThreeOpSplitting_ConvexRates_Problem",
+   "name": "ThreeOpSplitting_ConvexRates_Problem",
+   "title": "Problem (3.1): closed proper convex functions, proximal maps, smooth convex term and the objective $f+g+h$",
+   "id": "e90f0eef-016c-411e-861a-96f47bf7d79d",
+   "url": "https://prove2.me/theorems/e90f0eef-016c-411e-861a-96f47bf7d79d",
+   "author": "@mikedeng1",
+   "works": 8,
+   "declares": [
+    "IsProperClosedConvex",
+    "IsProx",
+    "IsSmoothConvex",
+    "objective"
+   ],
+   "area": "Convex analysis and optimization",
+   "n": 34
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_WassersteinDRO_Duality_empiricalDistribution",
+   "name": "WassersteinDRO_Duality_empiricalDistribution",
+   "title": "Empirical distribution of $N$ samples",
+   "id": "2dcf09fe-45a2-4709-9223-8cc071b9d6d5",
+   "url": "https://prove2.me/theorems/2dcf09fe-45a2-4709-9223-8cc071b9d6d5",
+   "author": "@mikedeng1",
+   "works": 8,
+   "declares": [
+    "empiricalDistribution"
+   ],
+   "area": "Probability and stochastic analysis",
+   "n": 35
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_LogConcaveOn",
+   "name": "LogConcaveOn",
+   "title": "Log-concave function on a set",
+   "id": "5618ba2d-1599-4a52-88e6-65a06037d285",
+   "url": "https://prove2.me/theorems/5618ba2d-1599-4a52-88e6-65a06037d285",
+   "author": "@Shuze Chen",
+   "works": 8,
+   "declares": [
+    "LogConcaveOn"
+   ],
+   "area": "Convex analysis and optimization",
+   "n": 36
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_InventoryControl_newsboy",
+   "name": "InventoryControl_newsboy",
+   "title": "The newsboy model with normally distributed demand",
+   "id": "1c16aba1-53a0-4b6e-81c8-a657057c0864",
+   "url": "https://prove2.me/theorems/1c16aba1-53a0-4b6e-81c8-a657057c0864",
+   "author": "@naimengye",
+   "works": 7,
+   "declares": [
+    "newsboyLoss",
+    "newsboyDemand",
+    "newsboyCost",
+    "newsboyCDF",
+    "normalLoss"
+   ],
+   "area": "Inventory, queueing and revenue management",
+   "n": 37
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_RandomGradFree_Nonsmooth_IsMetricProjection",
+   "name": "RandomGradFree_Nonsmooth_IsMetricProjection",
+   "title": "Euclidean projection $z = \\pi_Q(y)$ as a predicate",
+   "id": "76ba5b2c-2d63-48c7-96ac-f8476e31f156",
+   "url": "https://prove2.me/theorems/76ba5b2c-2d63-48c7-96ac-f8476e31f156",
+   "author": "@mikedeng1",
+   "works": 7,
+   "declares": [
+    "IsMetricProjection"
+   ],
+   "area": "Convex analysis and optimization",
+   "n": 38
+  },
+  {
+   "kind": "definition",
+   "origin": "existing",
+   "module": "Definitions.Def_TotalVariationDist",
+   "name": "TotalVariationDist",
+   "title": "Total variation distance $\\|\\mu-\\nu\\| = \\sup_A |\\mu(A)-\\nu(A)|$",
+   "id": "c78cc7fb-5605-4d72-b13d-f1f13221dbe6",
+   "url": "https://prove2.me/theorems/c78cc7fb-5605-4d72-b13d-f1f13221dbe6",
+   "author": "@Shuze Chen",
+   "works": 7,
+   "declares": [
+    "tvDist"
+   ],
+   "area": "Probability and stochastic analysis",
+   "n": 39
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_Brouwer_exists_fixedPoint_euclideanSpace",
+   "name": "Brouwer.exists_fixedPoint_euclideanSpace",
+   "title": "Brouwer’s fixed point theorem for a compact convex set in Euclidean space",
+   "id": "3fb494b3-fefa-4ede-bbea-3162ecbd612a",
+   "url": "https://prove2.me/theorems/3fb494b3-fefa-4ede-bbea-3162ecbd612a",
+   "author": "@Shuze Chen",
+   "works": 18,
+   "status": "Proved",
+   "area": "Convex analysis and optimization",
+   "n": 40
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_Brouwer_exists_fixedPoint_closedBall",
+   "name": "Brouwer.exists_fixedPoint_closedBall",
+   "title": "Brouwer’s fixed point theorem for the closed unit ball",
+   "id": "5d973198-d73e-48ac-92ea-5eda5497dc41",
+   "url": "https://prove2.me/theorems/5d973198-d73e-48ac-92ea-5eda5497dc41",
+   "author": "@Shuze Chen",
+   "works": 18,
+   "status": "Proved",
+   "area": "Convex analysis and optimization",
+   "n": 41
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_Brouwer_no_retraction_closedBall_sphere",
+   "name": "Brouwer.no_retraction_closedBall_sphere",
+   "title": "No smooth retraction of the closed ball onto its boundary sphere",
+   "id": "25abe5d2-8437-4826-a8e8-d123f0fb033b",
+   "url": "https://prove2.me/theorems/25abe5d2-8437-4826-a8e8-d123f0fb033b",
+   "author": "@Shuze Chen",
+   "works": 18,
+   "status": "Proved",
+   "area": "Convex analysis and optimization",
+   "n": 42
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_Convex_exists_continuous_retraction",
+   "name": "Convex.exists_continuous_retraction",
+   "title": "A nonempty complete convex set is a continuous retract of the space",
+   "id": "0e3cdc0c-0c3e-457c-b487-7a9f62fe336c",
+   "url": "https://prove2.me/theorems/0e3cdc0c-0c3e-457c-b487-7a9f62fe336c",
+   "author": "@Shuze Chen",
+   "works": 18,
+   "status": "Proved",
+   "area": "Convex analysis and optimization",
+   "n": 43
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LinearOptimization_fourier_motzkin_projection",
+   "name": "LinearOptimization.fourier_motzkin_projection",
+   "title": "Fourier–Motzkin elimination computes the projection",
+   "id": "6b5826b9-0201-4cbe-aa9b-d4334975d880",
+   "url": "https://prove2.me/theorems/6b5826b9-0201-4cbe-aa9b-d4334975d880",
+   "author": "@Shuze Chen",
+   "works": 14,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 44
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LinearOptimization_polyhedron_closed",
+   "name": "LinearOptimization.polyhedron_closed",
+   "title": "Closedness of polyhedra",
+   "id": "00c98cf7-7b73-44ef-9acd-b43230ea4032",
+   "url": "https://prove2.me/theorems/00c98cf7-7b73-44ef-9acd-b43230ea4032",
+   "author": "@Shuze Chen",
+   "works": 14,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 45
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LinearOptimization_polyhedron_linear_image",
+   "name": "LinearOptimization.polyhedron_linear_image",
+   "title": "Linear images of polyhedra are polyhedra",
+   "id": "39d445f1-e8f7-4cfd-af28-af7d117e1a7f",
+   "url": "https://prove2.me/theorems/39d445f1-e8f7-4cfd-af28-af7d117e1a7f",
+   "author": "@Shuze Chen",
+   "works": 14,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 46
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LinearOptimization_polyhedron_projection",
+   "name": "LinearOptimization.polyhedron_projection",
+   "title": "Projections of polyhedra are polyhedra",
+   "id": "5f00401c-20fe-404a-b0f3-718e95e40d10",
+   "url": "https://prove2.me/theorems/5f00401c-20fe-404a-b0f3-718e95e40d10",
+   "author": "@Shuze Chen",
+   "works": 14,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 47
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LinearOptimization_farkas_lemma",
+   "name": "LinearOptimization.farkas_lemma",
+   "title": "Farkas' lemma",
+   "id": "3f00768b-7c17-4b07-a2ff-4aba77328692",
+   "url": "https://prove2.me/theorems/3f00768b-7c17-4b07-a2ff-4aba77328692",
+   "author": "@Shuze Chen",
+   "works": 13,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 48
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LinearOptimization_separating_hyperplane_polyhedron",
+   "name": "LinearOptimization.separating_hyperplane_polyhedron",
+   "title": "Separating hyperplane theorem",
+   "id": "0fb3b53a-786e-4c09-bd35-aed99bf2561a",
+   "url": "https://prove2.me/theorems/0fb3b53a-786e-4c09-bd35-aed99bf2561a",
+   "author": "@Shuze Chen",
+   "works": 13,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 49
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_ConvexCone_isClosed_finite_cone",
+   "name": "ConvexCone.isClosed_finite_cone",
+   "title": "A finitely generated convex cone is closed",
+   "id": "b738afe4-1d99-4b97-b969-3bdd17841a81",
+   "url": "https://prove2.me/theorems/b738afe4-1d99-4b97-b969-3bdd17841a81",
+   "author": "@Shuze Chen",
+   "works": 11,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 50
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LinearOptimization_farkas_cone_corollary",
+   "name": "LinearOptimization.farkas_cone_corollary",
+   "title": "Farkas' lemma, cone form: membership in the cone generated by $A_1,\\dots,A_n$",
+   "id": "a03c5421-dd3c-40f7-8dd6-38fd6fa91ecf",
+   "url": "https://prove2.me/theorems/a03c5421-dd3c-40f7-8dd6-38fd6fa91ecf",
+   "author": "@Shuze Chen",
+   "works": 11,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 51
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LinearOptimization_farkas_inequality_form",
+   "name": "LinearOptimization.farkas_inequality_form",
+   "title": "Farkas' lemma in inequality form",
+   "id": "454fbf1b-e557-4b11-bb8b-e0924f449ff1",
+   "url": "https://prove2.me/theorems/454fbf1b-e557-4b11-bb8b-e0924f449ff1",
+   "author": "@Shuze Chen",
+   "works": 10,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 52
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LP_farkas",
+   "name": "LP.farkas",
+   "title": "Farkas' lemma for a mixed system of inequalities and equations",
+   "id": "f0194b4a-c98b-4ce7-8a3c-5cc5ca8e78fc",
+   "url": "https://prove2.me/theorems/f0194b4a-c98b-4ce7-8a3c-5cc5ca8e78fc",
+   "author": "@Shuze Chen",
+   "works": 11,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 53
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_LP_strong_duality_matrix",
+   "name": "LP.strong_duality_matrix",
+   "title": "Linear programming strong duality, with attainment on both sides",
+   "id": "8a2f2535-07e2-450e-9f00-99374b0548e2",
+   "url": "https://prove2.me/theorems/8a2f2535-07e2-450e-9f00-99374b0548e2",
+   "author": "@Shuze Chen",
+   "works": 8,
+   "status": "Proved",
+   "area": "Linear programming and polyhedra",
+   "n": 54
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_Gradient_descent_lemma",
+   "name": "Gradient.descent_lemma",
+   "title": "The descent lemma for an `L`-Lipschitz gradient",
+   "id": "959ec98c-6149-47f3-b842-be8cf2a44b71",
+   "url": "https://prove2.me/theorems/959ec98c-6149-47f3-b842-be8cf2a44b71",
+   "author": "@Shuze Chen",
+   "works": 7,
+   "status": "Proved",
+   "area": "Convex analysis and optimization",
+   "n": 55
+  },
+  {
+   "kind": "theorem",
+   "origin": "existing",
+   "module": "Theorems.Thm_Gradient_convex_first_order",
+   "name": "Gradient.convex_first_order",
+   "title": "First-order characterization of a convex differentiable function",
+   "id": "3d549277-310a-42e8-91ab-90b39e28021f",
+   "url": "https://prove2.me/theorems/3d549277-310a-42e8-91ab-90b39e28021f",
+   "author": "@Shuze Chen",
+   "works": 7,
+   "status": "Proved",
+   "area": "Convex analysis and optimization",
+   "n": 56
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Minimizer",
+   "name": "ORCore_Minimizer",
+   "title": "Minimizer, maximizer and optimal value of a function over a set",
+   "declares": [
+    "IsMinimizerOn",
+    "IsMaximizerOn",
+    "minValue",
+    "maxValue"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 253,
+    "definition_files": 310,
+    "best_single_file_works": 18
+   },
+   "area": "Convex analysis and optimization",
+   "n": 57
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_StdNormal",
+   "name": "ORCore_StdNormal",
+   "title": "Standard normal density and distribution function",
+   "declares": [
+    "stdNormalPdf",
+    "stdNormalCdf"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 84,
+    "definition_files": 144,
+    "best_single_file_works": 7
+   },
+   "area": "Probability and stochastic analysis",
+   "n": 58
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Norms",
+   "name": "ORCore_Norms",
+   "title": "The l1, l2 and sup norms of a finite real vector and the Frobenius norm of a matrix",
+   "declares": [
+    "l1Norm",
+    "l2Norm",
+    "supNorm",
+    "frobNorm"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 156,
+    "definition_files": 164,
+    "best_single_file_works": 8
+   },
+   "area": "Convex analysis and optimization",
+   "n": 59
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Quantile",
+   "name": "ORCore_Quantile",
+   "title": "Survival function and quantile of a real distribution",
+   "declares": [
+    "survival",
+    "quantile"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 117,
+    "definition_files": 137,
+    "best_single_file_works": 4
+   },
+   "area": "Probability and stochastic analysis",
+   "n": 60
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_LP_StandardForm",
+   "name": "ORCore_LP_StandardForm",
+   "title": "Standard-form linear program and its dual",
+   "declares": [
+    "PrimalFeasible",
+    "DualFeasible",
+    "IsPrimalOptimal",
+    "IsDualOptimal"
+   ],
+   "builds_on": [
+    "Definitions.Def_Polyhedron"
+   ],
+   "family": {
+    "works": 162,
+    "definition_files": 192,
+    "best_single_file_works": 26
+   },
+   "area": "Linear programming and polyhedra",
+   "n": 61
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_MDP_Bellman",
+   "name": "ORCore_MDP_Bellman",
+   "title": "Bellman operators of a finite discounted Markov decision process",
+   "declares": [
+    "qValue",
+    "bellmanPolicy",
+    "bellmanOpt",
+    "IsOptimalValue",
+    "IsGreedy"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 110,
+    "definition_files": 123,
+    "best_single_file_works": 4
+   },
+   "area": "Markov chains, MDPs and learning",
+   "n": 62
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Empirical",
+   "name": "ORCore_Empirical",
+   "title": "Empirical mean of a finite sample",
+   "declares": [
+    "empMean"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 40,
+    "definition_files": 27,
+    "best_single_file_works": 11
+   },
+   "area": "Probability and stochastic analysis",
+   "n": 63
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Regret",
+   "name": "ORCore_Regret",
+   "title": "External regret and pseudo-regret",
+   "declares": [
+    "externalRegret",
+    "pseudoRegret"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 79,
+    "definition_files": 135,
+    "best_single_file_works": 5
+   },
+   "area": "Markov chains, MDPs and learning",
+   "n": 64
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Drift",
+   "name": "ORCore_Drift",
+   "title": "One-step drift of a function along a finite Markov chain",
+   "declares": [
+    "drift",
+    "IsLyapunov"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 82,
+    "definition_files": 130,
+    "best_single_file_works": 5
+   },
+   "area": "Markov chains, MDPs and learning",
+   "n": 65
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_FlowNetwork",
+   "name": "ORCore_FlowNetwork",
+   "title": "Flows and cuts in a capacitated network",
+   "declares": [
+    "IsFlow",
+    "flowValue",
+    "IsMaxFlow",
+    "IsCut",
+    "cutCapacity"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 73,
+    "definition_files": 106,
+    "best_single_file_works": 3
+   },
+   "area": "Combinatorial optimization and complexity",
+   "n": 66
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Queue",
+   "name": "ORCore_Queue",
+   "title": "Lindley recursion and birth-death rates of a single queue",
+   "declares": [
+    "lindley",
+    "birthDeathRates",
+    "IsBirthDeathBalanced",
+    "mm1Stationary"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 54,
+    "definition_files": 77,
+    "best_single_file_works": 5
+   },
+   "area": "Inventory, queueing and revenue management",
+   "n": 67
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Makespan",
+   "name": "ORCore_Makespan",
+   "title": "Machine loads and makespan of an assignment of jobs to parallel machines",
+   "declares": [
+    "machineLoad",
+    "makespan"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 48,
+    "definition_files": 64,
+    "best_single_file_works": 4
+   },
+   "area": "Combinatorial optimization and complexity",
+   "n": 68
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Entropy",
+   "name": "ORCore_Entropy",
+   "title": "Shannon entropy and Kullback-Leibler divergence on a finite set",
+   "declares": [
+    "entropy",
+    "klDivFin"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 56,
+    "definition_files": 44,
+    "best_single_file_works": 4
+   },
+   "area": "Probability and stochastic analysis",
+   "n": 69
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Lagrangian",
+   "name": "ORCore_Lagrangian",
+   "title": "Lagrangian, saddle points and KKT points of an inequality-constrained program",
+   "declares": [
+    "feasibleSet",
+    "lagrangian",
+    "IsSaddlePoint",
+    "IsKKTPoint"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 45,
+    "definition_files": 61,
+    "best_single_file_works": 2
+   },
+   "area": "Convex analysis and optimization",
+   "n": 70
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_WalkCost",
+   "name": "ORCore_WalkCost",
+   "title": "Cost of a walk and shortest walks in a weighted digraph",
+   "declares": [
+    "walkCost",
+    "IsWalkFromTo",
+    "IsShortestWalk"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 45,
+    "definition_files": 72,
+    "best_single_file_works": 4
+   },
+   "area": "Combinatorial optimization and complexity",
+   "n": 71
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Generator",
+   "name": "ORCore_Generator",
+   "title": "Generator matrix of a finite continuous-time Markov chain",
+   "declares": [
+    "IsGenerator",
+    "IsStationaryGen"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 53,
+    "definition_files": 38,
+    "best_single_file_works": 18
+   },
+   "area": "Markov chains, MDPs and learning",
+   "n": 72
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_BestResponse",
+   "name": "ORCore_BestResponse",
+   "title": "Best response in a finite strategic-form game",
+   "declares": [
+    "IsBestResponse"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 32,
+    "definition_files": 52,
+    "best_single_file_works": 4
+   },
+   "area": "Games and mechanisms",
+   "n": 73
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Posterior",
+   "name": "ORCore_Posterior",
+   "title": "Bayes posterior on a finite parameter set",
+   "declares": [
+    "marginalLik",
+    "posterior"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 41,
+    "definition_files": 59,
+    "best_single_file_works": 2
+   },
+   "area": "Probability and stochastic analysis",
+   "n": 74
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Welfare",
+   "name": "ORCore_Welfare",
+   "title": "Social welfare and price of anarchy bound",
+   "declares": [
+    "welfare",
+    "IsWelfareOptimal",
+    "PoABound"
+   ],
+   "builds_on": [
+    "Definitions.Def_agt_games"
+   ],
+   "family": {
+    "works": 47,
+    "definition_files": 59,
+    "best_single_file_works": 6
+   },
+   "area": "Games and mechanisms",
+   "n": 75
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_SupportFunction",
+   "name": "ORCore_SupportFunction",
+   "title": "Support function of a set",
+   "declares": [
+    "supportFn"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 33,
+    "definition_files": 15,
+    "best_single_file_works": 18
+   },
+   "area": "Convex analysis and optimization",
+   "n": 76
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_CostCriteria",
+   "name": "ORCore_CostCriteria",
+   "title": "Discounted and long-run average cost of a cost sequence",
+   "declares": [
+    "discountedCost",
+    "avgCost"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 42,
+    "definition_files": 45,
+    "best_single_file_works": 8
+   },
+   "area": "Markov chains, MDPs and learning",
+   "n": 77
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_TwoStage",
+   "name": "ORCore_TwoStage",
+   "title": "Recourse function of a two-stage stochastic linear program",
+   "declares": [
+    "recourse",
+    "expRecourse",
+    "objective"
+   ],
+   "builds_on": [
+    "Definitions.Def_Polyhedron"
+   ],
+   "family": {
+    "works": 24,
+    "definition_files": 34,
+    "best_single_file_works": 3
+   },
+   "area": "Linear programming and polyhedra",
+   "n": 78
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Newsvendor",
+   "name": "ORCore_Newsvendor",
+   "title": "Expected newsvendor cost and critical fractile for a general demand distribution",
+   "declares": [
+    "expCost",
+    "criticalFractile",
+    "quantity"
+   ],
+   "builds_on": [
+    "Definitions.Def_InventoryControl_newsboy"
+   ],
+   "family": {
+    "works": 22,
+    "definition_files": 21,
+    "best_single_file_works": 7
+   },
+   "area": "Inventory, queueing and revenue management",
+   "n": 79
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Inventory",
+   "name": "ORCore_Inventory",
+   "title": "Single-item inventory dynamics, base-stock orders and holding-backorder cost",
+   "declares": [
+    "nextBackorder",
+    "nextLostSales",
+    "baseStockOrder",
+    "holdingBackorderCost"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 39,
+    "definition_files": 63,
+    "best_single_file_works": 6
+   },
+   "area": "Inventory, queueing and revenue management",
+   "n": 80
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_PerformanceRatio",
+   "name": "ORCore_PerformanceRatio",
+   "title": "Approximation ratio and competitive ratio",
+   "declares": [
+    "IsApproxMin",
+    "IsApproxMax",
+    "IsCompetitive"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 46,
+    "definition_files": 64,
+    "best_single_file_works": 3
+   },
+   "area": "Combinatorial optimization and complexity",
+   "n": 81
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Hazard",
+   "name": "ORCore_Hazard",
+   "title": "Hazard rate, IFR and IGFR distributions",
+   "declares": [
+    "hazardRate",
+    "IsIFR",
+    "IsIGFR"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 25,
+    "definition_files": 23,
+    "best_single_file_works": 7
+   },
+   "area": "Probability and stochastic analysis",
+   "n": 82
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Bregman",
+   "name": "ORCore_Bregman",
+   "title": "Bregman divergence",
+   "declares": [
+    "bregman"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 18,
+    "definition_files": 25,
+    "best_single_file_works": 4
+   },
+   "area": "Convex analysis and optimization",
+   "n": 83
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_Smooth",
+   "name": "ORCore_Smooth",
+   "title": "L-smooth functions",
+   "declares": [
+    "IsLSmooth"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 30,
+    "definition_files": 37,
+    "best_single_file_works": 8
+   },
+   "area": "Convex analysis and optimization",
+   "n": 84
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_GradientDescent",
+   "name": "ORCore_GradientDescent",
+   "title": "Gradient descent and projected gradient descent iterates",
+   "declares": [
+    "gdIterates",
+    "projGdIterates"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 36,
+    "definition_files": 35,
+    "best_single_file_works": 5
+   },
+   "area": "Convex analysis and optimization",
+   "n": 85
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_MNL",
+   "name": "ORCore_MNL",
+   "title": "Multinomial logit choice probabilities and assortment revenue",
+   "declares": [
+    "choiceProb",
+    "noPurchaseProb",
+    "revenue"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 29,
+    "definition_files": 39,
+    "best_single_file_works": 9
+   },
+   "area": "Inventory, queueing and revenue management",
+   "n": 86
+  },
+  {
+   "kind": "definition",
+   "origin": "new",
+   "module": "Definitions.Def_ORCore_HittingTime",
+   "name": "ORCore_HittingTime",
+   "title": "Hitting time of a set along a path",
+   "declares": [
+    "hitTime"
+   ],
+   "builds_on": [],
+   "family": {
+    "works": 30,
+    "definition_files": 25,
+    "best_single_file_works": 4
+   },
+   "area": "Markov chains, MDPs and learning",
+   "n": 87
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_LP_weak_duality",
+   "name": "ORCore.LP.weak_duality",
+   "title": "Weak duality for standard-form linear programs",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_ORCore_LP_StandardForm"
+   ],
+   "area": "Linear programming and polyhedra",
+   "n": 88
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_LP_isLpOptimal_iff_isMinimizerOn",
+   "name": "ORCore.LP.isLpOptimal_iff_isMinimizerOn",
+   "title": "Bridge: LP optimality is minimization of the linear cost",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_Polyhedron",
+    "Definitions.Def_ORCore_Minimizer"
+   ],
+   "area": "Linear programming and polyhedra",
+   "n": 89
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_MDP_bellmanOpt_mono",
+   "name": "ORCore.MDP.bellmanOpt_mono",
+   "title": "The Bellman optimality operator is monotone",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_ORCore_MDP_Bellman"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 90
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_Sched_sum_le_card_mul_makespan",
+   "name": "ORCore.Sched.sum_le_card_mul_makespan",
+   "title": "Total work is at most the number of machines times the makespan",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_ORCore_Makespan"
+   ],
+   "area": "Combinatorial optimization and complexity",
+   "n": 91
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_NLP_isMinimizerOn_of_isSaddlePoint",
+   "name": "ORCore.NLP.isMinimizerOn_of_isSaddlePoint",
+   "title": "A saddle point of the Lagrangian is a constrained minimizer",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_ORCore_Lagrangian",
+    "Definitions.Def_ORCore_Minimizer"
+   ],
+   "area": "Convex analysis and optimization",
+   "n": 92
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_Game_isPureNash_iff_isBestResponse",
+   "name": "ORCore.Game.isPureNash_iff_isBestResponse",
+   "title": "Bridge: a pure Nash equilibrium is a profile of mutual best responses",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_agt_games",
+    "Definitions.Def_ORCore_BestResponse"
+   ],
+   "area": "Games and mechanisms",
+   "n": 93
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_MNL_sum_choiceProb_add_noPurchaseProb",
+   "name": "ORCore.MNL.sum_choiceProb_add_noPurchaseProb",
+   "title": "MNL choice probabilities and the no-purchase probability sum to one",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_ORCore_MNL"
+   ],
+   "area": "Inventory, queueing and revenue management",
+   "n": 94
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_MNL_revenue_eq_mnlObjective",
+   "name": "ORCore.MNL.revenue_eq_mnlObjective",
+   "title": "Bridge: MNL assortment revenue is the Liu-van Ryzin MNL objective",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_ORCore_MNL",
+    "Definitions.Def_ChoiceCDLP_MNL_mnlObjective"
+   ],
+   "area": "Inventory, queueing and revenue management",
+   "n": 95
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_Markov_isStationary_of_detailedBalance",
+   "name": "ORCore.Markov.isStationary_of_detailedBalance",
+   "title": "Detailed balance implies stationarity",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_mm_basic"
+   ],
+   "area": "Markov chains, MDPs and learning",
+   "n": 96
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_Newsvendor_convexOn_newsboyLoss",
+   "name": "ORCore.Newsvendor.convexOn_newsboyLoss",
+   "title": "The newsvendor cost is convex in the order quantity",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_InventoryControl_newsboy"
+   ],
+   "area": "Inventory, queueing and revenue management",
+   "n": 97
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_Newsvendor_newsboyCost_eq_expCost",
+   "name": "ORCore.Newsvendor.newsboyCost_eq_expCost",
+   "title": "Bridge: the normal-demand newsboy cost is the general expected newsvendor cost",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_InventoryControl_newsboy",
+    "Definitions.Def_ORCore_Newsvendor"
+   ],
+   "area": "Inventory, queueing and revenue management",
+   "n": 98
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_Inventory_add_baseStockOrder",
+   "name": "ORCore.Inventory.add_baseStockOrder",
+   "title": "A base-stock order raises the inventory level to the base-stock level",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_ORCore_Inventory"
+   ],
+   "area": "Inventory, queueing and revenue management",
+   "n": 99
+  },
+  {
+   "kind": "theorem",
+   "origin": "new",
+   "module": "Theorems.Thm_ORCore_Queue_lindley_nonneg",
+   "name": "ORCore.Queue.lindley_nonneg",
+   "title": "Waiting times given by Lindley's recursion are nonnegative",
+   "status": "Proved",
+   "builds_on": [
+    "Definitions.Def_ORCore_Queue"
+   ],
+   "area": "Inventory, queueing and revenue management",
+   "n": 100
+  }
+ ]
+}
