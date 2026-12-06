@@ -8,7 +8,7 @@
 set -e
 T=$(dirname $0); STAGE=$1; S=$2; P=$3
 export PATH=$HOME/.elan/bin:$PATH
-lean_round () {   # compile the drafts and try every bridge
+lean_round () {   # compile the definition files involved and try every bridge
   python3 $T/emit.py $S/layer/run $P
   (cd $P && lake build $(cat $S/layer/run/targets.txt) > $S/layer/run/lake.log 2>&1 || true)
   $T/check.sh $S/layer/run $P
@@ -23,18 +23,14 @@ if [ "$STAGE" = draft ]; then
   python3 $T/clus.py $S                   # exact copies, layers
   python3 $T/concept.py $S                # concept candidates, topics from tags
   python3 $T/select.py $S $4 $5           # picks: global list and one list per topic
-  rm -f $S/layer/review.json $S/layer/prune.pkl
-  python3 $T/build.py $S $S/layer/run     # adopt, or write a Core definition and its bridges
+  rm -f $S/layer/review.json
+  python3 $T/build.py $S $S/layer/run     # adopt the best copy, one bridge per other copy
   lean_round
   python3 $T/review.py sheet $S $S/layer/run
   echo "now review: $S/layer/run/review/*.md -> $S/layer/run/review.txt"
 elif [ "$STAGE" = final ]; then
   python3 $T/review.py read $S $S/layer/run                   # stops while a candidate has no verdict
   python3 $T/build.py $S $S/layer/run                         # without the dropped ones, with the reviewer's names
-  python3 $T/emit.py $S/layer/run $P
-  (cd $P && lake build $(cat $S/layer/run/targets.txt) > $S/layer/run/lake.log 2>&1 || true)
-  python3 $T/minimize.py $S/layer/run $P                      # instance binders Lean does not need
-  python3 $T/build.py $S $S/layer/run
   lean_round
   python3 $T/assemble.py $S/layer/run $4 $P
 fi

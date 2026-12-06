@@ -20,13 +20,12 @@ for n, ls in byfile.items():
         else: ok[hi] = alt.get(hi, 0)
 ver = {}
 for h, p in plan.items():
-    ks = [tuple(b['key']) for i, b in enumerate(p['bridges']) if (h, i) in ok] if p['unified'] else [tuple(p['rep'])]
-    if p['unified'] and tuple(p['rep']) not in ks and p['kind'] in ('structure', 'class'): ks = [tuple(p['rep'])]
+    ks = [tuple(p['rep'])] + [tuple(b['key']) for i, b in enumerate(p['bridges']) if (h, i) in ok]
     works = set().union(*[dw.get(k, set()) for k in ks]) if ks else set()
     ver[h] = dict(ks=ks, files=len({m for m, _ in ks}), works=works, shapes=len({norm[k]['h'] for k in ks}),
                   alts=Counter(ok[(h, i)] for i, b in enumerate(p['bridges']) if (h, i) in ok))
 pickle.dump(dict(ok=ok, bad=bad, ver=ver), open(RUN / 'verdict.pkl', 'wb'))
 print('bridges ok', len(ok), 'failed', len(bad), '| by tactic', sorted(Counter(ok.values()).items()))
 for k, v in why.most_common(10): print('  ', v, k)
-uni = [h for h in plan if plan[h]['unified']]
-print('lifted concepts', len(uni), '| still in >=2 files after Lean', sum(1 for h in uni if ver[h]['files'] >= 2), '| with a copy of another shape accepted', sum(1 for h in uni if ver[h]['shapes'] >= 2))
+cop = [h for h in plan if plan[h]['files'] >= 2]
+print('concepts with copies', len(cop), '| at least one copy bridged', sum(1 for h in cop if ver[h]['files'] >= 2), '| a copy of another shape bridged', sum(1 for h in cop if ver[h]['shapes'] >= 2))

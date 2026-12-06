@@ -28,19 +28,15 @@ if mode == 'read':
 V = pickle.load(open(RUN / 'verdict.pkl', 'rb')); K = pickle.load(open(S / 'layer' / 'concepts.pkl', 'rb'))['concepts']
 C = pickle.load(open(S / 'layer' / 'clus.pkl', 'rb')); R = pickle.load(open(S / 'rank.pkl', 'rb')); D = pickle.load(open(S / 'layer' / 'dwork.pkl', 'rb'))
 (RUN / 'review').mkdir(exist_ok=True)
-def body(text):
-    i = text.find('namespace ORCore'); t = text[i:] if i >= 0 else text
-    t = re.sub(r'namespace ORCore|noncomputable section|end ORCore|\nend\n|/--.*?-/', '', t, flags=re.S)
-    return ' '.join(t.split())[:700]
+def body(text): return ' '.join(text.split())[:700]
 out = []
 for n, h in enumerate([h for h in sel['picked'] if h in plan]):
     p, c, v = plan[h], K[h], V['ver'][h]
     route = '; '.join(f'{l} #{r}' for l, r in sel['route'][h][:3]); top = ', '.join(f'{t} {k}' for t, k in c['topics'].most_common(4))
-    how = 'lifted' if p['unified'] else 'adopted'
-    e = [f"### {n + 1}. `{h}` {p['name']}  ({how}, layer {p['level']}, {p['kind']})",
+    e = [f"### {n + 1}. `{h}` {p['name']}  (layer {p['level']}, {p['kind']})",
          f"- picked by: {route} | topics: {top}",
-         f"- candidate: {len(c['works'])} works, {len(c['files'])} files, {len(c['shapes'])} shapes | accepted by Lean: {len(v['works'])} works, {v['files']} files, {v['shapes']} shapes, {len(v['ks'])} of {len(p['bridges'])} bridges, tactics {dict(v['alts'])}" if p['unified'] else
-         f"- {len(c['works'])} works | lives in `{p['mod']}` as `{p['full']}`",
+         f"- adopted: `{p['full']}` in `{p['mod']}`",
+         f"- candidate: {len(c['works'])} works, {len(c['files'])} files, {len(c['shapes'])} shapes | with the bridges Lean accepted: {len(v['works'])} works, {v['files']} files, {v['shapes']} shapes, {len(v['ks']) - 1} of {len(p['bridges'])} bridges, tactics {dict(v['alts'])}",
          f"- names: {', '.join(f'{a} {b}' for a, b in p['names'])}" + (f" | built on: {', '.join(plan[r]['name'] for r in p['refs'])}" if p['refs'] else ''),
          f"- text: `{body(p['text'])}`"]
     acc = {pickle.loads(pickle.dumps(k)) for k in v['ks']}
