@@ -1,6 +1,6 @@
 """Draft of the Core: every picked concept is adopted, that is, the Core points to one existing
-definition. When the concept has copies in several files the best copy is the one adopted (most general,
-weakest classes, most works) and every other copy gets a bridge to it.
+definition, and the file of that definition is reused whole as a Core item. When the concept has copies
+in several files one copy is adopted (see below) and every other copy gets a bridge to it.
 A bridge states `copy ↔ adopted` (or `=`); its proof is a short list of tactics tried in order, Lean keeps the first that works.
 usage: build.py <S> <run dir>"""
 import pickle, sys, re, os, json, textwrap
@@ -126,8 +126,21 @@ for h in cand:
             if n not in taken and re.match(r"[A-Za-z][\w']*$", n) and len(n) > 2: name = n; break
         if not name: name = kc['names'].most_common(1)[0][0] + '_' + h[:4]
     taken.add(name)
-    ri = CUR.get(h, {}).get('rep', 0); rep = reps[min(ri, len(reps) - 1)]
-    core[h] = dict(h=h, name=name, rep=rep, ref='_root_.' + decls[rep]['full'], copies=len(kc['files']) >= 2)
+    core[h] = dict(h=h, name=name, reps=reps, copies=len(kc['files']) >= 2)
+# The unit of the Core is the definition file, reused whole. Which copy is adopted: among the general copies,
+# the one whose file holds the most picked concepts, weighted by how much of the file is shared material
+# (share of its declarations used by >= 3 works), so that a grab-bag file of one project is not chosen.
+DW = pickle.load(open(S / 'layer' / 'dwork.pkl', 'rb'))['dw']
+nfile = Counter(m for m, _ in decls); shared = Counter(k[0] for k in decls if len(DW.get(k, ())) >= 3)
+cands = {h: [k for k in v['reps'] if general(k)] or v['reps'] for h, v in core.items()}
+left = {h for h in core if 'rep' not in CUR.get(h, {})}
+for h in set(core) - left: core[h]['rep'] = core[h]['reps'][min(CUR[h]['rep'], len(core[h]['reps']) - 1)]
+while left:
+    cnt = Counter(m for h in left for m in {k[0] for k in cands[h]})
+    m = max(cnt, key=lambda m: (cnt[m] * shared[m] / nfile[m], works_of(m), m))
+    for h in [h for h in left if any(k[0] == m for k in cands[h])]:
+        core[h]['rep'] = next(k for k in cands[h] if k[0] == m); left.discard(h)
+for v in core.values(): v['ref'] = '_root_.' + decls[v['rep']]['full']
 def level(h, st=()):
     v = core[h]
     if 'level' not in v:

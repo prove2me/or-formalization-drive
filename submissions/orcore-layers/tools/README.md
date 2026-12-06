@@ -16,7 +16,7 @@ repository root: `tools/run.sh draft S P 300 80`, review, `tools/run.sh final S 
 | 2 Copies | `shape.py`, `norm.py`, `clus.py` | Shape of a definition: its text with names renamed in order of use, type variables abstracted, local synonyms unfolded, references replaced by the shape of their target. Same shape, same definition, whatever it is called. Layer: 0 on Mathlib alone, else 1 + the highest layer it refers to. |
 | 3 Concepts | `concept.py` | Shapes with the same argument types and the same name stem become one candidate; the hub is the member with the most works. Topics: tags carried by 8 or more works. |
 | 4 Picks | `select.py` | A global list (by PageRank, 40% of the picks) and one list per topic (by works of the topic, 60%) take turns. Definitions need 3 works; theorems must be proved and lie in the cones of 3 works. No project supplies more than 8%. |
-| 5 Draft | `build.py` | Every pick is adopted: the Core points to one existing definition and writes nothing new. When the concept has copies in several files the best copy is the one adopted (most general, weakest classes, most works) and every other copy gets a bridge `copy ↔ adopted`. |
+| 5 Draft | `build.py` | Every pick is adopted: the Core points to one existing definition and its file is reused whole as a Core item; nothing is rewritten. When the concept has copies in several files, the copy adopted is a general one whose file holds the most picked concepts and the most shared material; every other copy gets a bridge `copy ↔ adopted`. |
 | 6 Lean | `emit.py`, `check.sh`, `verdict.py` | Lean tries each bridge with a short list of tactics (`rfl`, unfold and `tauto`, `simp`). A copy belongs to the concept only if its bridge holds. |
 | 7 Review | `review.py` | One entry per candidate: numbers, text, what Lean accepted, the variants it refused. The reviewer writes one line per candidate (`keep`, `drop`, `rename:`); `review.py read` fails while one is missing. |
 | 8 Output | `assemble.py` | The submission: `layers.json` with the adopted definitions and theorems, and the bridges with the tactic that worked. |
@@ -27,7 +27,7 @@ full name, so the two files can almost always be imported together, and the
 Core then adds no definition of its own.
 
 State on the OR snapshot: stages 1 to 5 have been run with the scripts as they
-are here (300 definition picks, 209 of them with copies elsewhere and 1,518
+are here (300 definition picks that land in 231 definition files, 209 picks with copies elsewhere and 1,518
 bridges to try; 80 theorem picks; listing in `../draft.md`). Stages 6 to 8 are
 written and not yet run in this form, so the files of this submission are
 still those of the earlier version (exact copies only, 85 definitions written
