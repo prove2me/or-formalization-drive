@@ -12,7 +12,7 @@ for n, ls in byfile.items():
     ls.sort(); log = (RUN / 'out' / f'B{n}.log').read_text() if (RUN / 'out' / f'B{n}.log').exists() else 'MISSING'
     errs = [(int(m.group(1)), m.group(2)) for m in re.finditer(r'B%d\.lean:(\d+):\d+: error(?:\([^)]*\))?: ([^\n]*(?:\n  [^\n]*)?)' % n, log)]
     fatal = 'MISSING' in log or (not errs and (RUN / 'out' / f'B{n}.rc').read_text().strip() != '0')
-    alt = {(m.group(1), int(m.group(2))): int(m.group(3)) for m in re.finditer(r'TAG_([0-9a-f]+)_(\d+)_p(\d)', log)}
+    alt = {(m.group(1), int(m.group(2))): int(m.group(3)) for m in re.finditer(r'^TAG_([0-9a-f]+)_(\d+)_p(\d)$', log, re.M)}
     first = ls[0][0]
     for a, b, hi in ls:
         e = [msg for l, msg in errs if a <= l <= b] or ([log[:200]] if fatal else []) or [msg for l, msg in errs if l < first - 3]

@@ -28,8 +28,10 @@ Core then adds no definition of its own.
 
 State on the OR snapshot: stages 1 to 5 have been run with the scripts as they
 are here (300 definition picks that land in 231 definition files, 209 picks with copies elsewhere and 1,518
-bridges to try; 80 theorem picks; listing in `../draft.md`). Stages 6 to 8 are
-written and not yet run in this form, so the files of this submission are
+bridges to try; 80 theorem picks; listing in `../draft.md`). Stage 6 has been
+run on four Markov chain concepts only (stochastic matrix, stationary
+distribution, irreducible, detailed balance: 25 of 36 bridges hold); stages 7
+and 8 are written and not yet run in this form, so the files of this submission are
 still those of the earlier version (exact copies only, 85 definitions written
 under `ORCore`, commit `b57be5925`); `hand.py` and `curate.json` belong to
 that version.
