@@ -1,26 +1,28 @@
 # Tools
 
-The scripts that produced this submission, as they were run. They are working
-scripts, not a library. `S` is a scratch directory, `P` a lake project that
-requires Mathlib at `0df444a` and has the libraries `Definitions`, `Theorems`
-and `Solutions` (the definition files of `envs/0df444a` are linked into
-`P/Definitions`). Run from the repository root.
+The Core pipeline. Input: a library (definition and theorem files with their
+import graph), the goal and milestone theorems of every mission, the tags of
+every item. Output: a list of Core definitions and theorems, each one read by
+the reviewer before it enters.
 
-| Step | Command | Output |
+`S` is a scratch directory, `P` a lake project that requires Mathlib at the
+env's revision and has the libraries `Definitions`, `Theorems` and `Solutions`
+(the env's definition files are linked into `P/Definitions`). Run from the
+repository root: `tools/run.sh draft S P 300 80`, review, `tools/run.sh final S P <dir>`.
+
+| Stage | Script | What it does |
 |---|---|---|
-| Demand of every node | `python3 tools/rank.py S/rank.pkl` | `S/rank.pkl` |
-| Declarations | `python3 tools/shape.py S` | `S/layer/raw.pkl` |
-| Shapes | `python3 tools/norm.py S` | `S/layer/norm.pkl` |
-| Groups and layers | `python3 tools/clus.py S` | `S/layer/clus.pkl` |
-| Selection (threshold 8) | `python3 tools/select.py S 8` | `S/layer/cand8.pkl` |
-| Rungs | `python3 tools/rungs.py S` | printed |
-| Core texts and bridge statements | `python3 tools/build.py S 8 S/layer/run` | `plan.pkl` |
-| Prune instance binders | `python3 tools/minimize.py S/layer/run P`, then `build.py` again | `S/layer/prune.pkl` |
-| Batch files for Lean | `python3 tools/emit.py S/layer/run P`, then `lake build` the targets | `P/Bridges/*.lean` |
-| Check the bridges | `tools/check.sh S/layer/run P`, then `python3 tools/verdict.py S/layer/run` | `verdict.pkl` |
-| Write the submission | `python3 tools/assemble.py S/layer/run submissions/orcore-layers P` | this directory |
+| 1 Rank | `rank.py`, `ref.py` | Seeds are the goal and milestone theorems of each work. `ref.py` refines the import graph to declarations (a theorem points to the definitions its statement writes) and gives every declaration its works and its PageRank; every work has the same restart mass. |
+| 2 Copies | `shape.py`, `norm.py`, `clus.py` | Shape of a definition: its text with names renamed in order of use, type variables abstracted, local synonyms unfolded, references replaced by the shape of their target. Same shape, same definition, whatever it is called. Layer: 0 on Mathlib alone, else 1 + the highest layer it refers to. |
+| 3 Concepts | `concept.py` | Shapes with the same argument types and the same name stem become one candidate; the hub is the member with the most works. Topics: tags carried by 8 or more works. |
+| 4 Picks | `select.py` | A global list (by PageRank, 40% of the picks) and one list per topic (by works of the topic, 60%) take turns. Definitions need 3 works; theorems must be proved and lie in the cones of 3 works. No project supplies more than 8%. |
+| 5 Draft | `build.py` | Adopted: the candidate lives in one file, the Core points to it. Lifted: it has copies in several files, the best copy (most general, weakest classes) is put under `ORCore` unchanged, with one bridge `local ↔ Core` per copy. |
+| 6 Lean | `emit.py`, `check.sh`, `verdict.py`, `minimize.py` | Lean compiles the drafts and tries each bridge with a short list of tactics (`rfl`, unfold and `tauto`, `simp`). A copy belongs to the concept only if its bridge holds. Unneeded instance binders are removed. |
+| 7 Review | `review.py` | One entry per candidate: numbers, text, what Lean accepted, the variants it refused. The reviewer writes one line per candidate (`keep`, `drop`, `rename:`); `review.py read` fails while one is missing. |
+| 8 Output | `assemble.py`, `hand.py` | The submission: Core definitions, bridges with the tactic that worked, `layers.json` with adopted definitions and theorems, hand-written lemmas. |
 
-`curate.json` holds the names chosen by hand and the dropped shapes, keyed by
-shape hash. `hand.py` holds the hand-written definitions and lemmas.
-`build.py`, `clus.py` and the others expect `curate.json` and `hand.py` next to
-the other files in `S/layer`.
+State on the OR snapshot: stages 1 to 5 have been run with the scripts as they
+are here (300 definition picks: 91 adopted, 209 lifted with 1,717 bridges to
+try; 80 theorem picks). Stages 6 to 8 are written and not yet run in this
+form, so the files of this submission are still those of the earlier version
+(exact copies only, 85 definitions, commit `b57be5925`).

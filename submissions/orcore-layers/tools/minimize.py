@@ -2,7 +2,7 @@
 import pickle, sys, re, subprocess, os
 from pathlib import Path
 RUN = Path(sys.argv[1]); PROJ = Path(sys.argv[2]); S = RUN.parent
-plan = pickle.load(open(RUN / 'plan.pkl', 'rb'))
+plan = {h: p for h, p in pickle.load(open(RUN / 'plan.pkl', 'rb')).items() if p['unified']}
 CL = {'(': ')', '{': '}', '⦃': '⦄', '[': ']'}
 def render(groups): return ' '.join(f"{br}{' '.join(ns)} :{ty}{CL[br]}" if ns else f"{br}{ty}{CL[br]}" for br, ns, ty in groups)
 env = dict(os.environ); env['PATH'] = os.path.expanduser('~/.elan/bin') + ':' + env['PATH']

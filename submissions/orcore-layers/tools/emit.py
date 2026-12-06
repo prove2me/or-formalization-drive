@@ -8,6 +8,7 @@ for f in (PROJ / 'Bridges').glob('*.lean'): f.unlink()
 for f in dd.glob('*.lean'): f.unlink()
 targets = set(); per = defaultdict(list)
 for h, p in plan.items():
+    if not p['unified']: continue
     mod = f"Def_ORCore_L{p['level']}_{p['name']}"
     (dd / f'{mod}.lean').write_text(p['text'])
     link = PROJ / 'Definitions' / f'{mod}.lean'
